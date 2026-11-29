@@ -2,7 +2,7 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://apis.google.com 'sha256-ahWu56gxNiBDTRXw1Tg4WnyBQTzWZNYRkiNQ/b7+zXA=' 'sha256-vgZbjmW3wQDp2XStwOzPZR48CxDchbX3l5MOje7bikU=' 'sha256-fR8rYKYCHxYv3jChqF7kX1Ww8j0xf62a8FkcKQ1Ju2k=' 'sha256-Bq49RA4GDKmPUw2Nq+HYW//HHv2+jOT++R36qZVYB1I=' 'sha256-0DwxjqKHu+giatjcSBgh6I+o/H6UXGTfCpQ5+pu3fv4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.googleusercontent.com; font-src 'self' data:; connect-src 'self' https://*.googleapis.com https://www.gstatic.com; worker-src 'self'; manifest-src 'self'; media-src 'self' data: blob:; frame-src 'self' https://winspeak.web.app https://accounts.google.com https://apis.google.com; base-uri 'none'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://apis.google.com 'sha256-ahWu56gxNiBDTRXw1Tg4WnyBQTzWZNYRkiNQ/b7+zXA=' 'sha256-vgZbjmW3wQDp2XStwOzPZR48CxDchbX3l5MOje7bikU=' 'sha256-CSTBjOvvsSJ2Ela3pZvo206OUf6S3pLWSCBWfiko9NM=' 'sha256-Bq49RA4GDKmPUw2Nq+HYW//HHv2+jOT++R36qZVYB1I=' 'sha256-0DwxjqKHu+giatjcSBgh6I+o/H6UXGTfCpQ5+pu3fv4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.googleusercontent.com; font-src 'self' data:; connect-src 'self' https://*.googleapis.com https://www.gstatic.com; worker-src 'self'; manifest-src 'self'; media-src 'self' data: blob:; frame-src 'self' https://winspeak.web.app https://accounts.google.com https://apis.google.com; base-uri 'none'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#3D5CE0">
 <meta name="referrer" content="no-referrer">
@@ -557,6 +557,48 @@ transition:transform .13s cubic-bezier(.34,1.4,.64,1),box-shadow .18s,color .18s
 .cau-o.sai{box-shadow:inset 0 0 0 2px var(--bad);color:var(--bad);background:var(--bad-bg)}
 .cau-o.dung{box-shadow:inset 0 0 0 2px var(--ok);color:var(--ok);background:var(--ok-bg)}
 .cau-dap{font-family:var(--f-cyr);font-size:21px;line-height:1.4;margin-top:4px}
+.nt-ds{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:11px}
+.nt-o{text-align:left;background:var(--surface);border:0;box-shadow:var(--sh);border-radius:var(--r);
+padding:16px 17px;cursor:pointer;transition:.14s;width:100%;font-family:inherit;color:inherit}
+.nt-o:hover{transform:translateY(-2px);box-shadow:var(--sh-lift)}
+.nt-o .noi{font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--accent)}
+.nt-o .ten{font-family:var(--f-head);font-size:19px;font-weight:700;line-height:1.25;margin-top:5px}
+.nt-o .boi{font-size:13.5px;color:var(--muted);line-height:1.5;margin-top:6px}
+.nt-buoc{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0 16px}
+.nt-buoc button{font-family:inherit;font-size:13.5px;font-weight:600;padding:8px 13px;border:0;
+border-radius:var(--r-pill);background:var(--sunken);color:var(--muted);cursor:pointer;transition:.14s}
+.nt-buoc button[aria-current="true"]{background:var(--accent);color:#fff}
+.nt-loi{display:flex;gap:11px;align-items:flex-start;padding:13px 15px;border-radius:var(--r);margin-bottom:9px}
+.nt-loi.may{background:var(--surface)}
+.nt-loi.ban{background:var(--accent-soft)}
+.nt-loi.dang{outline:2px solid var(--accent)}
+.nt-loi .ai{flex:0 0 auto;font-size:11.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;
+padding:3px 9px;border-radius:var(--r-pill);background:var(--sunken);color:var(--muted);margin-top:3px}
+.nt-loi.ban .ai{background:var(--accent);color:#fff}
+.nt-loi .l{flex:1;min-width:0}
+.nt-loi .en{font-size:19px;font-weight:600;line-height:1.4}
+.nt-loi .pa{font-size:14.5px;color:var(--deep);line-height:1.45;margin-top:3px;font-style:italic}
+.nt-the .pa{font-size:16px;color:var(--deep);line-height:1.45;margin-top:4px;font-style:italic}
+.nt-loi .vi{font-size:15px;color:var(--muted);line-height:1.5;margin-top:4px}
+.nt-loi .spk{flex:0 0 auto;width:40px;height:40px;border-radius:var(--r-pill);border:0;background:var(--sunken);
+color:var(--ink);display:grid;place-items:center;cursor:pointer}
+.nt-the{background:var(--surface);border-radius:var(--r);padding:16px 17px;margin-bottom:12px}
+.nt-the .en{font-size:22px;font-weight:700;line-height:1.35}
+.nt-the .vi{font-size:15px;color:var(--muted);margin-top:5px;line-height:1.5}
+.nt-hang{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.nt-tu{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.nt-tu span{font-size:17px;font-weight:600;padding:4px 10px;border-radius:var(--r-xs);background:var(--sunken)}
+.nt-tu span.ok{background:var(--ok-bg);color:var(--ok)}
+.nt-tu span.xau{background:var(--bad-bg);color:var(--bad)}
+.nt-tu span.thieu{background:var(--bad-bg);color:var(--bad);text-decoration:line-through;opacity:.75}
+.nt-mic{display:inline-flex;align-items:center;gap:8px;font-family:inherit;font-size:16px;font-weight:600;
+padding:11px 18px;border:0;border-radius:var(--r-pill);background:linear-gradient(135deg,var(--f1),var(--f2));
+color:var(--on-accent);cursor:pointer}
+.nt-mic.nghe{background:var(--bad);color:#fff}
+.nt-duoi{display:flex;flex-direction:column;gap:7px;margin-top:11px}
+.nt-duoi .d{display:flex;align-items:center;gap:10px;background:var(--surface-2);border-radius:var(--r-sm);padding:9px 12px}
+.nt-duoi .d .t{flex:1;font-size:17px;font-weight:600}
+.nt-meo{background:var(--warn-bg);border-radius:var(--r-sm);padding:14px 16px;font-size:15px;line-height:1.65;margin-top:16px}
 .qt-canh{background:var(--warn-bg);border-radius:var(--r-sm);padding:12px 14px;font-size:13.5px;line-height:1.6;margin-bottom:14px}
 .qt-o{background:var(--surface);border-radius:var(--r);padding:15px 16px;margin-bottom:12px}
 .qt-o h3{font-family:var(--f-head);font-size:16px;margin:0 0 8px}
@@ -1387,6 +1429,7 @@ font-weight:600;font-size:14.5px;line-height:1.2;transition:transform .12s,box-s
       <button class="icb tip" id="nav-bia" data-tip="Trang giới thiệu" aria-label="Trang giới thiệu"><i data-ic="sao"></i><b>Giới thiệu</b></button>
       <button class="icb tip" id="nav-gram" data-tip="Ngữ pháp" aria-label="Ngữ pháp"><i data-ic="sach"></i><b>Ngữ pháp</b></button>
       <button class="icb tip" id="nav-hieu" data-tip="Hiểu bản chất" aria-label="Hiểu bản chất"><i data-ic="choi"></i><b>Hiểu bản chất</b></button>
+      <button class="icb tip" id="nav-noi" data-tip="Luyện nói" aria-label="Luyện nói theo tình huống"><i data-ic="mic"></i><b>Luyện nói</b></button>
       <button class="icb tip" id="nav-kythi" data-tip="Luyện thi" aria-label="Luyện thi TOEIC và IELTS"><i data-ic="moc"></i><b>Luyện thi</b></button>
       <button class="icb tip" id="nav-quantri" data-tip="Quản trị" aria-label="Trang quản trị"><i data-ic="khoa"></i><b>Quản trị</b></button>
       <button class="icb tip" id="nav-browse" data-tip="Tra cứu" aria-label="Tra cứu"><i data-ic="tim"></i><b>Tra cứu</b></button>
@@ -2795,6 +2838,467 @@ vd:[["depend on / apply for / consist of","phụ thuộc vào / nộp đơn xin 
 ["succeed in / insist on / result in","thành công ở / khăng khăng / dẫn tới"],
 ["Sai: depend of, apply to a job.","Phải là depend on, apply for a job."]]}
 ]}
+];
+const NOI_ANH=[
+{id:"chao",ten:"Chào hỏi và làm quen",noi:"Gặp người mới",
+boi:"Bạn gặp một người nước ngoài lần đầu — ở lớp, ở khu phố, hay trong chuyến đi. Đây là đoạn hội thoại dùng được ở mọi nơi.",
+cum:[["Nice to meet you.","Rất vui được gặp bạn."],
+["I'm from Vietnam.","Tôi đến từ Việt Nam."],
+["How about you?","Còn bạn thì sao?"],
+["See you later.","Hẹn gặp lại."]],
+luot:[
+{ai:"may",en:"Hello! I don't think we've met. I'm David.",vi:"Xin chào! Hình như mình chưa gặp nhau. Tôi là David."},
+{ai:"ban",en:"Hello David. I'm Nam. Nice to meet you.",vi:"Chào David. Tôi là Nam. Rất vui được gặp anh.",
+thay:[["Nam","Nam"],["Lan","Lan"],["Minh","Minh"]]},
+{ai:"may",en:"Nice to meet you too. Where are you from?",vi:"Tôi cũng vậy. Anh từ đâu tới?"},
+{ai:"ban",en:"I'm from Vietnam. How about you?",vi:"Tôi đến từ Việt Nam. Còn anh?",
+thay:[["Vietnam","Việt Nam"],["Da Nang","Đà Nẵng"],["Hanoi","Hà Nội"]]},
+{ai:"may",en:"I'm from Australia. Is this your first time here?",vi:"Tôi từ Úc. Lần đầu anh tới đây à?"},
+{ai:"ban",en:"Yes, it is. I really like it so far.",vi:"Vâng, lần đầu. Tới giờ tôi thấy thích lắm."},
+{ai:"may",en:"That's great. Well, I have to go. See you around!",vi:"Hay quá. Thôi tôi phải đi. Hẹn gặp lại nhé!"},
+{ai:"ban",en:"See you later. Have a nice day!",vi:"Hẹn gặp lại. Chúc anh một ngày vui!"}],
+meo:"“Nice to meet you” người bản xứ đọc dính thành “nye-tə-MEET-yu”, trọng âm rơi vào MEET. Đọc rời từng chữ nghe rất giáo trình. Và chỉ dùng câu này cho lần ĐẦU gặp — lần sau phải là “Nice to see you”."},
+{id:"cafe",ten:"Gọi đồ ở quán cà phê",noi:"Ở quán",
+boi:"Bạn vào một quán cà phê. Nhân viên hỏi trước, bạn gọi đồ, trả tiền rồi đi. Đoạn này ngắn nhưng dùng gần như mỗi ngày.",
+cum:[["Can I have…, please?","Cho tôi…"],
+["For here or to go?","Uống ở đây hay mang đi?"],
+["Anything else?","Còn gì nữa không ạ?"],
+["Keep the change.","Khỏi thối lại."]],
+luot:[
+{ai:"may",en:"Hi there! What can I get for you?",vi:"Chào anh! Anh dùng gì ạ?"},
+{ai:"ban",en:"Can I have a coffee, please?",vi:"Cho tôi một ly cà phê.",
+thay:[["a coffee","một cà phê"],["a tea","một trà"],["an orange juice","một nước cam"],["a bottle of water","một chai nước"]]},
+{ai:"may",en:"Sure. For here or to go?",vi:"Vâng. Uống ở đây hay mang đi ạ?"},
+{ai:"ban",en:"To go, please.",vi:"Mang đi giúp tôi.",
+thay:[["To go","Mang đi"],["For here","Uống ở đây"]]},
+{ai:"may",en:"Anything else?",vi:"Còn gì nữa không ạ?"},
+{ai:"ban",en:"No, that's all. How much is it?",vi:"Không, thế thôi. Bao nhiêu tiền ạ?"},
+{ai:"may",en:"That's four fifty, please.",vi:"Bốn đồng năm mươi ạ."},
+{ai:"ban",en:"Here you are. Thank you!",vi:"Của anh đây. Cảm ơn nhé!"}],
+meo:"Thêm “please” vào cuối câu gọi đồ là chuyện bắt buộc trong tiếng Anh, không phải cho lịch sự thêm. “Give me a coffee” không sai ngữ pháp nhưng nghe như ra lệnh. Còn “Can I have…” thì dùng được ở mọi quán, mọi nước."},
+{id:"nhahang",ten:"Gọi món ở nhà hàng",noi:"Nhà hàng",
+boi:"Bạn ngồi vào bàn, xem thực đơn, gọi món, rồi xin tính tiền.",
+cum:[["I'd like…","Tôi muốn gọi…"],
+["What do you recommend?","Anh gợi ý món nào?"],
+["I'm allergic to…","Tôi bị dị ứng với…"],
+["Could we have the bill, please?","Cho chúng tôi tính tiền."]],
+luot:[
+{ai:"may",en:"Good evening. Are you ready to order?",vi:"Chào buổi tối. Anh chị gọi món chưa ạ?"},
+{ai:"ban",en:"Not quite. What do you recommend?",vi:"Chưa hẳn. Anh gợi ý món nào?"},
+{ai:"may",en:"The grilled fish is very good today.",vi:"Hôm nay món cá nướng ngon lắm ạ."},
+{ai:"ban",en:"I'd like the grilled fish, please.",vi:"Cho tôi món cá nướng.",
+thay:[["the grilled fish","cá nướng"],["the chicken salad","salad gà"],["the beef noodles","phở bò"],["a vegetarian dish","một món chay"]]},
+{ai:"may",en:"Of course. Anything to drink?",vi:"Vâng ạ. Anh dùng đồ uống gì không?"},
+{ai:"ban",en:"Just water, thank you. And I'm allergic to peanuts.",vi:"Nước lọc thôi, cảm ơn. À tôi bị dị ứng đậu phộng."},
+{ai:"may",en:"Thank you for telling me. I'll let the kitchen know.",vi:"Cảm ơn anh đã báo. Tôi sẽ nói với bếp."},
+{ai:"ban",en:"Could we have the bill, please?",vi:"Cho chúng tôi tính tiền nhé."}],
+meo:"Câu dị ứng phải nói rõ và nói sớm — đây là chỗ duy nhất trong cả đoạn mà nói sai có thể nguy hiểm thật. Nói chậm, tách rõ: “I'm al-LER-gic to PEA-nuts”, trọng âm ở LER và PEA."},
+{id:"hoiduong",ten:"Hỏi đường",noi:"Ngoài phố",
+boi:"Bạn lạc đường và hỏi một người đi bộ. Phần khó không phải ở chỗ hỏi, mà ở chỗ NGHE câu trả lời — nên đoạn này tập nghe mấy chữ chỉ hướng.",
+cum:[["Excuse me, how do I get to…?","Xin lỗi, tới… đi thế nào ạ?"],
+["Go straight on.","Đi thẳng."],
+["Turn left at the corner.","Tới góc thì rẽ trái."],
+["It's about ten minutes on foot.","Đi bộ chừng mười phút."]],
+luot:[
+{ai:"ban",en:"Excuse me, how do I get to the train station?",vi:"Xin lỗi, tới ga tàu đi thế nào ạ?",
+thay:[["the train station","ga tàu"],["the post office","bưu điện"],["the nearest bank","ngân hàng gần nhất"],["the market","chợ"]]},
+{ai:"may",en:"Go straight on, then turn left at the traffic lights.",vi:"Anh đi thẳng, tới đèn giao thông thì rẽ trái."},
+{ai:"ban",en:"Sorry, could you say that again more slowly?",vi:"Xin lỗi, anh nói lại chậm hơn được không?"},
+{ai:"may",en:"Of course. Straight on, then left at the lights. It's on your right.",vi:"Được chứ. Đi thẳng, tới đèn rẽ trái. Nó nằm bên phải anh."},
+{ai:"ban",en:"Is it far from here?",vi:"Có xa đây không ạ?"},
+{ai:"may",en:"No, it's about ten minutes on foot.",vi:"Không, đi bộ chừng mười phút."},
+{ai:"ban",en:"Thank you very much. You've been very helpful.",vi:"Cảm ơn anh nhiều. Anh giúp tôi quá."}],
+meo:"Câu quan trọng nhất đoạn này KHÔNG phải câu hỏi đường, mà là “Could you say that again more slowly?”. Nói được câu đó thì bạn không bao giờ kẹt, vì mọi người đều sẵn lòng nói lại — chỉ cần bạn dám hỏi."},
+{id:"taxi",ten:"Đi taxi",noi:"Trên xe",
+boi:"Bạn lên taxi, nói điểm đến, hỏi giá và trả tiền.",
+cum:[["Could you take me to…?","Cho tôi tới…"],
+["How long does it take?","Mất bao lâu ạ?"],
+["Could you stop here, please?","Dừng ở đây giúp tôi."],
+["Do you take card?","Có nhận thẻ không ạ?"]],
+luot:[
+{ai:"may",en:"Good morning. Where to?",vi:"Chào anh. Anh đi đâu ạ?"},
+{ai:"ban",en:"Could you take me to the airport, please?",vi:"Cho tôi ra sân bay nhé.",
+thay:[["the airport","sân bay"],["this address","địa chỉ này"],["the Grand Hotel","khách sạn Grand"],["the city centre","trung tâm thành phố"]]},
+{ai:"may",en:"No problem. Do you have any luggage?",vi:"Không vấn đề. Anh có hành lý không?"},
+{ai:"ban",en:"Yes, one suitcase. How long does it take?",vi:"Có, một va li. Mất bao lâu ạ?"},
+{ai:"may",en:"About thirty minutes, depending on traffic.",vi:"Chừng ba mươi phút, tuỳ đường đông hay vắng."},
+{ai:"ban",en:"Could you stop here, please?",vi:"Anh dừng ở đây giúp tôi."},
+{ai:"ban",en:"Do you take card?",vi:"Có nhận thẻ không ạ?"},
+{ai:"may",en:"Yes, we do. That'll be twenty dollars.",vi:"Có ạ. Hết hai mươi đô."}],
+meo:"“Could you…?” nghe mềm hơn hẳn “Can you…?”, và với người lạ thì đó mới là mức lịch sự thường. Thêm một chữ “please” ở cuối nữa là đủ lịch sự ở mọi nơi nói tiếng Anh."},
+{id:"khachsan",ten:"Nhận phòng khách sạn",noi:"Khách sạn",
+boi:"Bạn tới khách sạn, nhận phòng, hỏi vài thứ cần biết.",
+cum:[["I have a reservation.","Tôi có đặt phòng."],
+["under the name…","dưới tên…"],
+["What time is breakfast?","Mấy giờ ăn sáng ạ?"],
+["Could I have a wake-up call?","Nhờ gọi báo thức giúp tôi."]],
+luot:[
+{ai:"may",en:"Good afternoon. How can I help you?",vi:"Chào anh. Tôi giúp gì được ạ?"},
+{ai:"ban",en:"I have a reservation under the name Nguyen.",vi:"Tôi có đặt phòng dưới tên Nguyễn.",
+thay:[["Nguyen","Nguyễn"],["Tran","Trần"],["Le","Lê"]]},
+{ai:"may",en:"Let me check. Yes, a double room for three nights.",vi:"Để tôi kiểm tra. Vâng, phòng đôi ba đêm."},
+{ai:"ban",en:"That's right. What time is breakfast?",vi:"Đúng rồi ạ. Mấy giờ ăn sáng?"},
+{ai:"may",en:"Breakfast is from six thirty to ten, on the second floor.",vi:"Ăn sáng từ sáu rưỡi tới mười giờ, ở tầng hai."},
+{ai:"ban",en:"Could I have a wake-up call at six, please?",vi:"Nhờ gọi báo thức tôi lúc sáu giờ nhé."},
+{ai:"may",en:"Certainly. Here's your key card. Room 304.",vi:"Chắc chắn rồi. Thẻ phòng của anh đây. Phòng 304."},
+{ai:"ban",en:"Thank you. Have a good day.",vi:"Cảm ơn. Chúc anh một ngày tốt lành."}],
+meo:"Đánh vần tên cho người nước ngoài là việc gần như lần nào cũng phải làm. Tập sẵn: “N for November, G for Golf…”. Phần Bảng chữ cái A–Z trong app có đủ tên gọi từng chữ để tập chỗ này."},
+{id:"bacsi",ten:"Đi khám bệnh",noi:"Phòng khám",
+boi:"Bạn đi khám, tả chỗ đau, nghe dặn dò. Đây là tình huống mà nói sai thì phiền thật, nên câu nào cũng ngắn và rõ.",
+cum:[["I don't feel well.","Tôi thấy không khoẻ."],
+["It hurts here.","Chỗ này đau."],
+["for three days now","được ba hôm rồi"],
+["How often should I take it?","Uống mấy lần một ngày ạ?"]],
+luot:[
+{ai:"may",en:"Hello. What seems to be the problem?",vi:"Chào bác. Bác thấy trong người thế nào?"},
+{ai:"ban",en:"I don't feel well. I have a headache.",vi:"Tôi thấy không khoẻ. Tôi bị đau đầu.",
+thay:[["a headache","đau đầu"],["a sore throat","đau họng"],["a fever","sốt"],["a stomach ache","đau bụng"],["a cough","ho"]]},
+{ai:"may",en:"How long have you had it?",vi:"Bác bị bao lâu rồi?"},
+{ai:"ban",en:"For three days now.",vi:"Được ba hôm rồi.",
+thay:[["three days","ba ngày"],["a week","một tuần"],["two days","hai ngày"]]},
+{ai:"may",en:"Does it hurt when I press here?",vi:"Tôi ấn vào đây bác có đau không?"},
+{ai:"ban",en:"Yes, it hurts here.",vi:"Có, chỗ này đau."},
+{ai:"may",en:"I'll give you some medicine. Take it twice a day after meals.",vi:"Tôi kê thuốc cho bác. Uống hai lần một ngày sau khi ăn."},
+{ai:"ban",en:"Twice a day after meals. Thank you, doctor.",vi:"Hai lần một ngày sau khi ăn. Cảm ơn bác sĩ."}],
+meo:"Nhắc lại lời dặn của bác sĩ bằng chính lời mình — “Twice a day after meals” — là thói quen tốt nhất trong cả đoạn này. Vừa chắc mình nghe đúng, vừa để người ta sửa ngay nếu mình nghe nhầm."},
+{id:"muasam",ten:"Mua sắm và đổi hàng",noi:"Cửa hàng",
+boi:"Bạn mua một món đồ, hỏi cỡ khác, rồi hôm sau mang ra đổi.",
+cum:[["I'm just looking, thanks.","Tôi xem thôi, cảm ơn."],
+["Do you have this in a larger size?","Cái này có cỡ lớn hơn không?"],
+["Can I try it on?","Tôi mặc thử được không?"],
+["I'd like to return this.","Tôi muốn trả lại cái này."]],
+luot:[
+{ai:"may",en:"Hi, can I help you find anything?",vi:"Chào anh, anh cần tìm gì không ạ?"},
+{ai:"ban",en:"I'm just looking, thanks.",vi:"Tôi xem thôi, cảm ơn."},
+{ai:"ban",en:"Actually, do you have this in a larger size?",vi:"À mà cái này có cỡ lớn hơn không ạ?",
+thay:[["a larger size","cỡ lớn hơn"],["a smaller size","cỡ nhỏ hơn"],["another colour","màu khác"]]},
+{ai:"may",en:"Let me check. Yes, here you are.",vi:"Để tôi xem. Có đây ạ."},
+{ai:"ban",en:"Can I try it on?",vi:"Tôi mặc thử được không?"},
+{ai:"may",en:"Of course. The fitting room is over there.",vi:"Được chứ. Phòng thử ở đằng kia ạ."},
+{ai:"ban",en:"I'd like to return this, please. It doesn't fit.",vi:"Tôi muốn trả lại cái này. Nó không vừa."},
+{ai:"may",en:"No problem. Do you have the receipt?",vi:"Không sao ạ. Anh có giữ hoá đơn không?"}],
+meo:"“I'm just looking” là câu cứu nguy khi nhân viên bám theo mà bạn chưa muốn mua. Nói kèm một nụ cười là đủ lịch sự, không cần giải thích thêm gì cả."},
+{id:"dienthoai",ten:"Gọi điện thoại và hẹn gặp",noi:"Qua điện thoại",
+boi:"Nói điện thoại khó hơn nói trực tiếp vì không nhìn được mặt người ta. Đoạn này có sẵn mấy câu để xin nói lại khi nghe không rõ.",
+cum:[["Hello, this is Nam speaking.","Alô, Nam đây ạ."],
+["Could I speak to…?","Cho tôi gặp… được không ạ?"],
+["Sorry, I didn't catch that.","Xin lỗi, tôi nghe không rõ."],
+["Would Tuesday work for you?","Thứ Ba anh có tiện không?"]],
+luot:[
+{ai:"may",en:"Good morning, Green Clinic. How can I help you?",vi:"Chào buổi sáng, phòng khám Green nghe ạ."},
+{ai:"ban",en:"Hello, this is Nam speaking. I'd like to make an appointment.",vi:"Alô, Nam đây ạ. Tôi muốn đặt lịch hẹn.",
+thay:[["make an appointment","đặt lịch hẹn"],["change my appointment","đổi lịch hẹn"],["cancel my appointment","huỷ lịch hẹn"]]},
+{ai:"may",en:"Certainly. Would Tuesday at two work for you?",vi:"Vâng ạ. Thứ Ba lúc hai giờ anh có tiện không?"},
+{ai:"ban",en:"Sorry, I didn't catch that. Could you repeat it?",vi:"Xin lỗi, tôi nghe không rõ. Anh nhắc lại giúp ạ?"},
+{ai:"may",en:"Of course. Tuesday, the fifth, at two o'clock.",vi:"Vâng. Thứ Ba ngày mùng năm, lúc hai giờ."},
+{ai:"ban",en:"Tuesday at two. That works for me.",vi:"Thứ Ba hai giờ. Tôi tiện ạ."},
+{ai:"may",en:"Great. Could I take your phone number?",vi:"Tốt ạ. Cho tôi xin số điện thoại?"},
+{ai:"ban",en:"Yes, it's oh-nine-oh, double two, five, three…",vi:"Vâng, số là không chín không, hai hai, năm ba…"}],
+meo:"Nhắc lại mốc hẹn bằng lời mình — “Tuesday at two” — là việc phải làm mỗi lần hẹn qua điện thoại. Nghe nhầm ngày giờ là lỗi tốn kém nhất, mà nhắc lại một câu là tránh được hẳn."},
+{id:"sanbay",ten:"Ở sân bay",noi:"Sân bay",
+boi:"Làm thủ tục, gửi hành lý, và trả lời mấy câu hỏi quen thuộc ở cửa nhập cảnh.",
+cum:[["I'd like to check in, please.","Tôi muốn làm thủ tục."],
+["an aisle seat / a window seat","ghế lối đi / ghế cạnh cửa sổ"],
+["I'm here on holiday.","Tôi tới đây du lịch."],
+["Where is the baggage claim?","Chỗ lấy hành lý ở đâu ạ?"]],
+luot:[
+{ai:"may",en:"Good morning. May I see your passport, please?",vi:"Chào anh. Cho tôi xem hộ chiếu ạ?"},
+{ai:"ban",en:"Here you are. I'd like to check in, please.",vi:"Của chị đây. Tôi muốn làm thủ tục."},
+{ai:"may",en:"Thank you. Are you checking any bags?",vi:"Cảm ơn anh. Anh có gửi hành lý không?"},
+{ai:"ban",en:"Yes, just one suitcase.",vi:"Có, một va li thôi.",
+thay:[["one suitcase","một va li"],["two bags","hai túi"],["no bags","không có hành lý"]]},
+{ai:"may",en:"Would you prefer a window or an aisle seat?",vi:"Anh thích ghế cạnh cửa sổ hay ghế lối đi?"},
+{ai:"ban",en:"An aisle seat, please.",vi:"Cho tôi ghế lối đi.",
+thay:[["An aisle seat","Ghế lối đi"],["A window seat","Ghế cạnh cửa sổ"]]},
+{ai:"may",en:"What's the purpose of your visit?",vi:"Mục đích chuyến đi của anh là gì?"},
+{ai:"ban",en:"I'm here on holiday, for two weeks.",vi:"Tôi tới du lịch, hai tuần."}],
+meo:"Ở cửa nhập cảnh, câu trả lời càng NGẮN càng tốt — “On holiday”, “Two weeks”, “At the Grand Hotel”. Giải thích dài không giúp gì cả, mà còn dễ nói sai. Người ta chỉ cần đúng ba thông tin ấy."},
+{id:"hangxom",ten:"Chuyện phiếm với hàng xóm",noi:"Ngoài ngõ",
+boi:"Gặp hàng xóm người nước ngoài. Chuyện phiếm tiếng Anh gần như luôn bắt đầu bằng thời tiết — đây không phải chuyện vô duyên, đó là cách mở lời có sẵn khuôn.",
+cum:[["Lovely day, isn't it?","Hôm nay đẹp trời nhỉ?"],
+["How's everything going?","Dạo này sao rồi?"],
+["Not too bad, thanks.","Cũng được, cảm ơn."],
+["Take care!","Giữ gìn sức khoẻ nhé!"]],
+luot:[
+{ai:"may",en:"Morning! Lovely day, isn't it?",vi:"Chào bác! Hôm nay đẹp trời nhỉ?"},
+{ai:"ban",en:"It is. Much better than yesterday.",vi:"Đúng thế. Đẹp hơn hôm qua nhiều."},
+{ai:"may",en:"How's everything going?",vi:"Dạo này bác sao rồi?"},
+{ai:"ban",en:"Not too bad, thanks. And you?",vi:"Cũng được, cảm ơn. Còn bác?",
+thay:[["Not too bad","Cũng được"],["Pretty good","Khá ổn"],["Can't complain","Cũng chẳng có gì phàn nàn"]]},
+{ai:"may",en:"Busy, as always. The garden needs work.",vi:"Vẫn bận như mọi khi. Vườn tược còn bề bộn."},
+{ai:"ban",en:"I know what you mean. Mine too.",vi:"Tôi hiểu mà. Vườn tôi cũng vậy."},
+{ai:"may",en:"Well, I'd better get going. See you soon!",vi:"Thôi tôi đi đây. Gặp lại bác sau nhé!"},
+{ai:"ban",en:"See you. Take care!",vi:"Chào bác. Giữ gìn sức khoẻ nhé!"}],
+meo:"“Lovely day, isn't it?” không phải câu hỏi thật — không ai chờ bạn bàn về thời tiết. Nó là lời chào. Trả lời ngắn rồi hỏi lại là đủ, đúng như đoạn trên."},
+{id:"hieuthuoc",ten:"Ở hiệu thuốc",noi:"Hiệu thuốc",
+boi:"Mua thuốc không cần đơn, tả triệu chứng, hỏi cách dùng.",
+cum:[["Do you have anything for…?","Có thuốc gì cho… không ạ?"],
+["Is it available without a prescription?","Thuốc này có cần đơn không ạ?"],
+["Are there any side effects?","Có tác dụng phụ gì không ạ?"],
+["Take one tablet every eight hours.","Uống một viên mỗi tám tiếng."]],
+luot:[
+{ai:"may",en:"Hello. How can I help?",vi:"Chào bác. Bác cần gì ạ?"},
+{ai:"ban",en:"Do you have anything for a cough?",vi:"Có thuốc gì trị ho không ạ?",
+thay:[["a cough","ho"],["a headache","đau đầu"],["a cold","cảm lạnh"],["an upset stomach","đau bụng"]]},
+{ai:"may",en:"This syrup works well. Have you taken it before?",vi:"Si rô này tốt ạ. Bác dùng bao giờ chưa?"},
+{ai:"ban",en:"No, I haven't. Is it available without a prescription?",vi:"Chưa ạ. Thuốc này có cần đơn không?"},
+{ai:"may",en:"No prescription needed. Take one spoon three times a day.",vi:"Không cần đơn. Uống một thìa, ngày ba lần."},
+{ai:"ban",en:"Are there any side effects?",vi:"Có tác dụng phụ gì không ạ?"},
+{ai:"may",en:"It may make you a little sleepy.",vi:"Có thể hơi buồn ngủ ạ."},
+{ai:"ban",en:"I see. I'll take it, thank you.",vi:"Tôi hiểu rồi. Tôi lấy ạ, cảm ơn."}],
+meo:"Hỏi “Are there any side effects?” là câu nên thành thói quen, nhất là khi còn đang uống thuốc khác. Dược sĩ nào cũng chờ câu ấy và trả lời rất rõ."},
+{id:"nganhang",ten:"Ngân hàng và đổi tiền",noi:"Ngân hàng",
+boi:"Đổi tiền, rút tiền, hỏi phí.",
+cum:[["I'd like to change some money.","Tôi muốn đổi tiền."],
+["What's the exchange rate today?","Hôm nay tỷ giá bao nhiêu ạ?"],
+["Is there a fee?","Có mất phí không ạ?"],
+["Could I have smaller notes?","Cho tôi tờ nhỏ hơn được không?"]],
+luot:[
+{ai:"may",en:"Good afternoon. How can I help you today?",vi:"Chào bác. Hôm nay bác cần gì ạ?"},
+{ai:"ban",en:"I'd like to change some money, please.",vi:"Tôi muốn đổi ít tiền ạ."},
+{ai:"may",en:"Certainly. How much would you like to change?",vi:"Vâng ạ. Bác đổi bao nhiêu?"},
+{ai:"ban",en:"Two hundred dollars. What's the exchange rate today?",vi:"Hai trăm đô. Hôm nay tỷ giá bao nhiêu ạ?",
+thay:[["Two hundred dollars","Hai trăm đô"],["One hundred euros","Một trăm euro"],["Fifty pounds","Năm mươi bảng"]]},
+{ai:"may",en:"It's twenty-five thousand to the dollar.",vi:"Hai mươi lăm nghìn một đô ạ."},
+{ai:"ban",en:"Is there a fee?",vi:"Có mất phí không ạ?"},
+{ai:"may",en:"There's a small service charge of two dollars.",vi:"Có phí dịch vụ nhỏ hai đô ạ."},
+{ai:"ban",en:"That's fine. Could I have smaller notes, please?",vi:"Không sao. Cho tôi tờ nhỏ hơn nhé?"}],
+meo:"Số tiền là chỗ nghe nhầm nhiều nhất, vì “thirteen” và “thirty” rất giống nhau. Mẹo của người bản xứ: thir-TEEN nhấn ở đuôi, THIR-ty nhấn ở đầu. Nghe không chắc thì cứ nhờ người ta viết ra."},
+{id:"veTau",ten:"Mua vé tàu xe",noi:"Nhà ga",
+boi:"Mua vé, hỏi giờ chạy, hỏi sân ga.",
+cum:[["A return ticket to…, please.","Cho tôi vé khứ hồi đi…"],
+["What time does the next train leave?","Chuyến sau mấy giờ chạy ạ?"],
+["Which platform is it?","Sân ga số mấy ạ?"],
+["Do I need to change trains?","Tôi có phải đổi tàu không ạ?"]],
+luot:[
+{ai:"ban",en:"A return ticket to Hue, please.",vi:"Cho tôi vé khứ hồi đi Huế.",
+thay:[["A return ticket","Vé khứ hồi"],["A single ticket","Vé một chiều"],["Two tickets","Hai vé"]]},
+{ai:"may",en:"That's forty dollars. When are you travelling back?",vi:"Bốn mươi đô ạ. Bác về hôm nào?"},
+{ai:"ban",en:"On Sunday evening.",vi:"Tối Chủ nhật."},
+{ai:"may",en:"Here you are. Platform three.",vi:"Vé của bác đây. Sân ga số ba."},
+{ai:"ban",en:"What time does the next train leave?",vi:"Chuyến sau mấy giờ chạy ạ?"},
+{ai:"may",en:"At ten forty-five, in about twenty minutes.",vi:"Mười giờ bốn lăm, khoảng hai mươi phút nữa."},
+{ai:"ban",en:"Do I need to change trains?",vi:"Tôi có phải đổi tàu không ạ?"},
+{ai:"may",en:"No, it's direct. Have a good trip!",vi:"Không ạ, tàu chạy thẳng. Chúc bác đi vui!"}],
+meo:"“Return” ở Anh là vé khứ hồi; ở Mỹ người ta nói “round trip”. Cả hai đều hiểu được ở cả hai nơi, nên cứ dùng cái nào bạn nhớ chắc hơn."},
+{id:"giadinh",ten:"Gọi video cho con cháu ở xa",noi:"Ở nhà",
+boi:"Con cháu sống ở nước ngoài, cháu nói tiếng Anh nhiều hơn tiếng Việt. Đoạn này là mấy câu dùng trong cuộc gọi video — ngắn, ấm, và dễ nhớ.",
+cum:[["Can you hear me?","Con nghe rõ không?"],
+["You've grown so much!","Lớn quá rồi!"],
+["How is school going?","Đi học thế nào rồi?"],
+["I miss you.","Ông bà nhớ con."]],
+luot:[
+{ai:"may",en:"Hi Grandpa! Can you see me?",vi:"Chào ông! Ông thấy con không?"},
+{ai:"ban",en:"Yes, I can see you. Can you hear me?",vi:"Có, ông thấy rồi. Con nghe rõ ông không?"},
+{ai:"may",en:"Yes! How are you?",vi:"Rõ ạ! Ông khoẻ không?"},
+{ai:"ban",en:"I'm fine, thank you. You've grown so much!",vi:"Ông khoẻ. Con lớn quá rồi!"},
+{ai:"may",en:"I'm nine now!",vi:"Con chín tuổi rồi ạ!"},
+{ai:"ban",en:"Nine already. How is school going?",vi:"Chín tuổi rồi cơ à. Đi học thế nào rồi con?"},
+{ai:"may",en:"It's good. I like maths.",vi:"Tốt ạ. Con thích môn toán."},
+{ai:"ban",en:"That's wonderful. I miss you. See you soon.",vi:"Giỏi lắm. Ông nhớ con. Gặp lại con sau nhé."}],
+meo:"Trẻ con nói nhanh và nuốt chữ hơn người lớn nhiều. Hai câu cứu nguy cho cả cuộc gọi: “Say that again, slowly?” và “What does that mean?” — hỏi hai câu ấy là bình thường, cháu nào cũng vui vẻ nói lại."},
+{id:"sucoVat",ten:"Khi gặp sự cố",noi:"Bất cứ đâu",
+boi:"Mất đồ, lạc đường, cần giúp. Đây là đoạn đáng học thuộc nhất, vì lúc cần tới nó thì người ta đang hoảng và không còn đầu óc ghép câu.",
+cum:[["Excuse me, can you help me?","Xin lỗi, giúp tôi được không?"],
+["I've lost my…","Tôi bị mất…"],
+["I don't speak much English.","Tôi nói tiếng Anh không nhiều."],
+["Could you call this number for me?","Gọi giúp tôi số này được không?"]],
+luot:[
+{ai:"ban",en:"Excuse me, can you help me?",vi:"Xin lỗi, anh giúp tôi được không?"},
+{ai:"may",en:"Of course. What's wrong?",vi:"Được chứ ạ. Có chuyện gì vậy?"},
+{ai:"ban",en:"I've lost my phone. I don't speak much English.",vi:"Tôi mất điện thoại. Tôi nói tiếng Anh không nhiều.",
+thay:[["my phone","điện thoại"],["my wallet","cái ví"],["my passport","hộ chiếu"],["my bag","cái túi"]]},
+{ai:"may",en:"That's all right. Take your time. Where did you last see it?",vi:"Không sao đâu. Bác cứ từ từ. Lần cuối bác thấy nó ở đâu?"},
+{ai:"ban",en:"On the bus, I think. About an hour ago.",vi:"Trên xe buýt thì phải. Khoảng một tiếng trước."},
+{ai:"may",en:"Let's go to the information desk. They can help.",vi:"Mình ra quầy thông tin nhé. Họ giúp được."},
+{ai:"ban",en:"Thank you. Could you call this number for me?",vi:"Cảm ơn anh. Anh gọi giúp tôi số này được không?"},
+{ai:"may",en:"Sure, no problem.",vi:"Được chứ, không sao cả."}],
+meo:"Câu “I don't speak much English” nói sớm là tốt, không phải xấu hổ. Nói ra thì người ta tự động nói chậm lại và chọn từ dễ hơn — đó đúng là thứ bạn cần lúc ấy."}
+];
+const NOI_NGA=[
+{id:"ru-chao",ten:"Chào hỏi và làm quen",noi:"Gặp người mới",
+boi:"Mấy câu đầu tiên khi gặp người Nga. Ngắn, và dùng được ở mọi nơi.",
+cum:[["Здра́вствуйте!","Xin chào! (trang trọng)","Zdrávstvuyte"],
+["Меня́ зову́т…","Tôi tên là…","Minyá zavút"],
+["О́чень прия́тно.","Rất hân hạnh.","Óchen' priyátna"],
+["До свида́ния!","Tạm biệt!","Da svidániya"]],
+luot:[
+{ai:"may",en:"Здра́вствуйте! Меня́ зову́т Ива́н.",pa:"Zdrávstvuyte! Minyá zavút Iván.",vi:"Xin chào! Tôi tên là Ivan."},
+{ai:"ban",en:"Здра́вствуйте! Меня́ зову́т Нам.",pa:"Zdrávstvuyte! Minyá zavút Nam.",vi:"Xin chào! Tôi tên là Nam.",
+thay:[["Нам","Nam"],["Лан","Lan"],["Минь","Minh"]]},
+{ai:"may",en:"О́чень прия́тно. Отку́да вы?",pa:"Óchen' priyátna. Atkúda vy?",vi:"Rất hân hạnh. Anh từ đâu tới?"},
+{ai:"ban",en:"Я из Вьетна́ма.",pa:"Ya iz V'yetnáma.",vi:"Tôi đến từ Việt Nam."},
+{ai:"may",en:"Вы говори́те по-ру́сски?",pa:"Vy gavaríte pa-rúski?",vi:"Anh nói tiếng Nga không?"},
+{ai:"ban",en:"Немно́го. Я учу́ ру́сский язы́к.",pa:"Nimnóga. Ya uchú rúskiy yizýk.",vi:"Một chút thôi. Tôi đang học tiếng Nga."},
+{ai:"may",en:"Хорошо́! До свида́ния!",pa:"Harashó! Da svidániya!",vi:"Tốt quá! Tạm biệt nhé!"},
+{ai:"ban",en:"До свида́ния!",pa:"Da svidániya!",vi:"Tạm biệt!"}],
+meo:"Здра́вствуйте dài và khó, người mới hay né. Mẹo của lớp tiếng Nga: bỏ hẳn chữ в thứ nhất khi nói — người Nga cũng nuốt nó, nghe ra “zdrá-stvuy-tye”. Thân mật thì chỉ cần Приве́т."},
+{id:"ru-quan",ten:"Gọi đồ ở quán",noi:"Quán ăn",
+boi:"Gọi đồ, hỏi giá, trả tiền. Chú ý: tiếng Nga đổi đuôi danh từ khi làm tân ngữ, nên câu gọi đồ nghe hơi khác từ điển.",
+cum:[["Да́йте, пожа́луйста…","Cho tôi…","Dáyte, pazhálusta"],
+["Ско́лько сто́ит?","Bao nhiêu tiền?","Skól'ka stóit"],
+["Э́то всё.","Thế thôi ạ.","Éta vsyo"],
+["Спаси́бо!","Cảm ơn!","Spasíba"]],
+luot:[
+{ai:"may",en:"Здра́вствуйте! Что вы хоти́те?",pa:"Zdrávstvuyte! Shto vy hatíte?",vi:"Chào anh! Anh dùng gì ạ?"},
+{ai:"ban",en:"Да́йте, пожа́луйста, ко́фе.",pa:"Dáyte, pazhálusta, kófe.",vi:"Cho tôi một cà phê.",
+thay:[["ко́фе","cà phê"],["чай","trà"],["во́ду","nước"],["сок","nước ép"]]},
+{ai:"may",en:"Что-нибу́дь ещё?",pa:"Shto-nibút' yeshchó?",vi:"Còn gì nữa không ạ?"},
+{ai:"ban",en:"Нет, э́то всё. Ско́лько сто́ит?",pa:"Net, éta vsyo. Skól'ka stóit?",vi:"Không, thế thôi. Bao nhiêu tiền ạ?"},
+{ai:"may",en:"Две́сти рубле́й.",pa:"Dvésti rubléy.",vi:"Hai trăm rúp."},
+{ai:"ban",en:"Вот, пожа́луйста. Спаси́бо!",pa:"Vot, pazhálusta. Spasíba!",vi:"Đây ạ. Cảm ơn!"}],
+meo:"пожа́луйста là chữ vạn năng: vừa là “làm ơn”, vừa là “của anh đây”, vừa là “không có gì”. Nhét nó vào câu nào cũng lịch sự hẳn lên."},
+{id:"ru-duong",ten:"Hỏi đường",noi:"Ngoài phố",
+boi:"Hỏi đường và nghe chỉ dẫn. Phần khó là nghe, nên trong đoạn có sẵn câu xin nói chậm lại.",
+cum:[["Извини́те, где…?","Xin lỗi, … ở đâu ạ?","Izviníte, gdye"],
+["Иди́те пря́мо.","Anh đi thẳng.","Idíte pryáma"],
+["Напра́во / нале́во","Bên phải / bên trái","Napráva / naléva"],
+["Говори́те ме́дленнее, пожа́луйста.","Anh nói chậm hơn giúp tôi.","Gavaríte médlennee, pazhálusta"]],
+luot:[
+{ai:"ban",en:"Извини́те, где метро́?",pa:"Izviníte, gdye mitró?",vi:"Xin lỗi, ga tàu điện ngầm ở đâu ạ?",
+thay:[["метро́","tàu điện ngầm"],["вокза́л","nhà ga"],["апте́ка","hiệu thuốc"],["банк","ngân hàng"]]},
+{ai:"may",en:"Иди́те пря́мо, пото́м напра́во.",pa:"Idíte pryáma, patóm napráva.",vi:"Anh đi thẳng, rồi rẽ phải."},
+{ai:"ban",en:"Говори́те ме́дленнее, пожа́луйста.",pa:"Gavaríte médlennee, pazhálusta.",vi:"Anh nói chậm hơn giúp tôi."},
+{ai:"may",en:"Пря́мо… пото́м напра́во. Э́то бли́зко.",pa:"Pryáma… patóm napráva. Éta blízka.",vi:"Đi thẳng… rồi rẽ phải. Gần đây thôi."},
+{ai:"ban",en:"Большо́е спаси́бо!",pa:"Bal'shóye spasíba!",vi:"Cảm ơn anh nhiều!"}],
+meo:"Câu đáng thuộc nhất đoạn này là Говори́те ме́дленнее — nói được nó thì không bao giờ kẹt, vì ai cũng sẵn lòng nói lại chậm hơn."},
+{id:"ru-mua",ten:"Mua sắm",noi:"Cửa hàng",
+boi:"Hỏi giá, hỏi cỡ, trả tiền.",
+cum:[["Ско́лько э́то сто́ит?","Cái này bao nhiêu?","Skól'ka éta stóit"],
+["Мо́жно посмотре́ть?","Cho tôi xem được không?","Mózhna pasmatrét'"],
+["Э́то до́рого.","Đắt quá.","Éta dóraga"],
+["Я возьму́ э́то.","Tôi lấy cái này.","Ya vaz'mú éta"]],
+luot:[
+{ai:"may",en:"Здра́вствуйте! Вам помо́чь?",pa:"Zdrávstvuyte! Vam pamóch'?",vi:"Chào anh! Anh cần giúp gì không?"},
+{ai:"ban",en:"Мо́жно посмотре́ть э́то?",pa:"Mózhna pasmatrét' éta?",vi:"Cho tôi xem cái này được không?"},
+{ai:"may",en:"Коне́чно, пожа́луйста.",pa:"Kanéshna, pazhálusta.",vi:"Tất nhiên rồi, của anh đây."},
+{ai:"ban",en:"Ско́лько э́то сто́ит?",pa:"Skól'ka éta stóit?",vi:"Cái này bao nhiêu tiền ạ?"},
+{ai:"may",en:"Ты́сяча рубле́й.",pa:"Týsyacha rubléy.",vi:"Một nghìn rúp."},
+{ai:"ban",en:"Хорошо́, я возьму́ э́то.",pa:"Harashó, ya vaz'mú éta.",vi:"Được, tôi lấy cái này."}],
+meo:"Коне́чно viết có ч nhưng đọc là “ka-NYÉSH-na” — một trong vài chữ tiếng Nga đọc lệch hẳn mặt chữ. Thuộc riêng chữ này, đừng suy từ chính tả."},
+{id:"ru-taxi",ten:"Đi taxi",noi:"Trên xe",
+boi:"Nói điểm đến, hỏi giá, xuống xe.",
+cum:[["В аэропо́рт, пожа́луйста.","Cho tôi ra sân bay.","V aerapórt, pazhálusta"],
+["Ско́лько бу́дет сто́ить?","Hết bao nhiêu ạ?","Skól'ka búdit stóit'"],
+["Останови́тесь здесь.","Dừng ở đây giúp tôi.","Astanavítis' zdyes'"],
+["Сда́чи не на́до.","Khỏi thối lại.","Sdáchi ni náda"]],
+luot:[
+{ai:"may",en:"Здра́вствуйте! Куда́ е́дем?",pa:"Zdrávstvuyte! Kudá yédim?",vi:"Chào anh! Mình đi đâu ạ?"},
+{ai:"ban",en:"В аэропо́рт, пожа́луйста.",pa:"V aerapórt, pazhálusta.",vi:"Cho tôi ra sân bay.",
+thay:[["аэропо́рт","sân bay"],["центр","trung tâm"],["вокза́л","nhà ga"]]},
+{ai:"may",en:"Хорошо́. Э́то два́дцать мину́т.",pa:"Harashó. Éta dvádtsat' minút.",vi:"Được ạ. Chừng hai mươi phút."},
+{ai:"ban",en:"Ско́лько бу́дет сто́ить?",pa:"Skól'ka búdit stóit'?",vi:"Hết bao nhiêu ạ?"},
+{ai:"may",en:"Пятьсо́т рубле́й.",pa:"Pyat'sót rubléy.",vi:"Năm trăm rúp."},
+{ai:"ban",en:"Останови́тесь здесь, пожа́луйста.",pa:"Astanavítis' zdyes', pazhálusta.",vi:"Anh dừng ở đây giúp tôi."}],
+meo:"Tên nơi chốn sau в phải đổi đuôi: аэропо́рт thành в аэропо́рт thì giữ nguyên, nhưng Москва́ thành в Москву́ khi nói đi tới. Lúc chưa chắc, cứ nói tên trơ ra — tài xế vẫn hiểu."},
+{id:"ru-khachsan",ten:"Nhận phòng khách sạn",noi:"Khách sạn",
+boi:"Nhận phòng, hỏi giờ ăn sáng, hỏi wifi.",
+cum:[["У меня́ есть бронь.","Tôi có đặt phòng.","U minyá yest' bron'"],
+["Во ско́лько за́втрак?","Mấy giờ ăn sáng ạ?","Va skól'ka záftrak"],
+["Како́й паро́ль от ва́й-фа́я?","Mật khẩu wifi là gì ạ?","Kakóy paról' at váy-fáya"],
+["Спаси́бо большо́е!","Cảm ơn nhiều!","Spasíba bal'shóye"]],
+luot:[
+{ai:"may",en:"До́брый день! Чем могу́ помо́чь?",pa:"Dóbryy den'! Chem magú pamóch'?",vi:"Chào anh! Tôi giúp gì được ạ?"},
+{ai:"ban",en:"У меня́ есть бронь на фами́лию Нгуе́н.",pa:"U minyá yest' bron' na famíliyu Nguyén.",vi:"Tôi có đặt phòng dưới họ Nguyễn."},
+{ai:"may",en:"Да, есть. Ваш па́спорт, пожа́луйста.",pa:"Da, yest'. Vash pásport, pazhálusta.",vi:"Vâng, có ạ. Cho tôi xin hộ chiếu."},
+{ai:"ban",en:"Вот, пожа́луйста. Во ско́лько за́втрак?",pa:"Vot, pazhálusta. Va skól'ka záftrak?",vi:"Của chị đây. Mấy giờ ăn sáng ạ?"},
+{ai:"may",en:"С семи́ до десяти́, на второ́м этаже́.",pa:"S simí da disití, na vtaróm etazhé.",vi:"Từ bảy tới mười giờ, ở tầng hai."},
+{ai:"ban",en:"Спаси́бо большо́е!",pa:"Spasíba bal'shóye!",vi:"Cảm ơn chị nhiều!"}],
+meo:"Đánh vần họ tên cho người Nga là việc gần như lần nào cũng phải làm. Tập sẵn tên từng chữ Kirin trong phần Bảng chữ cái — đó đúng là chỗ dùng tới nó."}
+];
+const NOI_TRUNG=[
+{id:"zh-chao",ten:"Chào hỏi và làm quen",noi:"Gặp người mới",
+boi:"Mấy câu mở đầu với người Trung Quốc. Chú ý thanh điệu — sai thanh là ra chữ khác hẳn.",
+cum:[["你好！","Xin chào!","nǐ hǎo"],
+["我叫…","Tôi tên là…","wǒ jiào"],
+["很高兴认识你。","Rất vui được gặp bạn.","hěn gāoxìng rènshi nǐ"],
+["再见！","Tạm biệt!","zàijiàn"]],
+luot:[
+{ai:"may",en:"你好！我叫李明。",pa:"Nǐ hǎo! Wǒ jiào Lǐ Míng.",vi:"Xin chào! Tôi tên là Lý Minh."},
+{ai:"ban",en:"你好！我叫阿南。",pa:"Nǐ hǎo! Wǒ jiào Ā Nán.",vi:"Xin chào! Tôi tên là A Nam.",
+thay:[["阿南","A Nam"],["阿兰","A Lan"],["阿明","A Minh"]]},
+{ai:"may",en:"很高兴认识你。你是哪国人？",pa:"Hěn gāoxìng rènshi nǐ. Nǐ shì nǎ guó rén?",vi:"Rất vui được gặp bạn. Bạn là người nước nào?"},
+{ai:"ban",en:"我是越南人。",pa:"Wǒ shì Yuènán rén.",vi:"Tôi là người Việt Nam."},
+{ai:"may",en:"你的中文很好！",pa:"Nǐ de Zhōngwén hěn hǎo!",vi:"Tiếng Trung của bạn tốt lắm!"},
+{ai:"ban",en:"哪里哪里，我在学习。",pa:"Nǎlǐ nǎlǐ, wǒ zài xuéxí.",vi:"Đâu có đâu, tôi đang học mà."},
+{ai:"may",en:"好的，再见！",pa:"Hǎo de, zàijiàn!",vi:"Được rồi, tạm biệt nhé!"},
+{ai:"ban",en:"再见！",pa:"Zàijiàn!",vi:"Tạm biệt!"}],
+meo:"Được khen tiếng Trung giỏi thì đừng nói 谢谢 — người Trung Quốc đáp lại bằng 哪里哪里 (đâu có đâu). Khiêm tốn là phép lịch sự mặc định ở đây, nhận lời khen thẳng nghe hơi vô duyên."},
+{id:"zh-quan",ten:"Gọi món ở quán",noi:"Quán ăn",
+boi:"Gọi món, hỏi cay hay không, tính tiền.",
+cum:[["我要…","Tôi muốn…","wǒ yào"],
+["这个多少钱？","Cái này bao nhiêu tiền?","zhège duōshao qián"],
+["不要辣。","Đừng cay.","bú yào là"],
+["买单！","Tính tiền!","mǎidān"]],
+luot:[
+{ai:"may",en:"您好，要点什么？",pa:"Nín hǎo, yào diǎn shénme?",vi:"Chào anh, anh gọi gì ạ?"},
+{ai:"ban",en:"我要一碗牛肉面。",pa:"Wǒ yào yì wǎn niúròu miàn.",vi:"Cho tôi một bát mì bò.",
+thay:[["牛肉面","mì bò"],["炒饭","cơm rang"],["饺子","sủi cảo"],["青菜","rau xanh"]]},
+{ai:"may",en:"要辣的吗？",pa:"Yào là de ma?",vi:"Anh ăn cay không?"},
+{ai:"ban",en:"不要辣，谢谢。",pa:"Bú yào là, xièxie.",vi:"Đừng cay, cảm ơn."},
+{ai:"may",en:"好的，请稍等。",pa:"Hǎo de, qǐng shāo děng.",vi:"Vâng, anh đợi chút ạ."},
+{ai:"ban",en:"买单！这个多少钱？",pa:"Mǎidān! Zhège duōshao qián?",vi:"Tính tiền! Hết bao nhiêu ạ?"}],
+meo:"不 đọc là bù, nhưng đứng trước một chữ thanh bốn thì đổi thành bú — 不要 đọc “bú yào”. Đây là luật đổi thanh, không phải ngoại lệ lẻ; nói đúng chỗ này là nghe rất khác."},
+{id:"zh-duong",ten:"Hỏi đường",noi:"Ngoài phố",
+boi:"Hỏi đường và nghe chỉ dẫn.",
+cum:[["请问，…在哪里？","Xin hỏi, … ở đâu ạ?","qǐngwèn, … zài nǎlǐ"],
+["一直走。","Đi thẳng.","yìzhí zǒu"],
+["往右拐 / 往左拐","Rẽ phải / rẽ trái","wǎng yòu guǎi / wǎng zuǒ guǎi"],
+["请再说一遍。","Nói lại giúp tôi.","qǐng zài shuō yí biàn"]],
+luot:[
+{ai:"ban",en:"请问，地铁站在哪里？",pa:"Qǐngwèn, dìtiě zhàn zài nǎlǐ?",vi:"Xin hỏi, ga tàu điện ngầm ở đâu ạ?",
+thay:[["地铁站","ga tàu điện ngầm"],["医院","bệnh viện"],["银行","ngân hàng"],["厕所","nhà vệ sinh"]]},
+{ai:"may",en:"一直走，然后往右拐。",pa:"Yìzhí zǒu, ránhòu wǎng yòu guǎi.",vi:"Anh đi thẳng, rồi rẽ phải."},
+{ai:"ban",en:"请再说一遍，慢一点。",pa:"Qǐng zài shuō yí biàn, màn yìdiǎn.",vi:"Anh nói lại chậm hơn giúp tôi."},
+{ai:"may",en:"一直走…往右拐。很近。",pa:"Yìzhí zǒu… wǎng yòu guǎi. Hěn jìn.",vi:"Đi thẳng… rẽ phải. Gần lắm."},
+{ai:"ban",en:"谢谢你！",pa:"Xièxie nǐ!",vi:"Cảm ơn anh!"}],
+meo:"请再说一遍 là câu đáng thuộc nhất. Thêm 慢一点 (chậm một chút) vào sau nữa thì gần như ai cũng nói lại chậm hẳn."},
+{id:"zh-mua",ten:"Mua sắm và mặc cả",noi:"Chợ",
+boi:"Hỏi giá và mặc cả — ở chợ Trung Quốc mặc cả là chuyện thường, không mặc cả mới lạ.",
+cum:[["多少钱？","Bao nhiêu tiền?","duōshao qián"],
+["太贵了！","Đắt quá!","tài guì le"],
+["便宜一点吧。","Bớt chút đi.","piányi yìdiǎn ba"],
+["我就要这个。","Tôi lấy cái này.","wǒ jiù yào zhège"]],
+luot:[
+{ai:"may",en:"欢迎！您看看。",pa:"Huānyíng! Nín kànkan.",vi:"Mời anh! Anh xem đi ạ."},
+{ai:"ban",en:"这个多少钱？",pa:"Zhège duōshao qián?",vi:"Cái này bao nhiêu tiền?"},
+{ai:"may",en:"两百块。",pa:"Liǎng bǎi kuài.",vi:"Hai trăm tệ."},
+{ai:"ban",en:"太贵了！便宜一点吧。",pa:"Tài guì le! Piányi yìdiǎn ba.",vi:"Đắt quá! Bớt chút đi."},
+{ai:"may",en:"一百五，不能再少了。",pa:"Yì bǎi wǔ, bù néng zài shǎo le.",vi:"Một trăm rưỡi, không bớt được nữa."},
+{ai:"ban",en:"好，我就要这个。",pa:"Hǎo, wǒ jiù yào zhège.",vi:"Được, tôi lấy cái này."}],
+meo:"“Hai” là 二 khi đếm số, nhưng là 两 khi đi với lượng từ: 两百块, 两个人. Nói 二百块 thì người ta vẫn hiểu nhưng nghe ra ngay là người nước ngoài."},
+{id:"zh-taxi",ten:"Đi taxi",noi:"Trên xe",
+boi:"Nói điểm đến, hỏi thời gian, xuống xe.",
+cum:[["请去…","Cho tôi tới…","qǐng qù"],
+["要多长时间？","Mất bao lâu ạ?","yào duō cháng shíjiān"],
+["在这里停。","Dừng ở đây.","zài zhèlǐ tíng"],
+["可以刷卡吗？","Quẹt thẻ được không ạ?","kěyǐ shuākǎ ma"]],
+luot:[
+{ai:"may",en:"您好，去哪儿？",pa:"Nín hǎo, qù nǎr?",vi:"Chào anh, anh đi đâu ạ?"},
+{ai:"ban",en:"请去机场。",pa:"Qǐng qù jīchǎng.",vi:"Cho tôi ra sân bay.",
+thay:[["机场","sân bay"],["火车站","ga tàu"],["市中心","trung tâm thành phố"]]},
+{ai:"may",en:"好的，大概三十分钟。",pa:"Hǎo de, dàgài sānshí fēnzhōng.",vi:"Vâng, khoảng ba mươi phút."},
+{ai:"ban",en:"可以刷卡吗？",pa:"Kěyǐ shuākǎ ma?",vi:"Quẹt thẻ được không ạ?"},
+{ai:"may",en:"可以，也可以用手机。",pa:"Kěyǐ, yě kěyǐ yòng shǒujī.",vi:"Được ạ, trả bằng điện thoại cũng được."},
+{ai:"ban",en:"请在这里停。谢谢！",pa:"Qǐng zài zhèlǐ tíng. Xièxie!",vi:"Dừng ở đây giúp tôi. Cảm ơn!"}],
+meo:"请 đặt đầu câu là đủ lịch sự cho mọi lời nhờ vả — 请去机场, 请在这里停. Không cần thêm gì nữa, và thiếu nó thì nghe như ra lệnh."},
+{id:"zh-bacsi",ten:"Đi khám bệnh",noi:"Bệnh viện",
+boi:"Tả chỗ đau và nghe dặn uống thuốc.",
+cum:[["我不舒服。","Tôi thấy không khoẻ.","wǒ bù shūfu"],
+["这里疼。","Chỗ này đau.","zhèlǐ téng"],
+["发烧了。","Bị sốt rồi.","fāshāo le"],
+["一天吃几次？","Ngày uống mấy lần ạ?","yì tiān chī jǐ cì"]],
+luot:[
+{ai:"may",en:"您哪里不舒服？",pa:"Nín nǎlǐ bù shūfu?",vi:"Bác thấy chỗ nào không khoẻ?"},
+{ai:"ban",en:"我头疼，还发烧了。",pa:"Wǒ tóu téng, hái fāshāo le.",vi:"Tôi đau đầu, lại còn sốt nữa.",
+thay:[["头疼","đau đầu"],["肚子疼","đau bụng"],["嗓子疼","đau họng"],["咳嗽","ho"]]},
+{ai:"may",en:"几天了？",pa:"Jǐ tiān le?",vi:"Bị mấy hôm rồi ạ?"},
+{ai:"ban",en:"三天了。",pa:"Sān tiān le.",vi:"Ba hôm rồi."},
+{ai:"may",en:"我给您开点药。",pa:"Wǒ gěi nín kāi diǎn yào.",vi:"Tôi kê ít thuốc cho bác."},
+{ai:"ban",en:"一天吃几次？",pa:"Yì tiān chī jǐ cì?",vi:"Ngày uống mấy lần ạ?"},
+{ai:"may",en:"一天三次，饭后吃。",pa:"Yì tiān sān cì, fàn hòu chī.",vi:"Ngày ba lần, uống sau khi ăn."},
+{ai:"ban",en:"一天三次，饭后吃。谢谢医生！",pa:"Yì tiān sān cì, fàn hòu chī. Xièxie yīshēng!",vi:"Ngày ba lần, sau khi ăn. Cảm ơn bác sĩ!"}],
+meo:"Thuốc thì dùng động từ 吃 (ăn), không phải 喝 (uống) — 吃药. Và nhắc lại lời dặn của bác sĩ bằng chính lời mình là thói quen tốt nhất ở đây, nghe nhầm liều thuốc là chuyện lớn."}
 ];
 const CAP_RU=[
 {ten:"Mới bắt đầu",ban:"Новичок",can:0,hh:"Н",mau:"#6E93D6"},
@@ -4714,7 +5218,7 @@ ten:"Bài hát bảng chữ cái",
 mo:"33 chữ trên điệu “Twinkle twinkle”, nghe vài lượt là thuộc thứ tự.",
 dan:"33 chữ chia 5 dòng, trên điệu dân ca Pháp “Ah! vous dirai-je, maman” — đúng điệu “Twinkle twinkle” quen tai. Một bè hát ngân nguyên âm “a” đi theo giai điệu, chữ nào tới lượt thì sáng lên ở dưới để bạn hát tên chữ theo. Nhạc do chính app dựng ra, không lấy của ai.",
 cuoi:"Bấm một ô để mở trang chữ đó. Dòng cuối có Ъ và Ь — hai chữ không đọc thành tiếng, chỉ đổi cách đọc chữ đứng trước."},
-phienAm:"phiên âm Latin",nhom:null,nap:napMonNga},
+phienAm:"phiên âm Latin",nhom:null,noi:NOI_NGA,nap:napMonNga},
 {ma:"en",ten:"Tiếng Anh",ban:"English",hh:"E",bcp:"en-US",enTen:"English",
 mau:"#3BA862",chu:"Chữ Latin, 44 âm IPA",vd:"Hello",giongOS:"English (United States)",capTien:"Progress",
 trongam:"nhan",trongamTen:"Trọng âm",trongamDong:"Nhấn vào âm tiết này",
@@ -4738,7 +5242,7 @@ ten:"Bài hát ABC",
 mo:"26 chữ trên điệu “Twinkle twinkle” — đúng bài trẻ con nói tiếng Anh nào cũng thuộc.",
 dan:"26 chữ chia 5 dòng. Bài ABC và “Twinkle twinkle” vốn là cùng một điệu dân ca Pháp “Ah! vous dirai-je, maman”, nên hát theo là ra đúng bài gốc. Một bè ngân nguyên âm đi theo giai điệu, chữ nào tới lượt thì sáng lên ở dưới. Nhạc do chính app dựng ra, không lấy của ai.",
 cuoi:"Bấm một ô để mở trang chữ đó. W đọc là “double-u” — tên dài nhất bảng, hát tới đó phải nhanh miệng."},
-phienAm:"phiên âm IPA",nhom:NHOM_ANH,hieu:HIEU_ANH,kythi:KYTHI_ANH,nap:napMonAnh},
+phienAm:"phiên âm IPA",nhom:NHOM_ANH,hieu:HIEU_ANH,kythi:KYTHI_ANH,noi:NOI_ANH,nap:napMonAnh},
 {ma:"zh",ten:"Tiếng Trung",ban:"中文",hh:"中",bcp:"zh-CN",enTen:"Chinese",
 mau:"#DC5A50",chu:"Chữ Hán + pinyin, 4 thanh",vd:"你好",giongOS:"中文 (Chinese, Simplified)",capTien:"进度",
 trongam:"thanh",trongamTen:"Thanh điệu",trongamDong:"Thanh của chữ này",
@@ -4762,7 +5266,7 @@ ten:"Bài đọc bảng pinyin",
 mo:"Bốn thanh và thanh nhẹ, 23 phụ âm đầu và 24 vần — đọc theo nhịp đúng thứ tự học sinh Trung Quốc học.",
 dan:"Bốn thanh và thanh nhẹ trước, rồi đủ 23 thanh mẫu chia đúng bảy nhóm b-p-m-f, d-t-n-l, g-k-h, j-q-x, zh-ch-sh-r, z-c-s, y-w. Bốn dòng cuối là đủ 24 vần: vần đơn, vần ghép, vần đóng bằng n, vần đóng bằng ng. Đây đúng là hai bảng 声母表 và 韵母表 học sinh Trung Quốc đọc thuộc lòng. Nhạc do chính app dựng ra, không lấy của ai.",
 cuoi:"Bấm một ô để mở trang âm đó. Năm ô đầu là cùng một âm “ma” ở năm thanh khác nhau — nghe kỹ chỗ lên xuống."},
-phienAm:"pinyin",nhom:NHOM_TRUNG,nap:napMonTrung}
+phienAm:"pinyin",nhom:NHOM_TRUNG,noi:NOI_TRUNG,nap:napMonTrung}
 ];
 function monTheoMa(ma){for(var i=0;i<MON.length;i++)if(MON[i].ma===ma)return MON[i];return null;}
 function TenMon(){return monNay().ten;}
@@ -5712,6 +6216,10 @@ var view={n:"home"};
 var app=document.getElementById("app");
 var dangLui=false;
 function go(v){
+if(view&&view.n==="noict"&&(!v||v.n!=="noict"||v.s!==view.s)){
+if(dungChuoiNoi){dungChuoiNoi();dungChuoiNoi=null;}
+try{if(window.speechSynthesis)speechSynthesis.cancel();}catch(e){}
+}
 view=v;
 document.body.classList.remove("menu-open");
 var bg=document.getElementById("nav-burger");
@@ -5774,7 +6282,7 @@ document.body.classList.remove("cover-on");
 var biaTuDong=canDangNhap();
 var bia=biaTuDong||view.n==="bia";
 if(biaTuDong)view={n:"home"};
-document.body.classList.toggle("hep",!bia&&["study","gram","hieu","hieuct","kythi","kythict","kythitu","quantri","set","browse","song","nhanh","anhnga","tiendo","doc"].indexOf(view.n)>=0);
+document.body.classList.toggle("hep",!bia&&["study","gram","hieu","hieuct","noi","noict","kythi","kythict","kythitu","quantri","set","browse","song","nhanh","anhnga","tiendo","doc"].indexOf(view.n)>=0);
 document.body.classList.remove("rong");
 document.body.classList.remove("vua");
 syncHeader();
@@ -5790,6 +6298,8 @@ if(view.n==="tiendo"){renderTienDo();sauKhiVe();return;}
 if(view.n==="anhnga"){renderAnhNga();sauKhiVe();return;}
 if(view.n==="browse"){renderBrowse();sauKhiVe();return;}
 if(view.n==="quantri"){renderQuanTri();sauKhiVe();return;}
+if(view.n==="noi"){renderNoi();sauKhiVe();return;}
+if(view.n==="noict"){renderNoiCt();sauKhiVe();return;}
 if(view.n==="hieu"){renderHieu();sauKhiVe();return;}
 if(view.n==="kythi"){renderKyThi();sauKhiVe();return;}
 if(view.n==="kythict"){renderKyThiCt();sauKhiVe();return;}
@@ -5986,11 +6496,13 @@ nc.onclick=function(){go({n:"tiendo"});};
 }
 var nh=document.getElementById("nav-hieu");
 if(nh)nh.hidden=!monNay().hieu;
+var nn=document.getElementById("nav-noi");
+if(nn)nn.hidden=!monNay().noi;
 var nk=document.getElementById("nav-kythi");
 if(nk)nk.hidden=!monNay().kythi;
 var nq=document.getElementById("nav-quantri");
 if(nq)nq.hidden=!laChuApp();
-["song","gram","hieu","kythi","quantri","browse","set","tiendo"].forEach(function(n){
+["song","gram","hieu","noi","kythi","quantri","browse","set","tiendo"].forEach(function(n){
 var x=document.getElementById("nav-"+(n==="tiendo"?"cap":n));
 if(x)x.setAttribute("aria-current",view.n===n?"true":"false");
 });
@@ -6488,6 +7000,15 @@ if(ss)startSession(ss);else flash("Cần học thêm vài từ nữa đã.");
 };
 grow.querySelector(".act").appendChild(gbtn);
 hangLuyen.appendChild(grow);
+if(mnHome.noi){
+var nrow=el('<div class="set"><div class="l"><div class="n">Luyện nói theo tình huống</div>'+
+'<div class="d">'+mnHome.noi.length+' tình huống đời thật — quán cà phê, hỏi đường, đi khám, gọi điện, gọi video cho cháu. Máy đóng vai người kia, bạn nói phần mình. Năm bước theo lối giáo viên bản xứ dạy lớp người lớn: nghe hiểu, thuộc cụm, nhắc lại, đổi từ, đóng vai. Không đồng hồ, không điểm, chữ to.</div></div>'+
+'<div class="act"></div></div>');
+var nbtn=el('<button class="btn sm ghost">'+ic("mic",18)+'<span>Nói</span></button>');
+nbtn.onclick=function(){go({n:"noi"});};
+nrow.querySelector(".act").appendChild(nbtn);
+hangLuyen.appendChild(nrow);
+}
 if(mnHome.hieu){
 var soHieu=0;
 mnHome.hieu.forEach(function(x){soHieu+=x.muc.length;});
@@ -9425,6 +9946,352 @@ dsGy.appendChild(el('<div class="note">Không đọc được: '+esc(String(e&&e
 });
 }
 }
+function boNoi(){return monNay().noi||null;}
+var dungChuoiNoi=null;
+function docChuoi(ds,xong){
+if(!window.speechSynthesis){warnVoice();return function(){};}
+loadVoices();
+var i=0,huy=false;
+function ke(){
+if(huy)return;
+if(i>=ds.length){if(xong)xong();return;}
+var m=ds[i++],u;
+try{u=new SpeechSynthesisUtterance(plain(m.en));}catch(e){return;}
+u.lang=monNay().bcp;
+if(ruV)u.voice=ruV;
+u.rate=(prog.settings.rate||.85)*(m.ai==="ban"?.95:1);
+u.onend=u.onerror=function(){
+if(huy)return;
+if(m.sau)m.sau();
+setTimeout(ke,380);
+};
+if(m.truoc)m.truoc();
+try{speechSynthesis.speak(u);}catch(e){}
+}
+try{speechSynthesis.cancel();}catch(e){}
+setTimeout(ke,90);
+return function(){huy=true;try{speechSynthesis.cancel();}catch(e){}};
+}
+function tachTuNoi(t){
+return String(t||"").toLowerCase().replace(/[^a-z0-9'\u00e0-\u1ef9 ]/g," ").split(/\s+/).filter(Boolean);
+}
+function chamNoi(mau,nghe){
+var m=tachTuNoi(mau),n=tachTuNoi(nghe);
+if(!m.length)return {cap:[],diem:0};
+var cap=dongVan(m,n,-1),tot=0,dem=0;
+cap.forEach(function(c){
+if(c.mau===null)return;
+dem++;
+c.diem=c.nghe===null?0:giongNhau(String(c.mau),String(c.nghe));
+tot+=c.diem;
+});
+return {cap:cap,diem:dem?Math.round(tot/dem*100):0};
+}
+function nutMic(mau,xong){
+var SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+var b=el('<button class="nt-mic">'+ic("mic",19)+'<b>Bấm rồi nói</b></button>');
+if(!SR){
+b.disabled=true;
+b.querySelector("b").textContent="Máy này không nghe được";
+return b;
+}
+var dangNghe=false,r=null;
+b.onclick=function(){
+if(dangNghe){try{r.stop();}catch(e){}return;}
+try{r=new SR();}catch(e){return;}
+r.lang=monNay().bcp;r.interimResults=false;r.maxAlternatives=5;
+dangNghe=true;b.classList.add("nghe");b.querySelector("b").textContent="Đang nghe… bấm để dừng";
+r.onresult=function(e){
+var ds=[],res=e.results[0],i;
+for(i=0;i<res.length;i++)ds.push(res[i].transcript);
+var tot=ds[0],d=-1;
+ds.forEach(function(x){
+var g=giongNhau(String(x).toLowerCase(),String(mau).toLowerCase());
+if(g>d){d=g;tot=x;}
+});
+xong(tot,null);
+};
+r.onerror=function(e){xong(null,(e&&e.error)||"");};
+r.onend=function(){
+dangNghe=false;b.classList.remove("nghe");
+b.querySelector("b").textContent="Bấm rồi nói";
+};
+try{r.start();}catch(e){dangNghe=false;b.classList.remove("nghe");}
+};
+return b;
+}
+function loiMic(ma){
+return ma==="not-allowed"?"Bạn chưa cho phép dùng micrô. Bấm biểu tượng khoá trên thanh địa chỉ rồi bật micrô cho trang này."
+:ma==="no-speech"?"Không nghe thấy gì. Bấm lại rồi nói to hơn một chút."
+:ma==="network"?"Phần nhận dạng cần mạng. Kiểm tra kết nối rồi thử lại."
+:"Chưa nghe được"+(ma?" ("+ma+")":".");
+}
+function veChamNoi(o,mau,nghe){
+o.innerHTML="";
+var k=chamNoi(mau,nghe);
+var lN=k.diem>=85?"Rõ rồi, nghe ra đúng câu.":(k.diem>=60?"Nghe ra được, vài chữ còn lệch.":"Chưa ra câu này — nghe lại rồi nói chậm hơn.");
+o.appendChild(el('<div class="fb '+(k.diem>=85?"ok":(k.diem>=60?"neutral":"no"))+'" style="margin-top:12px">'+esc(lN)+
+'<div class="muted" style="font-size:13.5px;margin-top:5px">Máy nghe thành “'+esc(nghe)+'”</div></div>'));
+var hg=el('<div class="nt-tu"></div>');
+k.cap.forEach(function(c){
+if(c.mau===null)return;
+var sp=el('<span></span>');
+sp.textContent=c.mau;
+sp.className=c.nghe===null?"thieu":(c.diem>=.8?"ok":"xau");
+hg.appendChild(sp);
+});
+o.appendChild(hg);
+}
+function renderNoi(){
+var bo=boNoi();
+if(!bo){go({n:"home"});return;}
+document.body.classList.add("vua");
+var back=el('<button class="back">← Lộ trình</button>');back.onclick=function(){go({n:"home"});};
+app.appendChild(back);
+app.appendChild(el('<div class="eyebrow">SPEAKING · LUYỆN NÓI</div><h1 style="margin-bottom:6px">Luyện nói theo tình huống</h1>'));
+app.appendChild(el('<div class="note" style="margin-bottom:16px">Mỗi tình huống đi qua năm bước, đúng lối giáo viên bản xứ dạy lớp người lớn: <b>nghe hiểu</b> → <b>thuộc cụm</b> → <b>nhắc lại</b> → <b>đổi từ</b> → <b>đóng vai</b>. Không có đồng hồ, không có điểm, nghe lại bao nhiêu lần cũng được. Không có micrô thì vẫn đi hết được cả năm bước.</div>'));
+var ds=el('<div class="nt-ds"></div>');
+bo.forEach(function(t){
+var o=el('<button class="nt-o"><div class="noi"></div><div class="ten"></div><div class="boi"></div></button>');
+o.querySelector(".noi").textContent=t.noi;
+o.querySelector(".ten").textContent=t.ten;
+o.querySelector(".boi").textContent=t.boi;
+o.onclick=function(){go({n:"noict",s:t.id,b:0});};
+ds.appendChild(o);
+});
+app.appendChild(ds);
+}
+var TEN_BUOC=["1 · Nghe","2 · Cụm chính","3 · Nhắc lại","4 · Đổi từ","5 · Đóng vai"];
+function renderNoiCt(){
+var bo=boNoi(),t=null,i;
+if(bo)for(i=0;i<bo.length;i++)if(bo[i].id===view.s)t=bo[i];
+if(!t){go({n:"noi"});return;}
+if(dungChuoiNoi){dungChuoiNoi();dungChuoiNoi=null;}
+document.body.classList.add("vua");
+var back=el('<button class="back">← Luyện nói</button>');back.onclick=function(){go({n:"noi"});};
+app.appendChild(back);
+app.appendChild(el('<div class="eyebrow">'+esc(t.noi)+'</div><h1 style="margin-bottom:6px">'+esc(t.ten)+'</h1>'));
+app.appendChild(el('<div class="note">'+esc(t.boi)+'</div>'));
+var b=Math.max(0,Math.min(4,view.b||0));
+var dai=el('<div class="nt-buoc"></div>');
+TEN_BUOC.forEach(function(ten,k){
+var nut=el('<button aria-current="'+(k===b?"true":"false")+'"></button>');
+nut.textContent=ten;
+nut.onclick=function(){go({n:"noict",s:t.id,b:k});};
+dai.appendChild(nut);
+});
+app.appendChild(dai);
+if(b===0)veB1(t);
+else if(b===1)veB2(t);
+else if(b===2)veB3(t);
+else if(b===3)veB4(t);
+else veB5(t);
+if(t.meo)app.appendChild(el('<div class="nt-meo"><b>Mẹo của người bản xứ.</b> '+esc(t.meo)+'</div>'));
+var ht=el('<div class="row" style="margin-top:18px"></div>');
+if(b>0){
+var bT=el('<button class="btn sm ghost">← Bước trước</button>');
+bT.onclick=function(){go({n:"noict",s:t.id,b:b-1});};
+ht.appendChild(bT);
+}
+if(b<4){
+var bS=el('<button class="btn">Bước tiếp →</button>');
+bS.onclick=function(){go({n:"noict",s:t.id,b:b+1});};
+ht.appendChild(bS);
+}else{
+var bX=el('<button class="btn">Xong — chọn tình huống khác</button>');
+bX.onclick=function(){go({n:"noi"});};
+ht.appendChild(bX);
+}
+app.appendChild(ht);
+}
+function veB1(t){
+app.appendChild(el('<div class="note" style="margin-bottom:12px">Nghe hết một lượt đã, chưa phải nói gì. Hiểu được đoạn này nói chuyện gì thì mấy bước sau nhẹ hẳn.</div>'));
+var khung=el('<div></div>');
+var hangLoi=[];
+t.luot.forEach(function(l){
+var r=el('<div class="nt-loi '+(l.ai==="ban"?"ban":"may")+'"><span class="ai"></span>'+
+'<div class="l"><div class="en"></div><div class="pa"></div><div class="vi"></div></div>'+
+'<button class="spk" aria-label="Nghe câu này">'+ic("loa",19)+'</button></div>');
+r.querySelector(".ai").textContent=l.ai==="ban"?"Bạn":"Người kia";
+r.querySelector(".en").textContent=l.en;
+if(l.pa)r.querySelector(".pa").textContent=l.pa;else r.querySelector(".pa").remove();
+r.querySelector(".vi").textContent=l.vi;
+r.querySelector(".spk").onclick=function(){speak(l.en);};
+khung.appendChild(r);hangLoi.push(r);
+});
+var hang=el('<div class="nt-hang" style="margin-bottom:14px"></div>');
+var bCa=el('<button class="btn">'+ic("loa",18)+'<span>Nghe cả đoạn</span></button>');
+var bCham=el('<button class="btn sm ghost">'+ic("nhip",17)+'<span>Nghe chậm</span></button>');
+function chay(cham){
+if(dungChuoiNoi){dungChuoiNoi();dungChuoiNoi=null;}
+var nhip=prog.settings.rate||.85;
+if(cham)prog.settings.rate=.55;
+var ds=t.luot.map(function(l,k){
+return {en:l.en,ai:l.ai,
+truoc:function(){hangLoi.forEach(function(x){x.classList.remove("dang");});hangLoi[k].classList.add("dang");},
+sau:function(){hangLoi[k].classList.remove("dang");}};
+});
+dungChuoiNoi=docChuoi(ds,function(){
+prog.settings.rate=nhip;
+hangLoi.forEach(function(x){x.classList.remove("dang");});
+});
+}
+bCa.onclick=function(){chay(false);};
+bCham.onclick=function(){chay(true);};
+hang.appendChild(bCa);hang.appendChild(bCham);
+app.appendChild(hang);
+app.appendChild(khung);
+}
+function veB2(t){
+app.appendChild(el('<div class="note" style="margin-bottom:12px">Người bản xứ không ghép từng chữ rồi mới thành câu — họ bật ra nguyên cụm. Thuộc mấy cụm này thì nói trôi; học từng chữ rời thì nói nhát gừng. Nghe rồi nhắc lại từng cụm, bao nhiêu lần cũng được.</div>'));
+t.cum.forEach(function(c){
+var the=el('<div class="nt-the"><div class="en"></div><div class="pa"></div><div class="vi"></div><div class="nt-hang"></div><div class="kq"></div></div>');
+the.querySelector(".en").textContent=c[0];
+if(c[2])the.querySelector(".pa").textContent=c[2];else the.querySelector(".pa").remove();
+the.querySelector(".vi").textContent=c[1];
+var h=the.querySelector(".nt-hang"),kq=the.querySelector(".kq");
+var bN=el('<button class="btn sm ghost">'+ic("loa",17)+'<span>Nghe</span></button>');
+bN.onclick=function(){speak(c[0]);};
+var bC=el('<button class="btn sm ghost">'+ic("nhip",17)+'<span>Chậm</span></button>');
+bC.onclick=function(){speak(c[0],.5);};
+h.appendChild(bN);h.appendChild(bC);
+h.appendChild(nutMic(c[0],function(nghe,loi){
+if(loi){kq.innerHTML="";kq.appendChild(el('<div class="fb no" style="margin-top:12px">'+esc(loiMic(loi))+'</div>'));return;}
+veChamNoi(kq,c[0],nghe);
+}));
+app.appendChild(the);
+});
+}
+function veB3(t){
+app.appendChild(el('<div class="note" style="margin-bottom:12px">Chỉ nhắc lại phần <b>của bạn</b>. Câu nào dài thì mở phần “ghép ngược từ đuôi” — tập đuôi câu trước rồi thêm dần về đầu. Đó là mẹo của lớp luyện nói: đuôi câu mới là chỗ người học hụt hơi và tụt giọng, làm xuôi thì lần nào cũng hỏng đúng chỗ ấy.</div>'));
+t.luot.forEach(function(l){
+if(l.ai!=="ban")return;
+var the=el('<div class="nt-the"><div class="en"></div><div class="pa"></div><div class="vi"></div><div class="nt-hang"></div><div class="kq"></div></div>');
+the.querySelector(".en").textContent=l.en;
+if(l.pa)the.querySelector(".pa").textContent=l.pa;else the.querySelector(".pa").remove();
+the.querySelector(".vi").textContent=l.vi;
+var h=the.querySelector(".nt-hang"),kq=the.querySelector(".kq");
+var bN=el('<button class="btn sm ghost">'+ic("loa",17)+'<span>Nghe</span></button>');
+bN.onclick=function(){speak(l.en);};
+var bC=el('<button class="btn sm ghost">'+ic("nhip",17)+'<span>Chậm</span></button>');
+bC.onclick=function(){speak(l.en,.5);};
+h.appendChild(bN);h.appendChild(bC);
+h.appendChild(nutMic(l.en,function(nghe,loi){
+if(loi){kq.innerHTML="";kq.appendChild(el('<div class="fb no" style="margin-top:12px">'+esc(loiMic(loi))+'</div>'));return;}
+veChamNoi(kq,l.en,nghe);
+}));
+var tu=tachTuNoi(l.en);
+if(tu.length>=5){
+var mo=el('<details class="more" style="margin-top:11px"><summary>Ghép ngược từ đuôi</summary></details>');
+var kd=el('<div class="nt-duoi"></div>');
+var moc=[2,Math.ceil(tu.length/2),Math.max(3,tu.length-2),tu.length],da={};
+moc.forEach(function(n){
+n=Math.min(n,tu.length);
+if(da[n])return;da[n]=1;
+var doan=tu.slice(tu.length-n).join(" ");
+var r=el('<div class="d"><span class="t"></span><button class="spk" aria-label="Nghe">'+ic("loa",17)+'</button></div>');
+r.querySelector(".t").textContent=doan;
+r.querySelector(".spk").onclick=function(){speak(doan,.6);};
+kd.appendChild(r);
+});
+mo.appendChild(kd);
+the.appendChild(mo);
+}
+app.appendChild(the);
+});
+}
+function veB4(t){
+var co=t.luot.filter(function(l){return l.thay&&l.thay.length;});
+if(!co.length){
+app.appendChild(el('<div class="note">Tình huống này không có câu nào đổi từ được. Sang bước đóng vai luôn.</div>'));
+return;
+}
+app.appendChild(el('<div class="note" style="margin-bottom:12px">Cùng một khuôn câu, đổi phần thay được. Đây là bước biến một câu học thuộc thành một câu <b>dùng được</b> — đời thật không bao giờ hỏi đúng câu trong sách.</div>'));
+co.forEach(function(l){
+var the=el('<div class="nt-the"><div class="en"></div><div class="vi"></div></div>');
+the.querySelector(".en").textContent=l.en;
+the.querySelector(".vi").textContent=l.vi;
+var kd=el('<div class="nt-duoi"></div>');
+var goc=l.thay[0][0];
+l.thay.forEach(function(x){
+var cau=l.en.indexOf(goc)>=0?l.en.replace(goc,x[0]):l.en;
+var r=el('<div class="d"><span class="t"></span><span class="muted" style="font-size:13.5px"></span>'+
+'<button class="spk" aria-label="Nghe">'+ic("loa",17)+'</button></div>');
+r.querySelector(".t").textContent=cau;
+r.querySelectorAll("span")[1].textContent=x[1];
+r.querySelector(".spk").onclick=function(){speak(cau);};
+var kq=el('<div class="kq" style="width:100%"></div>');
+var mic=nutMic(cau,function(nghe,loi){
+if(loi){kq.innerHTML="";kq.appendChild(el('<div class="fb no" style="margin-top:10px">'+esc(loiMic(loi))+'</div>'));return;}
+veChamNoi(kq,cau,nghe);
+});
+mic.style.padding="7px 13px";mic.style.fontSize="14px";
+r.appendChild(mic);
+var boc=el('<div></div>');boc.appendChild(r);boc.appendChild(kq);
+kd.appendChild(boc);
+});
+the.appendChild(kd);
+app.appendChild(the);
+});
+}
+function veB5(t){
+app.appendChild(el('<div class="note" style="margin-bottom:12px">Máy nói phần người kia, bạn nói phần mình. Câu của bạn <b>giấu đi</b> — nhớ được thì nói, chưa nhớ thì bấm “Xem câu”. Không có đồng hồ, cứ thong thả.</div>'));
+var vt=0;
+var khung=el('<div></div>');
+app.appendChild(khung);
+var hang=el('<div class="nt-hang" style="margin-top:14px"></div>');
+var bLai=el('<button class="btn sm ghost">'+ic("velai",17)+'<span>Làm lại từ đầu</span></button>');
+bLai.onclick=function(){vt=0;khung.innerHTML="";ve();};
+hang.appendChild(bLai);
+app.appendChild(hang);
+function ve(){
+if(vt>=t.luot.length){
+khung.appendChild(el('<div class="fb ok" style="margin-top:12px">Hết đoạn. Bạn vừa nói trọn một tình huống thật — làm lại vài lượt nữa là nhớ hẳn.</div>'));
+return;
+}
+var l=t.luot[vt];
+if(l.ai==="may"){
+var r=el('<div class="nt-loi may"><span class="ai">Người kia</span>'+
+'<div class="l"><div class="en"></div><div class="pa"></div><div class="vi"></div></div>'+
+'<button class="spk" aria-label="Nghe lại">'+ic("loa",19)+'</button></div>');
+r.querySelector(".en").textContent=l.en;
+if(l.pa)r.querySelector(".pa").textContent=l.pa;else r.querySelector(".pa").remove();
+r.querySelector(".vi").textContent=l.vi;
+r.querySelector(".spk").onclick=function(){speak(l.en);};
+khung.appendChild(r);
+speak(l.en);
+vt++;
+setTimeout(ve,Math.min(6000,1200+l.en.length*55));
+return;
+}
+var o=el('<div class="nt-the"><div class="vi"></div><div class="en" style="display:none"></div>'+
+'<div class="pa" style="display:none"></div><div class="nt-hang"></div><div class="kq"></div></div>');
+o.querySelector(".vi").textContent="Tới lượt bạn — ý cần nói: " + l.vi;
+var oEn=o.querySelector(".en");oEn.textContent=l.en;
+var oPa=o.querySelector(".pa");
+if(l.pa)oPa.textContent=l.pa;else oPa.remove();
+function hienCau(){oEn.style.display="";if(l.pa)oPa.style.display="";}
+var h=o.querySelector(".nt-hang"),kq=o.querySelector(".kq");
+var bXem=el('<button class="btn sm ghost">'+ic("sach",17)+'<span>Xem câu</span></button>');
+bXem.onclick=function(){hienCau();speak(l.en);};
+h.appendChild(bXem);
+var mic=nutMic(l.en,function(nghe,loi){
+if(loi){kq.innerHTML="";kq.appendChild(el('<div class="fb no" style="margin-top:10px">'+esc(loiMic(loi))+'</div>'));return;}
+hienCau();
+veChamNoi(kq,l.en,nghe);
+});
+h.appendChild(mic);
+var bQua=el('<button class="btn sm">Tôi nói rồi — tiếp</button>');
+bQua.onclick=function(){
+hienCau();
+bQua.disabled=true;bXem.disabled=true;mic.disabled=true;
+vt++;ve();
+};
+h.appendChild(bQua);
+khung.appendChild(o);
+}
+ve();
+}
 function renderGram(){
 var back=el('<button class="back">← Lộ trình</button>');back.onclick=function(){go({n:"home"});};
 app.appendChild(back);
@@ -10010,6 +10877,7 @@ document.getElementById("nav-song").onclick=function(){go({n:"song"});};
 document.getElementById("nav-bia").onclick=function(){go({n:"bia"});};
 document.getElementById("nav-gram").onclick=function(){go({n:"gram"});};
 document.getElementById("nav-hieu").onclick=function(){go({n:"hieu"});};
+document.getElementById("nav-noi").onclick=function(){go({n:"noi"});};
 document.getElementById("nav-kythi").onclick=function(){go({n:"kythi"});};
 document.getElementById("nav-quantri").onclick=function(){go({n:"quantri"});};
 document.getElementById("nav-browse").onclick=function(){go({n:"browse"});};
