@@ -2,7 +2,7 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://apis.google.com 'sha256-ahWu56gxNiBDTRXw1Tg4WnyBQTzWZNYRkiNQ/b7+zXA=' 'sha256-vgZbjmW3wQDp2XStwOzPZR48CxDchbX3l5MOje7bikU=' 'sha256-QsgIHhkKPCbQhzPSJcX2h75mpfiUAywQ4fvsUTbXxY4=' 'sha256-sVrG3reoxtHnltEupOSKGgsnDVs/kbqY0vw0YFwp+50=' 'sha256-0DwxjqKHu+giatjcSBgh6I+o/H6UXGTfCpQ5+pu3fv4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.googleusercontent.com; font-src 'self' data:; connect-src 'self' https://*.googleapis.com https://www.gstatic.com; worker-src 'self'; manifest-src 'self'; media-src 'self' data: blob:; frame-src 'self' https://winspeak.web.app https://accounts.google.com https://apis.google.com; base-uri 'none'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://apis.google.com 'sha256-ahWu56gxNiBDTRXw1Tg4WnyBQTzWZNYRkiNQ/b7+zXA=' 'sha256-vgZbjmW3wQDp2XStwOzPZR48CxDchbX3l5MOje7bikU=' 'sha256-fR8rYKYCHxYv3jChqF7kX1Ww8j0xf62a8FkcKQ1Ju2k=' 'sha256-Bq49RA4GDKmPUw2Nq+HYW//HHv2+jOT++R36qZVYB1I=' 'sha256-0DwxjqKHu+giatjcSBgh6I+o/H6UXGTfCpQ5+pu3fv4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.googleusercontent.com; font-src 'self' data:; connect-src 'self' https://*.googleapis.com https://www.gstatic.com; worker-src 'self'; manifest-src 'self'; media-src 'self' data: blob:; frame-src 'self' https://winspeak.web.app https://accounts.google.com https://apis.google.com; base-uri 'none'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#3D5CE0">
 <meta name="referrer" content="no-referrer">
@@ -45,6 +45,7 @@ appId: "1:547221112374:web:e8a61ef7cdefab44efba97"
 --f-ui:"Inter","Segoe UI",system-ui,-apple-system,sans-serif;
 --f-cyr:"PT Serif","Inter","Segoe UI",system-ui,Georgia,"Noto Serif SC","Songti SC","SimSun","Microsoft YaHei","PingFang SC",serif;
 --f-hand:"Marck Script","Segoe Script",cursive;
+--f-mono:ui-monospace,"Cascadia Mono",Consolas,"SF Mono","Roboto Mono","Noto Sans Mono",monospace;
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
 --g-bg:#131314; --g-fg:#E3E3E3; --g-line:#8E918F;
@@ -556,6 +557,83 @@ transition:transform .13s cubic-bezier(.34,1.4,.64,1),box-shadow .18s,color .18s
 .cau-o.sai{box-shadow:inset 0 0 0 2px var(--bad);color:var(--bad);background:var(--bad-bg)}
 .cau-o.dung{box-shadow:inset 0 0 0 2px var(--ok);color:var(--ok);background:var(--ok-bg)}
 .cau-dap{font-family:var(--f-cyr);font-size:21px;line-height:1.4;margin-top:4px}
+.qt-canh{background:var(--warn-bg);border-radius:var(--r-sm);padding:12px 14px;font-size:13.5px;line-height:1.6;margin-bottom:14px}
+.qt-o{background:var(--surface);border-radius:var(--r);padding:15px 16px;margin-bottom:12px}
+.qt-o h3{font-family:var(--f-head);font-size:16px;margin:0 0 8px}
+.qt-gy{display:flex;flex-direction:column;gap:9px}
+.qt-gy .r{background:var(--surface-2);border-radius:var(--r-sm);padding:11px 13px}
+.qt-gy .r .m{font-size:14.5px;line-height:1.55;white-space:pre-wrap;word-break:break-word}
+.qt-gy .r .n{font-size:12px;color:var(--muted);margin-top:6px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.tb-dai{background:linear-gradient(135deg,var(--f1),var(--f2));color:var(--on-accent);
+border-radius:var(--r);padding:13px 16px;margin-bottom:14px;font-size:14.5px;line-height:1.6}
+.tb-dai b{display:block;font-family:var(--f-head);font-size:15px;margin-bottom:3px}
+.kt-ds{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:11px}
+.kt-o{text-align:left;background:var(--surface);border:0;box-shadow:var(--sh);border-radius:var(--r);
+padding:15px 16px;cursor:pointer;transition:.14s;width:100%;font-family:inherit;color:inherit}
+.kt-o:hover{transform:translateY(-2px);box-shadow:var(--sh-lift)}
+.kt-o .ten{font-family:var(--f-head);font-size:17px;font-weight:700;line-height:1.25}
+.kt-o .mo{font-size:13px;color:var(--muted);line-height:1.5;margin-top:5px}
+.kt-o .so{font-size:12px;font-weight:700;color:var(--accent);margin-top:7px}
+.kt-ky{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.08em;padding:2px 8px;
+border-radius:var(--r-pill);background:var(--accent-soft);color:var(--accent);margin-bottom:7px}
+.kt-tu{display:flex;flex-direction:column;gap:8px}
+.kt-tu .r{background:var(--surface);border-radius:var(--r-sm);padding:11px 13px;display:flex;gap:10px;align-items:flex-start}
+.kt-tu .r .l{flex:1;min-width:0}
+.kt-tu .en{font-weight:700;font-size:16px}
+.kt-tu .ipa{font-size:12.5px;color:var(--muted);margin-left:6px;font-weight:400}
+.kt-tu .vi{font-size:14px;margin-top:2px}
+.kt-tu .vd{font-size:13px;color:var(--muted);margin-top:5px;line-height:1.5}
+.kt-tu .spk{flex:0 0 auto;width:34px;height:34px;border-radius:var(--r-pill);border:0;background:var(--sunken);
+color:var(--ink);display:grid;place-items:center;cursor:pointer}
+.kt-diem{display:flex;gap:14px;align-items:baseline;background:var(--surface);border-radius:var(--r);
+padding:13px 16px;margin-bottom:12px;position:sticky;top:60px;z-index:3;box-shadow:var(--sh)}
+.kt-diem b{font-family:var(--f-head);font-size:22px}
+.kt-giai{font-size:13.5px;line-height:1.6;color:var(--muted);margin-top:9px;
+border-left:3px solid var(--accent);padding-left:11px}
+.hi-ds{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:11px;margin-bottom:8px}
+.hi-o{text-align:left;background:var(--surface);border:0;box-shadow:var(--sh);border-radius:var(--r);
+padding:14px 15px;cursor:pointer;transition:.14s;display:block;width:100%;font-family:inherit;color:inherit}
+.hi-o:hover{transform:translateY(-2px);box-shadow:var(--sh-lift)}
+.hi-o .tu{font-family:var(--f-head);font-size:27px;font-weight:700;line-height:1.1;letter-spacing:-.02em}
+.hi-o .loi{font-size:12.5px;font-weight:700;color:var(--accent);margin-top:5px;line-height:1.35;letter-spacing:.01em}
+.hi-loi{background:linear-gradient(135deg,var(--f1),var(--f2));color:var(--on-accent);
+border-radius:var(--r);padding:17px 19px;margin:4px 0 14px}
+.hi-loi .nhan{font-size:11.5px;letter-spacing:.09em;text-transform:uppercase;opacity:.75;font-weight:700}
+.hi-loi .t{font-family:var(--f-head);font-size:22px;font-weight:700;line-height:1.25;margin-top:4px}
+.hi-loi .h{font-size:14.5px;line-height:1.6;margin-top:9px;opacity:.92}
+.hi-sec{margin-top:18px}
+.hi-sec>h3{font-family:var(--f-head);font-size:16px;margin:0 0 8px}
+.hi-vd{display:flex;flex-direction:column;gap:7px}
+.hi-vd .v{display:flex;align-items:center;gap:10px;background:var(--surface-2);border-radius:var(--r-sm);padding:9px 12px}
+.hi-vd .v .l{min-width:0;flex:1}
+.hi-vd .v .en{font-weight:600;font-size:15.5px;line-height:1.35}
+.hi-vd .v .vi{font-size:13.5px;color:var(--muted);line-height:1.4;margin-top:2px}
+.hi-vd .v .spk{flex:0 0 auto;width:34px;height:34px;border-radius:var(--r-pill);border:0;background:var(--sunken);
+color:var(--ink);display:grid;place-items:center;cursor:pointer}
+.hi-bay{background:var(--warn-bg);border-radius:var(--r-sm);padding:13px 15px;font-size:14.5px;line-height:1.6}
+.hi-doi{display:flex;flex-direction:column;gap:9px}
+.hi-doi .c{background:var(--surface);border-radius:var(--r-sm);padding:12px 14px}
+.hi-doi .c .h{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-weight:700;font-size:15px}
+.hi-doi .c .h b{background:var(--sunken);border-radius:var(--r-xs);padding:2px 8px;font-weight:700}
+.hi-doi .c .h i{font-style:normal;color:var(--muted);font-weight:400}
+.hi-doi .c .d{font-size:13.5px;color:var(--muted);line-height:1.55;margin-top:6px}
+.hi-hoi{background:var(--surface);border-radius:var(--r);padding:15px 16px;margin-top:10px}
+.hi-hoi .cau{font-family:var(--f-mono);font-size:17px;line-height:1.5}
+.hi-hoi .dap{display:flex;flex-wrap:wrap;gap:8px;margin-top:11px}
+.hi-hoi .dap button{font-family:inherit;font-size:15px;font-weight:600;padding:8px 14px;border:0;
+border-radius:var(--r-pill);background:var(--sunken);color:var(--ink);cursor:pointer}
+.hi-hoi .dap button.dung{background:var(--ok-bg);color:var(--ok)}
+.hi-hoi .dap button.sai{background:var(--bad-bg);color:var(--bad)}
+.hi-hoi .dap button:disabled{cursor:default}
+.viet-mau{font-family:var(--f-mono);font-size:19px;line-height:1.8;letter-spacing:.04em;
+word-break:break-word;background:var(--sunken);border-radius:var(--r-sm);
+padding:13px 15px;margin-top:10px;min-height:28px}
+.viet-mau b{font-weight:700;color:var(--ok)}
+.viet-mau i{font-style:normal;color:var(--muted);opacity:.55}
+.viet-mau u{text-decoration:none;color:var(--bad);font-weight:700;background:var(--bad-bg);border-radius:4px}
+.viet-o{min-height:76px;resize:vertical;font-family:var(--f-mono);font-size:18px;line-height:1.6}
+.viet-dem{display:flex;justify-content:space-between;gap:10px;font-size:13px;color:var(--muted);margin-top:8px}
+.viet-dem b{color:var(--ink);font-weight:700}
 @media(min-width:1100px){
 body.vua .cau-o{font-size:22px;padding:12px 17px}
 body.vua .cau-cho{min-height:78px}
@@ -1308,6 +1386,9 @@ font-weight:600;font-size:14.5px;line-height:1.2;transition:transform .12s,box-s
       <button class="icb tip" id="nav-song" data-tip="Bài hát bảng chữ cái" aria-label="Bài hát bảng chữ cái"><i data-ic="nhac"></i><b>Bài hát</b></button>
       <button class="icb tip" id="nav-bia" data-tip="Trang giới thiệu" aria-label="Trang giới thiệu"><i data-ic="sao"></i><b>Giới thiệu</b></button>
       <button class="icb tip" id="nav-gram" data-tip="Ngữ pháp" aria-label="Ngữ pháp"><i data-ic="sach"></i><b>Ngữ pháp</b></button>
+      <button class="icb tip" id="nav-hieu" data-tip="Hiểu bản chất" aria-label="Hiểu bản chất"><i data-ic="choi"></i><b>Hiểu bản chất</b></button>
+      <button class="icb tip" id="nav-kythi" data-tip="Luyện thi" aria-label="Luyện thi TOEIC và IELTS"><i data-ic="moc"></i><b>Luyện thi</b></button>
+      <button class="icb tip" id="nav-quantri" data-tip="Quản trị" aria-label="Trang quản trị"><i data-ic="khoa"></i><b>Quản trị</b></button>
       <button class="icb tip" id="nav-browse" data-tip="Tra cứu" aria-label="Tra cứu"><i data-ic="tim"></i><b>Tra cứu</b></button>
       <button class="icb tip" id="nav-set" data-tip="Cài đặt" aria-label="Cài đặt"><i data-ic="caidat"></i><b>Cài đặt</b></button>
       <button class="icb tip" id="nav-theme" data-tip="Đổi nền sáng / tối" aria-label="Đổi nền sáng tối"><i data-ic="sangtoi"></i><b>Sáng / tối</b></button>
@@ -1808,6 +1889,911 @@ vd:[["Вы говори́те по-ру́сски?","Bạn có nói tiếng Nga 
 {loi:1,t:"Ты hay Вы",
 d:"ты dùng với bạn bè, người thân, trẻ con. вы dùng với người lạ, người lớn tuổi, nơi công sở — và luôn dùng khi nói với nhiều người. Lỡ dùng ты với người lạ là bất lịch sự.",
 vd:[["Как ты?","Bạn khoẻ không? — thân mật"],["Как вы пожива́ете?","Anh/chị khoẻ không? — lịch sự"]]}
+]}
+];
+const HIEU_ANH=[
+{id:"gioitu",ten:"Giới từ — nắm hình ảnh gốc là khỏi học thuộc",
+mo:"Mỗi giới từ là một hình ảnh, không phải một chữ tiếng Việt. Nắm được hình ảnh thì những cách dùng trông chẳng liên quan gì tới nhau tự nhiên thành một mối.",
+muc:[
+{tu:"on",loi:"CHẠM VÀO VÀ BÁM TRÊN MỘT MẶT",
+hinh:"Đặt bàn tay lên mặt bàn — chỗ tiếp xúc ấy chính là on. Điều quan trọng không phải là “ở phía trên”, mà là CHẠM và BÁM vào một bề mặt. Con thạch sùng bò dưới gầm bàn vẫn là on the table, bức tranh treo tường là on the wall, con ruồi đậu trần nhà là on the ceiling — cả ba đều không ở phía trên gì cả, nhưng cả ba đều dính vào một mặt.",
+vd:[["The book is on the table.","Quyển sách ở trên bàn."],
+["There is a picture on the wall.","Có một bức tranh trên tường."],
+["She has a ring on her finger.","Cô ấy đeo một chiếc nhẫn ở ngón tay."],
+["Don't step on the grass.","Đừng giẫm lên cỏ."]],
+rong:[
+{t:"Mặt phẳng nào cũng là một cái mặt — kể cả mặt phẳng không sờ được",
+d:"Trang giấy, màn hình, tấm bản đồ, con đường: tất cả đều là mặt phẳng, nên tất cả đều đi với on.",
+vd:[["It's on page 12.","Nó ở trang 12."],["I saw it on TV.","Tôi thấy nó trên tivi."],["He lives on Le Loi Street.","Anh ấy sống ở đường Lê Lợi."]]},
+{t:"Một NGÀY là một ô trên tờ lịch — cũng là một mặt",
+d:"Tờ lịch là một mặt phẳng chia ô, mỗi ngày là một ô. Nên ngày nào cũng đi với on: on Monday, on 2 September, on my birthday. Buổi trong một ngày cụ thể cũng vậy: on Monday morning, chứ không phải in.",
+vd:[["I'll see you on Friday.","Thứ Sáu gặp bạn nhé."],["She was born on 3 May.","Cô ấy sinh ngày 3 tháng Năm."],["We met on Christmas Day.","Chúng tôi gặp nhau đúng ngày Giáng sinh."]]},
+{t:"Bám vào thì không rời ra — nên on còn là ĐANG TIẾP DIỄN, ĐANG BẬT",
+d:"Cái gì còn dính thì còn chạy: đèn còn on là đèn còn sáng, đang on the phone là cuộc gọi còn nối.",
+vd:[["The light is on.","Đèn đang bật."],["She's on the phone.","Cô ấy đang nói điện thoại."],["Go on.","Nói tiếp đi."]]},
+{t:"Đặt cái gì lên trên một đề tài → nói VỀ đề tài ấy",
+d:"Một quyển sách đặt lên trên chủ đề nào thì nó nói về chủ đề đó. Đây là on mang nghĩa “về”, trang trọng hơn about.",
+vd:[["a book on Vietnamese history","một quyển sách về lịch sử Việt Nam"],["a lecture on climate change","một bài giảng về biến đổi khí hậu"]]}],
+bay:"Người Việt dịch thẳng “trên” thành on nên hay viết on the sky, on the tree, on the water. Cả ba đều sai, vì bầu trời không phải một cái mặt để bám vào — phải là in the sky. Quả còn dính trên cành là on the tree, nhưng con chim đậu giữa tán lá thì là in the tree, vì nó nằm lọt trong khối lá.",
+doi:[["on the bus / on the train / on the plane","in the car / in the taxi","Xe nào có sàn để BƯỚC LÊN và đi lại được bên trong thì dùng on — bạn đứng trên sàn của nó. Xe nào phải CHUI VÀO ngồi, bó trong một khoang kín, thì dùng in. Đây không phải quy ước vô lý: xe buýt là một cái sàn, ô tô con là một cái hộp."],
+["on the wall","in the wall","Treo lên mặt tường là on. Đục vào trong lòng tường (ống nước, két sắt) là in."],
+["on Monday","in the morning","Một ngày là một ô lịch → on. Một buổi là một khoảng thời gian bao quanh bạn → in. Ghép cả hai thì ngày thắng: on Monday morning."]],
+luyen:[["There's a fly ___ the ceiling.","on","in","at","over"],
+["I'll call you ___ Tuesday.","on","in","at","by"],
+["She's ___ the bus right now.","on","in","at","into"],
+["The answer is ___ page 40.","on","in","at","to"],
+["He wrote a book ___ the Vietnam War.","on","in","at","for"]]},
+{tu:"in",loi:"NẰM LỌT BÊN TRONG MỘT KHỐI, CÓ BIÊN BAO QUANH",
+hinh:"Thả hòn bi vào cái hộp rồi đậy lại. Hòn bi nằm in. Cái bao quanh không nhất thiết phải cứng hay kín: nước, không khí, đám đông, một thành phố, một khoảng thời gian — hễ có cái gì vây lấy bạn ở mọi phía thì đó là in.",
+vd:[["The keys are in my bag.","Chìa khoá ở trong túi tôi."],
+["She's swimming in the sea.","Cô ấy đang bơi dưới biển."],
+["We live in Da Nang.","Chúng tôi sống ở Đà Nẵng."],
+["There are birds in the sky.","Có mấy con chim trên bầu trời."]],
+rong:[
+{t:"Khoảng thời gian cũng vây quanh bạn",
+d:"Tháng, năm, mùa, buổi — đều là những khối thời gian bao lấy cái việc đang xảy ra. Nên in the morning, in July, in 2026, in winter.",
+vd:[["I wake up early in the morning.","Tôi dậy sớm vào buổi sáng."],["It's very hot in June.","Tháng Sáu nóng lắm."],["He was born in 1998.","Anh ấy sinh năm 1998."]]},
+{t:"in + thời lượng = SAU chừng ấy nữa, tính từ bây giờ",
+d:"Cũng vẫn là hình ảnh cũ: đi hết khối thời gian ấy rồi mới ra. Chỗ này người Việt rất hay nhầm với after.",
+vd:[["I'll be back in ten minutes.","Mười phút nữa tôi về."],["The film starts in an hour.","Một tiếng nữa phim bắt đầu."]]},
+{t:"Ở trong một trạng thái, một cách thức",
+d:"Trạng thái cũng là cái bao quanh người ta: in love, in trouble, in a hurry, in English.",
+vd:[["They're in love.","Họ đang yêu nhau."],["Say it in English.","Nói bằng tiếng Anh đi."],["I'm in a hurry.","Tôi đang vội."]]}],
+bay:"Hai chỗ sai đi sai lại. Một: “sau 10 phút nữa” dịch thành after ten minutes — sai, vì after dùng cho một mốc đã qua (after lunch), còn đếm tới từ bây giờ phải là in ten minutes. Hai: ở trong ảnh là in the photo, không phải on the photo — tấm ảnh là một khung có biên, người nằm lọt trong khung ấy.",
+doi:[["in the car","on the bus","Xem phần on: hộp thì in, sàn thì on."],
+["in the morning","at night","Cả hai đều là buổi, nhưng night đi với at. Không có lý do hình ảnh nào cả, đây là ngoại lệ phải nhớ riêng — và cũng chỉ mỗi chữ này."],
+["in two hours","after two hours","in = hai tiếng nữa tính từ giờ, nhìn về tương lai. after = sau một mốc nào đó, thường kể chuyện đã qua."]],
+luyen:[["The documents are ___ the drawer.","in","on","at","by"],
+["I'll finish it ___ twenty minutes.","in","on","at","after"],
+["She studied French ___ 2019.","in","on","at","since"],
+["Who is the man ___ the photo?","in","on","at","over"],
+["It gets cold ___ December.","in","on","at","by"]]},
+{tu:"at",loi:"MỘT ĐIỂM, KHÔNG CÓ BỀ RỘNG",
+hinh:"Chấm một dấu chấm lên bản đồ. Không quan tâm chỗ ấy to hay nhỏ, chỉ quan tâm nó là MỘT ĐIỂM trong cả cái bản đồ. Sân bay rộng mấy cây số vẫn là at the airport, nếu bạn đang nói nó như một điểm dừng trong hành trình chứ không phải một không gian bạn ở bên trong.",
+vd:[["I'm at the bus stop.","Tôi đang ở trạm xe buýt."],
+["She's waiting at the door.","Cô ấy đang đợi ở cửa."],
+["We met at the airport.","Chúng tôi gặp nhau ở sân bay."],
+["Turn left at the traffic lights.","Tới đèn giao thông thì rẽ trái."]],
+rong:[
+{t:"Một ĐIỂM trên đồng hồ",
+d:"Giờ giấc là điểm trên trục thời gian, nên luôn đi với at: at 7 o'clock, at noon, at midnight, at night.",
+vd:[["The meeting starts at 9 a.m.","Cuộc họp bắt đầu lúc 9 giờ sáng."],["I can't sleep at night.","Ban đêm tôi không ngủ được."]]},
+{t:"Nơi chốn nói như một HOẠT ĐỘNG, không phải một toà nhà",
+d:"at school = đang đi học; at work = đang làm việc; at home = đang ở nhà. Chỗ này at không chỉ vị trí mà chỉ việc người ta đang làm ở đó.",
+vd:[["He's at work until six.","Anh ấy làm việc tới sáu giờ."],["The kids are at school.","Mấy đứa nhỏ đang ở trường."]]},
+{t:"Nhắm MỘT ĐIỂM — hướng tới đích ngắm",
+d:"Nhìn, ném, cười, bắn: đều nhắm vào một điểm. look at, throw at, shout at, aim at.",
+vd:[["Don't look at me like that.","Đừng nhìn tôi kiểu đó."],["He threw a stone at the dog.","Nó ném đá vào con chó."]]},
+{t:"Giỏi hay dở ở ĐIỂM nào",
+d:"good at, bad at, terrible at — giỏi ở một điểm cụ thể, không phải giỏi chung chung.",
+vd:[["She's very good at maths.","Cô ấy rất giỏi toán."],["I'm bad at remembering names.","Tôi dở khoản nhớ tên."]]}],
+bay:"Người Việt hay viết I'm good in English vì tiếng Việt nói “giỏi về/trong”. Phải là good AT English. Và nhớ cặp dễ lẫn: look at (nhìn vào một điểm) khác hẳn watch (theo dõi một thứ đang động) và see (nhìn thấy, không cố ý).",
+doi:[["at the corner","in the corner","Góc phố nhìn từ ngoài là một điểm → at. Góc phòng nhìn từ trong là một khoảng bị hai bức tường kẹp lại → in."],
+["at school","in the school","at school = đang đi học, đang trong giờ. in the school = đang ở bên trong toà nhà ấy, có thể chỉ là ghé sửa điện."],
+["arrive at","arrive in","Tới một điểm nhỏ (trạm, sân bay, khách sạn) thì arrive at. Tới một vùng rộng ở bên trong được (thành phố, đất nước) thì arrive in. Và không bao giờ arrive to."]],
+luyen:[["I'll meet you ___ the station.","at","in","on","to"],
+["The class begins ___ 8 o'clock.","at","in","on","by"],
+["She's really good ___ drawing.","at","in","on","with"],
+["Stop shouting ___ your brother.","at","to","on","for"],
+["We arrived ___ the hotel very late.","at","in","on","to"]]},
+{tu:"to",loi:"MŨI TÊN CHỈ TỚI ĐÍCH",
+hinh:"Vẽ một mũi tên từ chỗ bạn đứng tới chỗ bạn muốn đến. Cả chữ to nằm gọn trong cái mũi tên ấy: có điểm xuất phát, có hướng, và quan trọng nhất là CÓ ĐÍCH.",
+vd:[["I'm going to the market.","Tôi đang đi chợ."],
+["Give this to your sister.","Đưa cái này cho chị con."],
+["From Monday to Friday.","Từ thứ Hai tới thứ Sáu."],
+["She came to me for help.","Cô ấy tìm đến tôi nhờ giúp."]],
+rong:[
+{t:"Người nhận cũng là một cái đích",
+d:"Nói với ai, đưa cho ai, giải thích cho ai — mũi tên chạy từ mình tới người ta: talk to, give to, explain to, listen to.",
+vd:[["Listen to me.","Nghe tôi nói này."],["Explain it to the class.","Giải thích cho cả lớp nghe."]]},
+{t:"Động từ nguyên thể có to cũng là một mũi tên — hướng tới việc chưa xảy ra",
+d:"I want to go: cái việc “go” còn nằm ở phía trước, mình mới đang hướng về nó. Đây là lý do want, hope, plan, decide, need đều đi với to.",
+vd:[["I want to learn English.","Tôi muốn học tiếng Anh."],["She decided to stay.","Cô ấy quyết định ở lại."]]}],
+bay:"Ba chữ không bao giờ có to đứng sau, dù tiếng Việt nghe như có: không phải discuss about mà là discuss, không phải arrive to mà arrive at/in, và không phải explain me mà explain TO me. Thêm một chỗ nữa: “về nhà” là go home, không có to — home ở đây là trạng từ, không phải danh từ.",
+doi:[["go to school","go to the school","Không có the = đi học, làm cái việc học. Có the = tới chính toà nhà ấy, có thể là phụ huynh đi họp."],
+["to","for","to chỉ ĐÍCH ĐẾN (give it to me — tới tay tôi). for chỉ NGƯỜI HƯỞNG hoặc MỤC ĐÍCH (I bought it for you — vì bạn mà mua)."]],
+luyen:[["She explained the rule ___ us.","to","for","at","about"],
+["We walked ___ the park.","to","at","in","for"],
+["I want ___ improve my English.","to","for","at","on"],
+["Listen ___ the teacher.","to","at","on","for"],
+["They're going ___ home now.","(không cần giới từ)","to","at","for"]]},
+{tu:"for",loi:"DÀNH CHO — CÓ NGƯỜI HƯỞNG HOẶC CÓ LÝ DO",
+hinh:"Bạn mua một món quà và nghĩ trong đầu tên một người. Cái hướng “vì người đó mà làm” chính là for. Khác với to: to là đường đi tới đích, for là lý do để đi.",
+vd:[["This present is for you.","Món quà này dành cho bạn."],
+["I made lunch for my mother.","Tôi nấu bữa trưa cho mẹ."],
+["He works for a bank.","Anh ấy làm cho một ngân hàng."],
+["What's this for?","Cái này để làm gì?"]],
+rong:[
+{t:"Khoảng thời gian KÉO DÀI bao lâu",
+d:"for two hours, for three years — đo độ dài, không chỉ mốc. Đây là chỗ hay lẫn với since.",
+vd:[["I've lived here for ten years.","Tôi sống ở đây mười năm rồi."],["We waited for an hour.","Chúng tôi đợi một tiếng."]]},
+{t:"Đổi lấy",
+d:"Mua bán là đổi thứ này lấy thứ kia, nên giá cả đi với for.",
+vd:[["I bought it for 200,000 dong.","Tôi mua nó 200 nghìn."],["Thanks for your help.","Cảm ơn vì đã giúp."]]}],
+bay:"for + khoảng dài, since + mốc bắt đầu. “Tôi học tiếng Anh từ năm 2020” là since 2020, còn “được 5 năm rồi” là for five years. Nói for 2020 là vô nghĩa.",
+doi:[["for three years","since 2023","for đo ĐỘ DÀI, since đánh dấu CHỖ BẮT ĐẦU. Hỏi “bao lâu?” thì for, hỏi “từ khi nào?” thì since."],
+["for me","to me","for me = vì tôi mà làm. to me = tới chỗ tôi, hoặc theo ý tôi (to me, it looks fine)."]],
+luyen:[["I've known her ___ five years.","for","since","in","during"],
+["This letter is ___ you.","for","to","at","on"],
+["Thank you ___ coming.","for","to","of","about"],
+["He paid 50 dollars ___ the shoes.","for","to","at","with"],
+["She's worked here ___ 2020.","since","for","in","from"]]},
+{tu:"of",loi:"MỘT PHẦN TÁCH RA TỪ MỘT KHỐI LỚN HƠN",
+hinh:"Cắt một miếng bánh ra khỏi cả cái bánh. Miếng ấy là a piece OF the cake — nó vốn thuộc về cái lớn kia. Mọi cách dùng của of đều quay về chuyện “thuộc về / tách ra từ”.",
+vd:[["a cup of tea","một tách trà"],
+["the end of the film","đoạn cuối bộ phim"],
+["one of my friends","một người bạn của tôi"],
+["the capital of Vietnam","thủ đô của Việt Nam"]],
+rong:[
+{t:"Chất liệu và lượng",
+d:"a glass of water, a lot of people, a kilo of rice — luôn có một khối lớn bị chia ra.",
+vd:[["There's a lot of traffic today.","Hôm nay đông xe lắm."],["two kilos of sugar","hai cân đường"]]}],
+bay:"Người Việt dùng “của” cho mọi thứ nên hay viết the book of my brother. Với NGƯỜI thì tiếng Anh dùng đuôi 's: my brother's book. Dạng of... chỉ tự nhiên với vật và khái niệm: the roof of the house, the beginning of the year.",
+doi:[["my sister's name","the name of the street","Người thì dùng 's. Vật và khái niệm thì dùng of. Nói the name of my sister không sai ngữ pháp nhưng nghe rất lạ."]],
+luyen:[["He drank a glass ___ milk.","of","from","with","by"],
+["It's the best ___ them all.","of","in","from","among"],
+["That's my ___ book.","brother's","brother of","of brother","brother"],
+["A lot ___ students came.","of","from","with","in"]]},
+{tu:"with",loi:"ĐI KÈM, Ở CẠNH, DÙNG CÁI ĐÓ",
+hinh:"Hai thứ đi cùng nhau trong một khung hình. Người với người thì là đi cùng; người với vật thì là cầm cái vật ấy mà làm.",
+vd:[["I live with my parents.","Tôi sống với bố mẹ."],
+["Cut it with a knife.","Lấy dao mà cắt."],
+["a girl with long hair","một cô gái tóc dài"],
+["Are you happy with the result?","Bạn hài lòng với kết quả chứ?"]],
+rong:[
+{t:"Công cụ — dùng CÁI GÌ để làm",
+d:"with + dụng cụ cầm trong tay. Khác hẳn by + phương tiện hay cách thức.",
+vd:[["He opened it with a key.","Anh ấy mở bằng chìa khoá."],["Write with a pen, not a pencil.","Viết bằng bút mực, đừng bút chì."]]}],
+bay:"“Đi bằng xe buýt” là by bus, không phải with bus — with là thứ cầm được trong tay, by là cách thức. Nhưng “đi với bạn tôi” thì đúng là with my friend.",
+doi:[["with a knife","by hand","with = có cái vật đó trong tay. by = theo cách thức nào (by hand, by car, by email)."]],
+luyen:[["She cut the cake ___ a knife.","with","by","in","on"],
+["I went there ___ my brother.","with","by","and","to"],
+["We travelled ___ train.","by","with","in","on"],
+["He's the man ___ the blue shirt.","with","in","on","by"]]},
+{tu:"by",loi:"CẠNH BÊN — RỒI THÀNH “NHỜ CÁI ĐÓ MÀ XẢY RA”",
+hinh:"Đứng sát cạnh một thứ gì đó. Từ chỗ “ngay bên cạnh” ấy, by toả ra hai nghĩa lớn: ai làm ra việc này (câu bị động) và đi bằng cách gì.",
+vd:[["Sit by the window.","Ngồi cạnh cửa sổ."],
+["The letter was written by my father.","Bức thư do bố tôi viết."],
+["I go to work by bus.","Tôi đi làm bằng xe buýt."],
+["Finish it by Friday.","Xong trước thứ Sáu nhé."]],
+rong:[
+{t:"by + mốc thời gian = CHẬM NHẤT LÀ LÚC ĐÓ",
+d:"by Friday nghĩa là trước hoặc đúng thứ Sáu, không được muộn hơn. Khác until là kéo dài cho tới lúc đó.",
+vd:[["Be here by seven.","Bảy giờ phải có mặt."],["The report must be done by Monday.","Báo cáo phải xong trước thứ Hai."]]}],
+bay:"Phương tiện đi với by thì KHÔNG có mạo từ: by bus, by car, by plane — không phải by a bus. Nhưng hễ thêm từ xác định vào là phải đổi: in my car, on the 7 o'clock train.",
+doi:[["by Friday","until Friday","by = chậm nhất tới lúc ấy thì xong (một mốc). until = kéo dài liên tục cho tới lúc ấy (một quãng). “Stay until Friday” khác hẳn “Finish by Friday”."]],
+luyen:[["This song was written ___ a Vietnamese singer.","by","from","of","with"],
+["Please reply ___ Thursday.","by","until","in","on"],
+["He travels ___ plane every month.","by","with","in","on"],
+["The shop is right ___ the river.","by","in","on","at"]]},
+{tu:"about",loi:"XOAY QUANH MỘT CHỦ ĐỀ",
+hinh:"Nghĩ tới mấy người ngồi vòng quanh một cái bàn, giữa bàn đặt một chủ đề. Mọi câu chuyện đều xoay quanh nó — đó là about.",
+vd:[["We talked about the weather.","Chúng tôi nói chuyện thời tiết."],
+["What's the film about?","Phim nói về cái gì?"],
+["I'm worried about my exam.","Tôi lo chuyện thi cử."]],
+rong:[
+{t:"about + số = KHOẢNG CHỪNG",
+d:"Vẫn là hình ảnh cũ: quanh quẩn gần con số đó chứ không đúng y.",
+vd:[["It costs about 500,000 dong.","Khoảng 500 nghìn."],["There were about thirty people.","Chừng ba chục người."]]}],
+bay:"discuss, mention, enter, marry đã mang sẵn nghĩa “về / vào / với” trong bản thân nó rồi, nên KHÔNG thêm giới từ: discuss the problem (không có about), enter the room (không có into), marry her (không có with).",
+doi:[["talk about","talk to","about = nói VỀ chuyện gì. to = nói VỚI ai. Một câu đủ cả hai: I talked to my boss about the salary."]],
+luyen:[["They argued ___ money.","about","of","for","to"],
+["We must discuss ___ the budget.","(không cần giới từ)","about","on","for"],
+["It takes ___ two hours.","about","around of","near","by"],
+["She's excited ___ the trip.","about","for","on","with"]]}
+]},
+{id:"thi",ten:"Thì — mỗi thì là một cách NHÌN, không phải một mốc thời gian",
+mo:"Người Việt học thì bằng cách nhớ công thức và dấu hiệu nhận biết (“thấy yesterday thì dùng quá khứ đơn”). Cách đó gãy ngay khi gặp câu không có dấu hiệu nào. Thì tiếng Anh không trả lời câu hỏi “việc này xảy ra lúc nào”, nó trả lời câu hỏi “người nói đang NHÌN việc này như thế nào”: như một sự thật, như một đoạn phim đang chạy, hay như một dấu vết còn để lại tới giờ.",
+muc:[
+{tu:"Present Simple",loi:"MỘT SỰ THẬT, KHÔNG CÓ KHUNG THỜI GIAN",
+hinh:"Nói “nước sôi ở 100 độ” thì bạn không nói về hôm nay hay ngày mai — bạn nói về một điều luôn đúng. Hiện tại đơn là cái nhìn ấy: việc này đúng nói chung, lặp đi lặp lại, thuộc về bản chất sự vật. Nó KHÔNG có nghĩa là “đang xảy ra bây giờ” — đó là việc của hiện tại tiếp diễn.",
+vd:[["Water boils at 100 degrees.","Nước sôi ở 100 độ."],
+["I live in Da Nang.","Tôi sống ở Đà Nẵng."],
+["She works at a hospital.","Cô ấy làm ở bệnh viện."],
+["The train leaves at 6 a.m.","Tàu chạy lúc 6 giờ sáng."]],
+rong:[
+{t:"Lịch trình cố định — dù là chuyện tương lai",
+d:"Tàu xe, giờ chiếu phim, giờ học: đã được ấn định thì coi như một sự thật, nên dùng hiện tại đơn dù việc đó chưa xảy ra.",
+vd:[["The film starts at eight.","Phim chiếu lúc tám giờ."],["My flight leaves tomorrow morning.","Chuyến bay của tôi cất cánh sáng mai."]]},
+{t:"Ngôi thứ ba số ít thêm -s, không có ngoại lệ nào đáng kể",
+d:"he / she / it và mọi danh từ số ít đều kéo theo -s. Đây là lỗi người Việt sai nhiều nhất trong cả tiếng Anh, vì tiếng Việt không đổi hình động từ bao giờ.",
+vd:[["He goes to work by bus.","Anh ấy đi làm bằng xe buýt."],["My sister likes coffee.","Chị tôi thích cà phê."]]}],
+bay:"Đừng dùng hiện tại đơn để tả việc đang diễn ra trước mắt. “Nhìn kìa, nó chạy kìa” không phải He runs mà là He is running. Và nhớ: trong câu phủ định hay câu hỏi đã có does thì động từ chính TRỞ VỀ dạng gốc — He doesn't go, chứ không phải He doesn't goes.",
+doi:[["I work here.","I'm working here.","Câu đầu: đây là công việc của tôi, nói chung. Câu sau: tôi đang làm ở đây tạm thời, hoặc ngay lúc này. Cùng một việc, hai cách nhìn khác nhau."]],
+luyen:[["She ___ English every day.","studies","study","is studying","studied"],
+["He doesn't ___ meat.","eat","eats","ate","eating"],
+["The sun ___ in the east.","rises","rise","is rising","rose"],
+["My train ___ at 7:15 tomorrow.","leaves","will leaving","leave","is leave"]]},
+{tu:"Present Continuous",loi:"MỘT ĐOẠN PHIM ĐANG CHẠY, CHƯA XONG",
+hinh:"Bấm nút play rồi dừng hình giữa chừng. Việc đã bắt đầu, chưa kết thúc, và bạn đang nhìn vào khúc giữa. Vì thế nó còn mang nghĩa TẠM THỜI — đang như vậy trong giai đoạn này thôi, không phải mãi mãi.",
+vd:[["She is cooking dinner.","Cô ấy đang nấu bữa tối."],
+["I'm living with my aunt this year.","Năm nay tôi ở với dì."],
+["Look! It's raining.","Nhìn kìa, trời đang mưa."],
+["We're meeting Lan tomorrow.","Mai bọn tôi gặp Lan."]],
+rong:[
+{t:"Kế hoạch đã hẹn chắc với người khác",
+d:"Đã hẹn rồi, đã chốt rồi thì dùng tiếp diễn cho tương lai — tự nhiên hơn hẳn will.",
+vd:[["I'm flying to Hanoi on Friday.","Thứ Sáu tôi bay ra Hà Nội."],["What are you doing tonight?","Tối nay bạn làm gì?"]]},
+{t:"Than phiền chuyện lặp đi lặp lại — với always",
+d:"He is always losing his keys không phải đang mất chìa khoá, mà là “suốt ngày làm mất chìa khoá”, kèm bực mình.",
+vd:[["He's always complaining.","Suốt ngày thấy ông ấy than."]]}],
+bay:"Có một nhóm động từ gần như không bao giờ ở dạng tiếp diễn, vì chúng tả TRẠNG THÁI chứ không tả hành động: know, want, need, like, love, hate, believe, understand, belong, seem. Nói I am knowing là sai hẳn. Riêng have thì tuỳ nghĩa: I have a car (sở hữu — không tiếp diễn) nhưng I'm having lunch (ăn — là hành động, tiếp diễn được).",
+doi:[["I live in Hue.","I'm living in Hue.","Câu đầu: quê tôi ở đó, lâu dài. Câu sau: hiện giờ tôi đang ở đó, ngụ ý tạm thời."]],
+luyen:[["Be quiet! The baby ___.","is sleeping","sleeps","sleep","slept"],
+["I ___ what you mean.","understand","am understanding","understands","understanding"],
+["We ___ dinner with them tomorrow.","are having","have had","having","haves"],
+["Why ___ at me like that?","are you looking","do you look","you look","you are looking"]]},
+{tu:"Past Simple",loi:"XONG HẲN, ĐÓNG LẠI RỒI, CÓ MỐC RÕ",
+hinh:"Một cái hộp đã đậy nắp và dán băng dính. Việc xảy ra xong, nằm gọn trong quá khứ, và thường có mốc đi kèm: yesterday, last week, in 2019, when I was a child. Hiện tại không còn dính dáng gì nữa.",
+vd:[["I went to Hue last summer.","Hè năm ngoái tôi đi Huế."],
+["She called me yesterday.","Hôm qua cô ấy gọi tôi."],
+["They didn't come to the party.","Họ không tới bữa tiệc."],
+["When did you buy this?","Bạn mua cái này khi nào?"]],
+rong:[
+{t:"Kể chuyện — chuỗi việc nối nhau",
+d:"Kể lại một chuyện đã qua thì gần như cả đoạn đều ở quá khứ đơn, mỗi câu một việc, theo đúng thứ tự xảy ra.",
+vd:[["I woke up, had breakfast and left.","Tôi dậy, ăn sáng rồi đi."]]}],
+bay:"Đã có did thì động từ chính QUAY VỀ dạng gốc: Did you go? / I didn't go — không bao giờ Did you went. Đây là lỗi lặp đi lặp lại vì tiếng Việt không có chuyện “chia hai lần”.",
+doi:[["I lost my keys.","I have lost my keys.","Câu đầu chỉ kể một việc đã qua, có thể giờ tìm thấy rồi. Câu sau nói chuyện BÂY GIỜ: giờ tôi không có chìa khoá, đang kẹt đây."],
+["I lived in Hanoi for 5 years.","I have lived in Hanoi for 5 years.","Câu đầu: đã từng, giờ không còn ở đó. Câu sau: vẫn đang ở, tính tới hôm nay là 5 năm."]],
+luyen:[["She ___ to Japan in 2022.","went","has gone","goes","go"],
+["Did he ___ you?","call","called","calls","calling"],
+["I ___ my phone yesterday but I found it.","lost","have lost","lose","was losing"],
+["They ___ at home last night.","weren't","didn't","haven't","aren't"]]},
+{tu:"Present Perfect",loi:"VIỆC QUÁ KHỨ NHƯNG DẤU VẾT CÒN TỚI BÂY GIỜ",
+hinh:"Một vết chân in trên cát: cái bước chân xảy ra lúc nào không quan trọng, điều quan trọng là vết hãy còn đó khi bạn nhìn. Hiện tại hoàn thành luôn nói về HIỆN TẠI, dù sự việc xảy ra trong quá khứ.",
+vd:[["I have lost my wallet.","Tôi làm mất ví rồi. (giờ không có ví)"],
+["She has lived here since 2020.","Cô ấy ở đây từ 2020. (vẫn đang ở)"],
+["Have you ever eaten pho?","Bạn ăn phở bao giờ chưa?"],
+["He has just left.","Anh ấy vừa đi xong."]],
+rong:[
+{t:"Kinh nghiệm sống — từng hay chưa từng",
+d:"ever, never, before: hỏi về cả đời người tới giờ, không phải một lần cụ thể.",
+vd:[["I've never been to Japan.","Tôi chưa từng tới Nhật."],["Have you seen this film before?","Bạn xem phim này chưa?"]]},
+{t:"Kéo dài từ quá khứ tới giờ — với for và since",
+d:"for + độ dài, since + mốc bắt đầu. Cả hai đều đòi hiện tại hoàn thành.",
+vd:[["We've known each other for ten years.","Bọn tôi quen nhau mười năm rồi."],["I haven't seen her since Tet.","Từ Tết tới giờ tôi chưa gặp cô ấy."]]}],
+bay:"Hễ câu có mốc quá khứ RÕ RÀNG (yesterday, last week, in 2019, two days ago) thì KHÔNG dùng hiện tại hoàn thành được. “I have seen him yesterday” là sai — phải là I saw him yesterday. Lý do: mốc rõ ràng kéo câu chuyện về hẳn quá khứ, mà hiện tại hoàn thành lại luôn nói chuyện bây giờ. Hai cái chọi nhau.",
+doi:[["He has gone to Hanoi.","He has been to Hanoi.","gone = đi rồi, giờ đang ở đó, chưa về. been = đã từng tới và đã về. Nhầm hai chữ này là đổi hẳn nghĩa."]],
+luyen:[["I ___ this film three times.","have seen","saw","see","am seeing"],
+["She ___ here since January.","has worked","works","worked","is working"],
+["___ you ever been to Hue?","Have","Did","Are","Do"],
+["We ___ him last Monday.","met","have met","meet","has met"]]},
+{tu:"Past Continuous",loi:"CÁI NỀN ĐANG CHẠY THÌ MỘT VIỆC KHÁC CHEN VÀO",
+hinh:"Một đoạn phim dài đang chạy ở quá khứ, rồi một việc ngắn cắt ngang. Đoạn phim dài là quá khứ tiếp diễn, việc cắt ngang là quá khứ đơn.",
+vd:[["I was cooking when she called.","Tôi đang nấu ăn thì cô ấy gọi."],
+["They were sleeping at midnight.","Nửa đêm họ đang ngủ."],
+["What were you doing at 8 p.m.?","Tám giờ tối bạn đang làm gì?"]],
+rong:[
+{t:"Hai việc cùng chạy song song",
+d:"while nối hai đoạn phim cùng chạy: While I was reading, he was watching TV.",
+vd:[["While I was studying, my brother was playing games.","Lúc tôi học thì em tôi chơi game."]]}],
+bay:"Dễ lẫn when với while. when hay đi với việc NGẮN cắt ngang (when she called), while hay đi với việc DÀI làm nền (while I was cooking). Nhớ: khúc nền thì tiếp diễn, khúc cắt ngang thì đơn.",
+doi:[["When he arrived, I cooked dinner.","When he arrived, I was cooking dinner.","Câu đầu: anh ấy tới xong thì tôi mới bắt đầu nấu. Câu sau: anh ấy tới lúc tôi đang nấu dở. Chỉ đổi thì mà thứ tự sự việc đổi hẳn."]],
+luyen:[["I ___ TV when the lights went out.","was watching","watched","watch","have watched"],
+["While she ___, the phone rang.","was sleeping","slept","sleeps","has slept"],
+["What ___ at 9 last night?","were you doing","did you do","do you do","have you done"]]},
+{tu:"Future: will / be going to",loi:"WILL LÀ QUYẾT NGAY LÚC NÓI, GOING TO LÀ ĐÃ ĐỊNH TỪ TRƯỚC",
+hinh:"Chuông cửa reo. Bạn nói “để tôi ra mở” — quyết định ngay giây đó, đó là will. Còn nếu từ sáng bạn đã nhắm sẽ sơn lại cái cửa, thì lúc kể cho người khác bạn nói I'm going to paint it — ý định có sẵn trong đầu từ trước.",
+vd:[["The phone's ringing — I'll get it.","Điện thoại kìa, để tôi nghe."],
+["I'm going to study abroad next year.","Sang năm tôi định đi du học."],
+["Look at those clouds — it's going to rain.","Nhìn mây kìa, sắp mưa rồi."],
+["I think he'll pass the exam.","Tôi nghĩ nó sẽ đỗ."]],
+rong:[
+{t:"going to còn dùng khi ĐÃ CÓ DẤU HIỆU trước mắt",
+d:"Mây đen kéo tới thì sắp mưa — bằng chứng nằm ngay đó, không phải phỏng đoán suông. Chỗ này không thay bằng will được.",
+vd:[["She's going to have a baby.","Cô ấy sắp sinh."],["Careful! You're going to fall.","Cẩn thận, ngã bây giờ!"]]}],
+bay:"Trong mệnh đề if và mệnh đề thời gian (when, after, before, as soon as) thì KHÔNG dùng will, dù nghĩa là tương lai: If it rains tomorrow… chứ không phải If it will rain. Tiếng Việt nói “nếu mai trời sẽ mưa” nên người Việt hay viết thừa chữ will ở đây.",
+doi:[["I'll help you.","I'm going to help you.","Câu đầu: vừa nghe bạn kêu, tôi quyết luôn. Câu sau: tôi đã tính giúp bạn từ trước rồi."]],
+luyen:[["Hold on, I ___ the door.","'ll get","'m getting to","get","will getting"],
+["Look at the sky — it ___ rain.","is going to","will","would","is raining"],
+["If it ___ tomorrow, we'll stay home.","rains","will rain","is raining","rained"],
+["We ___ to Phu Quoc next month — tickets are booked.","are going","will go","go","would go"]]},
+{tu:"Past Perfect",loi:"CÁI XẢY RA TRƯỚC CỦA HAI VIỆC ĐỀU ĐÃ QUA",
+hinh:"Hai việc đều nằm trong quá khứ, nhưng một việc xong trước. Việc xong trước lùi thêm một bậc nữa, thành had + V3. Nó chỉ có lý do tồn tại khi trong câu đã có một mốc quá khứ khác.",
+vd:[["When I arrived, the train had left.","Lúc tôi tới thì tàu đã chạy rồi."],
+["She had never seen snow before she moved to Japan.","Cô ấy chưa thấy tuyết bao giờ cho tới khi sang Nhật."],
+["He told me he had finished the report.","Anh ấy bảo đã làm xong báo cáo."]],
+bay:"Đừng dùng quá khứ hoàn thành cho MỌI việc đã qua. Nếu chỉ kể một việc, quá khứ đơn là đủ. Nó chỉ cần khi phải nói rõ việc nào xảy ra trước việc nào, và thứ tự ấy không hiển nhiên.",
+doi:[["When I arrived, the train left.","When I arrived, the train had left.","Câu đầu: tôi tới rồi tàu mới chạy, kịp lên. Câu sau: tàu chạy mất rồi, lỡ chuyến."]],
+luyen:[["By the time we got there, the film ___.","had started","started","starts","has started"],
+["She said she ___ her keys.","had lost","has lost","loses","is losing"],
+["He ___ never been abroad before that trip.","had","has","was","did"]]},
+{tu:"Present Perfect Continuous",loi:"KÉO DÀI TỚI GIỜ, VÀ NHẤN VÀO CHUYỆN NÓ KÉO DÀI",
+hinh:"Cũng là vết chân còn tới hiện tại như hiện tại hoàn thành, nhưng ống kính chĩa vào QUÁ TRÌNH chứ không phải kết quả: việc ấy chạy suốt từ lúc đó tới giờ, và có khi còn chạy tiếp.",
+vd:[["I've been waiting for two hours.","Tôi đợi hai tiếng rồi đấy."],
+["It's been raining all day.","Mưa cả ngày nay."],
+["She's been studying English since 2020.","Cô ấy học tiếng Anh từ 2020 tới giờ."]],
+bay:"Nhóm động từ trạng thái (know, be, have ở nghĩa sở hữu) không đi với dạng này: nói I've been knowing her là sai, phải là I've known her for years.",
+doi:[["I've read that book.","I've been reading that book.","Câu đầu nhấn KẾT QUẢ: đọc xong rồi. Câu sau nhấn QUÁ TRÌNH: đang đọc dở, mấy hôm nay vẫn đọc."]],
+luyen:[["I ___ for you since 3 o'clock.","have been waiting","wait","waited","am waiting"],
+["She's tired because she ___ all morning.","has been working","works","worked","is working"],
+["I ___ her for ten years.","have known","have been knowing","know","am knowing"]]}
+]},
+{id:"maotu",ten:"Mạo từ a / an / the — và lúc không cần gì cả",
+mo:"Tiếng Việt không có mạo từ, nên đây là chỗ người Việt bỏ sót nhiều nhất và cũng là chỗ lộ ra nhanh nhất. Cách nghĩ đúng không phải “khi nào dùng the”, mà là: người nghe có biết tôi đang nói CÁI NÀO không.",
+muc:[
+{tu:"a / an",loi:"MỘT CÁI NÀO ĐÓ, NGƯỜI NGHE CHƯA BIẾT LÀ CÁI NÀO",
+hinh:"Bạn nói “tôi gặp một người bạn”. Người nghe chưa biết ai, mới nghe lần đầu. Đó là a. Lần sau nhắc lại chính người ấy thì thành the, vì giờ cả hai đã biết đang nói về ai.",
+vd:[["I bought a book yesterday.","Hôm qua tôi mua một quyển sách."],
+["She's a doctor.","Cô ấy là bác sĩ."],
+["There's an apple on the table.","Có một quả táo trên bàn."],
+["I saw a dog. The dog was barking.","Tôi thấy một con chó. Con chó ấy đang sủa."]],
+rong:[
+{t:"Nghề nghiệp luôn có a/an",
+d:"Tiếng Việt nói “tôi là giáo viên”, tiếng Anh bắt buộc I am A teacher.",
+vd:[["My father is an engineer.","Bố tôi là kỹ sư."]]},
+{t:"an đi theo ÂM nguyên âm, không theo chữ cái",
+d:"an hour (h câm nên bắt đầu bằng âm /aʊ/), a university (đọc là /juː/ nên là phụ âm), an MBA (đọc em-bi-ây).",
+vd:[["I waited for an hour.","Tôi đợi một tiếng."],["He's a university student.","Nó là sinh viên đại học."]]}],
+bay:"Danh từ ĐẾM ĐƯỢC SỐ ÍT thì không bao giờ đứng trần. Không có câu “I am teacher”, “I bought book”. Hoặc có a/an, hoặc có the, hoặc chuyển sang số nhiều.",
+doi:[["a book","the book","a = một quyển nào đó. the = đúng quyển mà cả hai đang nghĩ tới."]],
+luyen:[["She works as ___ nurse.","a","an","the","(không cần)"],
+["I waited for ___ hour.","an","a","the","(không cần)"],
+["He is ___ university student.","a","an","the","(không cần)"],
+["Do you have ___ pen?","a","an","the","(không cần)"]]},
+{tu:"the",loi:"CẢ HAI BÊN ĐỀU BIẾT ĐANG NÓI CÁI NÀO",
+hinh:"Bạn ngồi trong phòng và nói “đóng cửa giúp tôi”. Không ai hỏi “cửa nào” — chỉ có một cái cửa ở đây, cả hai đều biết. Đó chính là the: cái đã xác định, vì đã nhắc trước, vì chỉ có một, hoặc vì bối cảnh đã quá rõ.",
+vd:[["Close the door, please.","Đóng cửa giúp tôi."],
+["The sun is very bright today.","Hôm nay nắng gắt."],
+["The book you lent me was great.","Quyển sách bạn cho tôi mượn hay lắm."],
+["She's the tallest in the class.","Cô ấy cao nhất lớp."]],
+rong:[
+{t:"Thứ chỉ có một trên đời",
+d:"the sun, the moon, the sky, the world, the internet — không cần ai nói rõ cái nào.",
+vd:[["There's nothing like it in the world.","Trên đời không có gì bằng."]]},
+{t:"So sánh nhất và số thứ tự",
+d:"the best, the first, the only — đã nhất thì chỉ còn một, nên phải the.",
+vd:[["That was the best day of my life.","Đó là ngày đẹp nhất đời tôi."]]}],
+bay:"KHÔNG dùng the khi nói chung chung về cả loại: “Tôi thích cà phê” là I like coffee, không phải I like the coffee (câu sau nghĩa là tách cà phê cụ thể nào đó). Cũng không dùng the với tên riêng người, phần lớn tên nước và tên thành phố: Vietnam, Da Nang, không phải the Vietnam.",
+doi:[["I like music.","I like the music.","Câu đầu: tôi thích âm nhạc nói chung. Câu sau: tôi thích bản nhạc đang bật đây. Thêm một chữ the là đổi hẳn nghĩa."],
+["go to school","go to the school","Không the = đi học. Có the = tới chính toà nhà đó, không nhất thiết để học."]],
+luyen:[["Please turn off ___ light.","the","a","an","(không cần)"],
+["I love ___ Vietnamese food.","(không cần)","the","a","an"],
+["She was ___ first person to arrive.","the","a","an","(không cần)"],
+["We live in ___ Da Nang.","(không cần)","the","a","an"]]},
+{tu:"Không mạo từ",loi:"NÓI VỀ CẢ LOẠI, HOẶC VỀ THỨ KHÔNG ĐẾM ĐƯỢC",
+hinh:"Khi bạn nói “chó trung thành”, bạn không chỉ con nào cả — bạn nói về loài chó. Tiếng Anh dùng số nhiều trần: Dogs are loyal. Thứ không đếm được (nước, tiền, thông tin, lời khuyên) cũng đứng trần như vậy.",
+vd:[["Dogs are loyal animals.","Chó là loài trung thành."],
+["I need information.","Tôi cần thông tin."],
+["Money can't buy happiness.","Tiền không mua được hạnh phúc."],
+["He goes to school by bus.","Nó đi học bằng xe buýt."]],
+rong:[
+{t:"Một nhóm cụm cố định bỏ hẳn mạo từ",
+d:"at home, at work, at school, in bed, by bus, by car, on foot, go to church — những cụm này nói về CHỨC NĂNG chứ không về toà nhà hay cái xe cụ thể.",
+vd:[["She's still in bed.","Cô ấy còn đang ngủ."],["I go to work by motorbike.","Tôi đi làm bằng xe máy."]]}],
+bay:"Một số danh từ tiếng Việt đếm được nhưng tiếng Anh thì KHÔNG: information, advice, news, furniture, luggage, equipment, homework, money. Không có “an advice”, “two informations”, “many furnitures”. Muốn đếm thì mượn: a piece of advice, two pieces of news.",
+doi:[["He gave me some advice.","He gave me an advice.","Vế sau sai. advice không đếm được — muốn đếm phải nói a piece of advice."]],
+luyen:[["Can you give me some ___?","advice","advices","an advice","the advices"],
+["___ are very intelligent animals.","Dolphins","The dolphins","A dolphin is","Dolphin"],
+["I have too much ___ tonight.","homework","homeworks","a homework","the homeworks"],
+["She travels to work ___.","by car","by a car","with car","on a car"]]}
+]},
+{id:"modal",ten:"Động từ khuyết thiếu — mỗi chữ một mức CHẮC CHẮN hoặc một mức ÉP BUỘC",
+mo:"can, must, should… không phải từ đồng nghĩa thay nhau được. Xếp chúng lên một cái thang: một đầu là “chắc chắn / bắt buộc”, đầu kia là “có thể / tuỳ bạn”. Chọn sai nấc thang là nói sai mức độ, và trong công việc thì đó là chuyện lớn.",
+muc:[
+{tu:"can / could",loi:"CÓ KHẢ NĂNG, HOẶC XIN PHÉP",
+hinh:"can là cánh cửa đang mở: làm được, được phép. could là chính cánh cửa ấy nhưng lùi về quá khứ, hoặc lùi một bước cho lịch sự.",
+vd:[["I can swim.","Tôi biết bơi."],
+["Can I use your phone?","Cho tôi mượn điện thoại được không?"],
+["She could read at four.","Bốn tuổi cô ấy đã đọc được."],
+["Could you help me, please?","Phiền bạn giúp tôi được không?"]],
+rong:[
+{t:"could còn là PHỎNG ĐOÁN nhẹ, không chắc",
+d:"It could rain = có thể mưa, mà cũng có thể không. Nhẹ hơn hẳn must.",
+vd:[["He could be at home.","Có khi anh ấy ở nhà."]]}],
+bay:"Sau mọi động từ khuyết thiếu là động từ GỐC, không to, không -s, không -ed: She can swim (không phải can swims, cũng không phải can to swim). Và không bao giờ có hai khuyết thiếu đứng liền: “will can” là sai, phải nói will be able to.",
+doi:[["Can you…?","Could you…?","Cùng một việc nhờ vả, nhưng could lịch sự hơn rõ rệt. Nói chuyện với người lạ hay cấp trên thì dùng could."]],
+luyen:[["She can ___ three languages.","speak","speaks","to speak","speaking"],
+["___ you open the window, please?","Could","Do","Are","Will can"],
+["I'll ___ finish it tomorrow.","be able to","can","could","can to"]]},
+{tu:"must / have to",loi:"BẮT BUỘC — NHƯNG AI BẮT MỚI LÀ CHỖ KHÁC NHAU",
+hinh:"must là tiếng nói trong đầu chính người nói: tôi thấy việc này cần, nên phải làm. have to là luật, là sếp, là hoàn cảnh ở bên ngoài ép vào.",
+vd:[["I must call my mother.","Tôi phải gọi cho mẹ. (tự thấy cần)"],
+["You have to wear a helmet.","Bạn phải đội mũ bảo hiểm. (luật bắt)"],
+["She must be tired.","Chắc chắn cô ấy mệt lắm."],
+["I have to work on Saturday.","Tôi phải làm việc thứ Bảy."]],
+rong:[
+{t:"must còn là SUY ĐOÁN gần như chắc chắn",
+d:"Nhìn thấy bằng chứng rồi suy ra: đèn còn sáng thì He must be home.",
+vd:[["You must be joking.","Chắc anh đùa."]]}],
+bay:"Phủ định của hai chữ này KHÁC HẲN NHAU, và đây là bẫy nguy hiểm nhất trong nhóm. mustn't = CẤM, không được làm. don't have to = KHÔNG CẦN, làm cũng được không làm cũng được. “You mustn't come” là cấm đến, còn “You don't have to come” là không đến cũng chẳng sao.",
+doi:[["You mustn't tell anyone.","You don't have to tell anyone.","Câu đầu: cấm nói. Câu sau: không nói cũng được. Dùng nhầm là hiểu ngược hoàn toàn."]],
+luyen:[["Visitors ___ smoke here. (cấm)","mustn't","don't have to","needn't","couldn't"],
+["You ___ pay — it's free. (không cần)","don't have to","mustn't","can't","shouldn't"],
+["He's not answering. He ___ be asleep.","must","can","should","has to"]]},
+{tu:"should / ought to",loi:"LỜI KHUYÊN — NÊN, CHỨ KHÔNG PHẢI BẮT",
+hinh:"Một ngón tay chỉ hướng, không phải một bàn tay đẩy. Bạn gợi ý con đường tốt hơn, còn đi hay không là việc của người ta.",
+vd:[["You should see a doctor.","Bạn nên đi khám."],
+["I shouldn't have said that.","Đáng lẽ tôi không nên nói thế."],
+["We should leave early.","Mình nên đi sớm."]],
+bay:"should + have + V3 là chuyện ĐÃ RỒI mới tiếc: You should have told me = đáng lẽ bạn phải nói với tôi, mà bạn đã không nói. Người Việt hay dịch nhầm thành “bạn nên nói với tôi” (chuyện tương lai).",
+doi:[["You should call her.","You should have called her.","Câu đầu: giờ nên gọi đi. Câu sau: đáng lẽ lúc đó phải gọi, giờ muộn rồi."]],
+luyen:[["You look tired. You ___ rest.","should","must to","should to","have"],
+["I ___ have studied harder. (tiếc chuyện đã qua)","should","must","will","can"],
+["He ___ eat so much sugar.","shouldn't","doesn't should","not should","mustn't to"]]},
+{tu:"may / might",loi:"CÓ THỂ XẢY RA, MÀ CŨNG CÓ THỂ KHÔNG",
+hinh:"Một cánh cửa hé. may mở rộng hơn might một chút, nhưng cả hai đều là chuyện chưa chắc.",
+vd:[["It may rain later.","Lát nữa có thể mưa."],
+["She might not come.","Có khi cô ấy không tới."],
+["May I come in?","Tôi vào được không ạ?"]],
+bay:"maybe (một từ) là trạng từ đứng đầu câu: Maybe he's busy. may be (hai từ) là động từ: He may be busy. Viết dính hay tách là hai chuyện khác hẳn.",
+doi:[["Maybe she is late.","She may be late.","Hai câu cùng nghĩa, khác chỗ đứng: maybe mở đầu cả câu, may be nằm trong vị ngữ."]],
+luyen:[["___ he's still at work.","Maybe","May be","May","Might be"],
+["She ___ not be at home.","might","mights","might to","is might"],
+["___ I ask a question?","May","Do","Am","Should to"]]},
+{tu:"would",loi:"MỘT THẾ GIỚI GIẢ ĐỊNH, HOẶC MỘT BƯỚC LÙI CHO LỊCH SỰ",
+hinh:"Chữ would kéo câu chuyện ra khỏi đời thật: nếu mà… thì tôi sẽ… Cùng cái bước lùi ấy, nó làm lời nhờ vả nghe mềm hẳn đi.",
+vd:[["I would travel if I had money.","Có tiền thì tôi đi du lịch."],
+["Would you like some tea?","Bạn dùng chút trà nhé?"],
+["I'd rather stay home.","Tôi thà ở nhà."]],
+bay:"would like khác want ở chỗ lịch sự, và sau nó là danh từ hoặc to + động từ: I would like to go. Không bao giờ “I would like go”.",
+doi:[["I want a coffee.","I'd like a coffee.","Cùng nghĩa, nhưng câu đầu cộc, câu sau lịch sự. Gọi món ở quán thì dùng câu sau."]],
+luyen:[["___ you like some water?","Would","Do","Are","Will"],
+["If I were rich, I ___ buy a house.","would","will","would to","am"],
+["I'd like ___ two tickets.","to book","book","booking","booked"]]}
+]},
+{id:"cumdongtu",ten:"Cụm động từ — tiểu từ phía sau cũng có nghĩa của nó",
+mo:"Người Việt thường học thuộc từng cụm động từ như từ vựng rời: give up là bỏ cuộc, look after là chăm sóc. Học kiểu ấy thì ngàn cụm là ngàn từ phải nhớ. Nhưng tiểu từ phía sau (up, down, out, off, on…) có nghĩa khá ổn định — nắm được nghĩa ấy thì gặp cụm lạ vẫn đoán ra, và nhớ cũng nhẹ hơn nhiều.",
+muc:[
+{tu:"up",loi:"LÊN TỚI HẾT, XONG HẲN, ĐẦY LÊN",
+hinh:"Đổ nước vào ly cho tới miệng. up là hướng đi lên, và từ đó ra nghĩa “tới mức hết, tới mức đầy, không còn gì để thêm”.",
+vd:[["Eat up your rice.","Ăn hết cơm đi."],
+["I gave up smoking.","Tôi bỏ thuốc rồi."],
+["Fill up the tank.","Đổ đầy bình."],
+["She grew up in Hue.","Cô ấy lớn lên ở Huế."]],
+rong:[
+{t:"up còn là “cho xong, cho hết chuyện”",
+d:"use up (dùng hết), finish up, clean up, wrap up — đều mang nghĩa kết thúc trọn vẹn.",
+vd:[["We used up all the paper.","Hết sạch giấy rồi."],["Let's wrap up the meeting.","Kết thúc cuộc họp ở đây."]]}],
+bay:"wake up và get up khác nhau: wake up là mở mắt tỉnh dậy, get up là rời khỏi giường. Tỉnh rồi nằm thêm nửa tiếng là chuyện rất thường.",
+doi:[["look up a word","look after a child","Cùng chữ look nhưng tiểu từ đổi là nghĩa đổi hẳn: up = tra lên bảng/từ điển, after = đi theo sau mà trông nom."]],
+luyen:[["Can you look ___ this word in the dictionary?","up","after","for","at"],
+["He gave ___ his job last year.","up","in","off","down"],
+["Hurry ___, we're late!","up","on","in","over"]]},
+{tu:"out",loi:"RA KHỎI BÊN TRONG, LỘ RA NGOÀI",
+hinh:"Kéo một thứ ra khỏi cái hộp. Từ hình ảnh ấy mà ra hai nhánh: ra khỏi chỗ kín, và từ chỗ không ai thấy thành ai cũng thấy.",
+vd:[["Let's go out tonight.","Tối nay đi chơi đi."],
+["I found out the truth.","Tôi phát hiện ra sự thật."],
+["Fill out this form.","Điền vào mẫu này."],
+["The fire went out.","Lửa tắt rồi."]],
+rong:[
+{t:"out còn là HẾT SẠCH, CẠN",
+d:"run out of (hết), sold out (bán hết), the batteries ran out.",
+vd:[["We've run out of milk.","Hết sữa rồi."],["The tickets are sold out.","Vé bán hết rồi."]]}],
+bay:"find out khác find: find là tìm thấy một vật (I found my keys), find out là biết được một thông tin (I found out he lied).",
+doi:[["work out","work on","work out = ra kết quả, hoặc tập thể dục. work on = đang làm dở việc gì đó."]],
+luyen:[["We've run ___ of coffee.","out","off","up","down"],
+["I need to find ___ what happened.","out","up","for","on"],
+["Please fill ___ this form.","out","in to","up of","off"]]},
+{tu:"off",loi:"RỜI RA, TÁCH KHỎI, NGẮT",
+hinh:"Ngược hẳn với on. on là dính vào một mặt, off là bong ra khỏi mặt ấy. Đèn off là ngắt khỏi điện, máy bay take off là rời khỏi mặt đất.",
+vd:[["Turn off the lights.","Tắt đèn đi."],
+["The plane took off on time.","Máy bay cất cánh đúng giờ."],
+["Take off your shoes.","Cởi giày ra."],
+["He called off the meeting.","Anh ấy huỷ cuộc họp."]],
+bay:"get off dùng cho xe buýt, tàu, máy bay (những thứ đi với on), còn get out of dùng cho ô tô, taxi (những thứ đi với in). Cặp giới từ ở đây đi đúng theo cặp on/in đã học.",
+doi:[["get off the bus","get out of the car","Xe nào lên bằng on thì xuống bằng off; xe nào chui vào bằng in thì chui ra bằng out of."]],
+luyen:[["Don't forget to turn ___ the fan.","off","out","down","away"],
+["We got ___ the bus at the last stop.","off","out of","down from","away"],
+["They called ___ the wedding.","off","out","up","down"]]},
+{tu:"on",loi:"TIẾP TỤC, CÒN CHẠY",
+hinh:"Vẫn là hình ảnh “dính vào” của giới từ on: còn dính thì còn chạy. Đèn on là còn sáng, go on là nói tiếp, hold on là giữ máy.",
+vd:[["Go on, I'm listening.","Nói tiếp đi, tôi nghe đây."],
+["Hold on a second.","Chờ máy một chút."],
+["Put on your jacket.","Mặc áo khoác vào."],
+["The show must go on.","Buổi diễn vẫn phải tiếp tục."]],
+bay:"carry on và carry out khác nhau xa: carry on = tiếp tục, carry out = thực hiện (một kế hoạch, một thí nghiệm).",
+doi:[["put on","take off","Cặp đối nhau khi nói về quần áo: mặc vào / cởi ra."]],
+luyen:[["Please hold ___, I'll check.","on","off","out","up"],
+["They carried ___ the experiment successfully.","out","on","up","in"],
+["It's cold — put ___ a coat.","on","off","up","in"]]},
+{tu:"down",loi:"XUỐNG THẤP, GIẢM, GHI LẠI CHO CỐ ĐỊNH",
+hinh:"Hướng đi xuống. Từ đó ra ba nhánh: giảm đi, bình tĩnh lại, và hạ chữ xuống giấy.",
+vd:[["Write down the address.","Ghi địa chỉ lại đi."],
+["Calm down.","Bình tĩnh nào."],
+["Sales have gone down.","Doanh số giảm."],
+["The computer broke down.","Máy tính hỏng rồi."]],
+bay:"break down (hỏng máy móc, hoặc suy sụp) khác break up (chia tay, giải tán). Hai cụm này nhầm là chuyện khác hẳn nhau.",
+doi:[["break down","break up","break down = máy hỏng. break up = đôi lứa chia tay, hoặc cuộc họp giải tán."]],
+luyen:[["My car broke ___ on the way.","down","up","off","out"],
+["Can you write ___ my number?","down","up","in","on"],
+["Prices have gone ___ this year.","down","off","out","away"]]}
+]},
+{id:"cautruc",ten:"Cấu trúc câu — chỗ tiếng Anh xếp khác hẳn tiếng Việt",
+mo:"Biết đủ từ mà câu vẫn sai là vì thứ tự. Tiếng Việt xếp theo mạch nghĩ, tiếng Anh xếp theo chỗ cố định: chủ ngữ ở đâu, tính từ ở đâu, trạng từ ở đâu. Phần này gom những chỗ hai thứ tiếng xếp ngược nhau.",
+muc:[
+{tu:"Thứ tự câu",loi:"CHỦ NGỮ — ĐỘNG TỪ — TÂN NGỮ, GẦN NHƯ KHÔNG ĐƯỢC ĐẢO",
+hinh:"Tiếng Việt đảo thoải mái: “Cuốn sách này tôi đọc rồi”. Tiếng Anh thì ba chỗ ấy đóng đinh, đảo là người nghe hiểu sai ai làm gì với ai. The dog bit the man khác hẳn The man bit the dog, dù đủ y nguyên các từ.",
+vd:[["I read this book last week.","Cuốn sách này tôi đọc tuần trước."],
+["She gave me a present.","Cô ấy tặng tôi một món quà."],
+["We always eat at home.","Bọn tôi luôn ăn ở nhà."]],
+rong:[
+{t:"Tính từ đứng TRƯỚC danh từ",
+d:"Ngược hẳn tiếng Việt: “áo đỏ” thành a red shirt, không phải a shirt red.",
+vd:[["a beautiful old house","một ngôi nhà cổ đẹp"],["black coffee","cà phê đen"]]},
+{t:"Trạng từ tần suất đứng TRƯỚC động từ thường, SAU động từ to be",
+d:"always, usually, often, sometimes, never: I always go… nhưng I am always late.",
+vd:[["She never eats breakfast.","Cô ấy không bao giờ ăn sáng."],["He is often busy.","Anh ấy hay bận."]]},
+{t:"Nhiều tính từ thì có thứ tự riêng",
+d:"Ý kiến → kích cỡ → tuổi → hình dáng → màu → xuất xứ → chất liệu: a beautiful small old round brown Vietnamese wooden table. Không ai học thuộc bảng này, nhưng nghe sai thứ tự là người bản xứ thấy lạ ngay.",
+vd:[["a nice big new car","một cái xe mới to đẹp"]]}],
+bay:"Đừng tách động từ khỏi tân ngữ bằng một trạng từ: “I like very much this film” là sai, phải là I like this film very much. Và câu tiếng Anh luôn phải có chủ ngữ — “Trời mưa” thành It rains, cái chữ it ấy không bỏ được dù nó chẳng chỉ ai cả.",
+doi:[["I often go there.","I am often late.","Động từ thường thì trạng từ đứng trước; to be thì trạng từ đứng sau. Cùng một chữ often, hai chỗ khác nhau."]],
+luyen:[["She ___ late for class.","is never","never is","is not never","never"],
+["I bought ___.","a nice red bag","a bag nice red","a red nice bag","nice a red bag"],
+["He speaks English ___.","very well","well very","very good","good very"],
+["___ raining outside.","It's","Is","Has","There"]]},
+{tu:"Câu hỏi",loi:"PHẢI MƯỢN MỘT TRỢ ĐỘNG TỪ ĐƯA RA ĐẦU",
+hinh:"Tiếng Việt chỉ cần thêm “không” ở cuối. Tiếng Anh phải lôi một trợ động từ (do, does, did, is, are, will, can…) ra trước chủ ngữ. Không có trợ động từ thì không thành câu hỏi.",
+vd:[["Do you like coffee?","Bạn thích cà phê không?"],
+["Does she work here?","Cô ấy làm ở đây à?"],
+["Did they call you?","Họ có gọi bạn không?"],
+["Where are you going?","Bạn đi đâu đấy?"]],
+rong:[
+{t:"Từ hỏi đứng trước trợ động từ",
+d:"What / where / when / why / how + trợ động từ + chủ ngữ + động từ.",
+vd:[["What do you want?","Bạn muốn gì?"],["Why did he leave?","Sao anh ấy đi?"]]},
+{t:"Hỏi về chính CHỦ NGỮ thì không cần do",
+d:"Who called you? — ở đây who chính là chủ ngữ nên câu giữ nguyên trật tự thường.",
+vd:[["Who broke the window?","Ai làm vỡ cửa kính?"],["What happened?","Có chuyện gì vậy?"]]}],
+bay:"Câu hỏi gián tiếp QUAY VỀ trật tự câu thường: “Could you tell me where the station is?” — chứ không phải where is the station. Đây là lỗi rất phổ biến, vì người học quen đảo rồi đảo luôn cả ở mệnh đề sau.",
+doi:[["Where is the bank?","Do you know where the bank is?","Câu hỏi thẳng thì đảo. Câu hỏi lồng trong câu khác thì KHÔNG đảo nữa."]],
+luyen:[["___ she live in Hanoi?","Does","Do","Is","Did"],
+["Can you tell me where ___?","the station is","is the station","station is the","is station"],
+["___ called you yesterday?","Who","Who did","Whom did","Who does"],
+["Why ___ he leave early?","did","does he","did he did","was"]]},
+{tu:"Câu điều kiện",loi:"BA LOẠI CHO BA MỨC CÓ THẬT",
+hinh:"Loại 1: chuyện có thể xảy ra thật (mai mưa thì ở nhà). Loại 2: chuyện trái với hiện tại (nếu tôi giàu — mà tôi không giàu). Loại 3: chuyện trái với quá khứ, tiếc nuối (nếu hôm đó tôi đi sớm — mà tôi đã không đi sớm).",
+vd:[["If it rains, we'll stay home.","Nếu mưa thì bọn tôi ở nhà."],
+["If I were you, I'd apologise.","Nếu là bạn thì tôi xin lỗi."],
+["If I had studied, I would have passed.","Nếu hồi đó học thì tôi đã đỗ."]],
+rong:[
+{t:"Loại 0 — chuyện luôn đúng",
+d:"If you heat water to 100 degrees, it boils. Cả hai vế đều hiện tại đơn, vì đây là quy luật chứ không phải giả định.",
+vd:[["If you press this, the light comes on.","Bấm cái này là đèn sáng."]]}],
+bay:"Trong mệnh đề if KHÔNG dùng will, cũng không dùng would. Nói “If it will rain” là sai — phải là If it rains. Tiếng Việt có chữ “sẽ” trong vế đầu nên người Việt hay viết thừa đúng chỗ này.",
+doi:[["If I have money, I'll buy it.","If I had money, I'd buy it.","Câu đầu: có khả năng thật, chờ lương chẳng hạn. Câu sau: nói cho vui, hiện tại không có tiền."]],
+luyen:[["If it ___ tomorrow, we'll cancel.","rains","will rain","rained","would rain"],
+["If I ___ you, I'd take the job.","were","am","was being","will be"],
+["If she had left earlier, she ___ the train.","would have caught","would catch","caught","will catch"],
+["If you heat ice, it ___.","melts","will melt","melted","would melt"]]},
+{tu:"Câu bị động",loi:"ĐỔI CHỖ: VIỆC GÌ XẢY RA QUAN TRỌNG HƠN AI LÀM",
+hinh:"Quay ống kính khỏi người làm, chĩa vào thứ bị tác động. Dùng khi không biết ai làm, không cần nói ai làm, hoặc cố tình không nói.",
+vd:[["The bridge was built in 1990.","Cây cầu được xây năm 1990."],
+["My phone was stolen.","Tôi bị mất trộm điện thoại."],
+["English is spoken here.","Ở đây nói tiếng Anh."],
+["The report must be finished today.","Báo cáo phải xong hôm nay."]],
+bay:"Tiếng Anh viết tốt dùng bị động ÍT hơn người học tưởng. Trong văn nói và email thường ngày, chủ động vẫn tự nhiên hơn: “We sent the invoice” gọn và rõ trách nhiệm hơn “The invoice was sent”. Chỉ chuyển sang bị động khi người làm thật sự không quan trọng.",
+doi:[["Someone stole my bike.","My bike was stolen.","Cùng một việc. Câu đầu nhấn có kẻ trộm, câu sau nhấn cái xe — và đúng hơn khi bạn chẳng biết ai lấy."]],
+luyen:[["This house ___ in 1980.","was built","built","is building","has building"],
+["The letters ___ yesterday.","were sent","sent","are sent","have sending"],
+["The work must ___ by Friday.","be done","do","be do","done"]]},
+{tu:"Gerund hay to-infinitive",loi:"V-ING LÀ VIỆC ĐÃ CÓ THẬT, TO + V LÀ VIỆC CÒN Ở PHÍA TRƯỚC",
+hinh:"to vốn là mũi tên chỉ tới đích (xem phần giới từ to) — nên nó đi với việc chưa xảy ra: want, hope, plan, decide, need. Còn V-ing là cái việc ấy đã thành một thứ có thật để nghĩ tới: enjoy, finish, avoid, mind, suggest.",
+vd:[["I want to go home.","Tôi muốn về nhà."],
+["I enjoy reading.","Tôi thích đọc sách."],
+["She decided to leave.","Cô ấy quyết định đi."],
+["Do you mind waiting?","Bạn đợi chút được không?"]],
+rong:[
+{t:"Sau giới từ LUÔN là V-ing",
+d:"good at swimming, interested in learning, instead of going, thank you for coming. Không bao giờ to + V sau giới từ.",
+vd:[["I'm good at cooking.","Tôi nấu ăn khá."],["Thanks for helping me.","Cảm ơn đã giúp tôi."]]},
+{t:"Vài động từ đổi hẳn nghĩa theo dạng đi sau",
+d:"stop to smoke = dừng lại ĐỂ hút. stop smoking = bỏ thuốc. remember to call = nhớ mà gọi. remember calling = nhớ là đã gọi.",
+vd:[["He stopped smoking last year.","Năm ngoái anh ấy bỏ thuốc."],["Remember to lock the door.","Nhớ khoá cửa nhé."]]}],
+bay:"look forward to là bẫy kinh điển: chữ to ở đây là GIỚI TỪ, không phải to của động từ nguyên thể. Nên phải là I look forward to hearing from you, không phải to hear.",
+doi:[["I stopped to eat.","I stopped eating.","Câu đầu: dừng việc đang làm để đi ăn. Câu sau: thôi không ăn nữa. Ngược nhau hoàn toàn."]],
+luyen:[["I look forward to ___ from you.","hearing","hear","to hear","heard"],
+["She avoided ___ the question.","answering","to answer","answer","answered"],
+["We decided ___ early.","to leave","leaving","leave","left"],
+["He's interested in ___ Japanese.","learning","to learn","learn","learned"]]},
+{tu:"Mệnh đề quan hệ",loi:"DÁN THÊM MỘT CÂU VÀO SAU DANH TỪ ĐỂ NÓI RÕ LÀ AI, LÀ CÁI NÀO",
+hinh:"Thay vì nói hai câu rời (“Tôi gặp một người. Người đó sống cạnh nhà tôi”), tiếng Anh dán câu thứ hai vào ngay sau danh từ bằng who / which / that.",
+vd:[["The man who called is my boss.","Người vừa gọi là sếp tôi."],
+["This is the book that I told you about.","Đây là quyển sách tôi kể với bạn."],
+["The house where I grew up is gone.","Ngôi nhà tôi lớn lên không còn nữa."]],
+rong:[
+{t:"who cho người, which cho vật, that cho cả hai",
+d:"Trong văn nói thường ngày, that dùng được gần như ở đâu cũng được — trừ sau dấu phẩy.",
+vd:[["The girl who won is my cousin.","Cô bé thắng cuộc là em họ tôi."],["The car which broke down is mine.","Cái xe bị hỏng là của tôi."]]}],
+bay:"Không lặp lại tân ngữ: “The book that I read IT was good” là sai — chữ that đã thay chỗ cho it rồi. Người Việt hay thêm thừa vì tiếng Việt nói “quyển sách mà tôi đọc nó”.",
+doi:[["My brother who lives in Hue is a teacher.","My brother, who lives in Hue, is a teacher.","Không phẩy: tôi có nhiều anh em, đang nói về người ở Huế. Có phẩy: tôi chỉ có một anh, và nói thêm rằng anh ấy ở Huế."]],
+luyen:[["The woman ___ helped me was very kind.","who","which","whose","where"],
+["This is the film ___ I watched last night.","that","who","whose","where"],
+["The book that I read ___ very good.","was","it was","was it","is it"]]},
+{tu:"So sánh",loi:"NGẮN THÌ THÊM ĐUÔI, DÀI THÌ MƯỢN MORE",
+hinh:"Từ một hai âm tiết thì gắn đuôi -er / -est. Từ dài hơn thì để nguyên và mượn more / most đứng trước. Một cái cân: từ ngắn gánh được đuôi, từ dài thì không.",
+vd:[["This bag is cheaper than that one.","Cái túi này rẻ hơn cái kia."],
+["She is more careful than me.","Cô ấy cẩn thận hơn tôi."],
+["It's the best restaurant in town.","Đây là quán ngon nhất vùng."],
+["He runs as fast as his brother.","Nó chạy nhanh bằng anh nó."]],
+bay:"Không bao giờ dùng cả hai: “more cheaper”, “most best” đều sai. Và nhớ mấy từ bất quy tắc: good → better → best, bad → worse → worst, far → further → furthest.",
+doi:[["bigger than","as big as","than để so hơn kém. as… as để so BẰNG. Trộn hai cái (“as big than”) là lỗi rất hay gặp."]],
+luyen:[["This one is ___ than that.","cheaper","more cheap","more cheaper","cheapest"],
+["She's the ___ student in the class.","best","better","most best","more good"],
+["My bag isn't ___ yours.","as heavy as","as heavy than","heavier as","so heavy than"]]},
+{tu:"Đếm được và không đếm được",loi:"ĐẾM ĐƯỢC THÌ CHIA SỐ NHIỀU, KHÔNG ĐẾM ĐƯỢC THÌ PHẢI MƯỢN ĐƠN VỊ",
+hinh:"Cát đổ ra bàn thì không đếm được hạt — muốn đếm phải mượn đơn vị: một thìa cát, hai bao cát. Tiếng Anh xếp khá nhiều thứ vào nhóm “cát” mà tiếng Việt vẫn đếm bình thường.",
+vd:[["I need some water.","Tôi cần chút nước."],
+["He gave me two pieces of advice.","Anh ấy cho tôi hai lời khuyên."],
+["How many books do you have?","Bạn có bao nhiêu quyển sách?"],
+["How much money do you need?","Bạn cần bao nhiêu tiền?"]],
+rong:[
+{t:"many / few cho đếm được, much / little cho không đếm được",
+d:"a lot of thì dùng được cho cả hai, nên lúc không chắc thì nó là lối thoát an toàn.",
+vd:[["There aren't many seats left.","Không còn mấy chỗ."],["There isn't much time.","Không còn nhiều thời gian."]]}],
+bay:"Nhóm hay sai nhất: information, advice, news, furniture, luggage, equipment, money, homework, research, traffic — tất cả KHÔNG đếm được trong tiếng Anh. Không có “many informations”, “two luggages”. Riêng news tuy có chữ s vẫn là số ít: The news is good.",
+doi:[["How many people?","How much water?","many đi với thứ đếm được, much đi với thứ không đếm được. Hỏi sai chữ là lộ ngay."]],
+luyen:[["How ___ money do you have?","much","many","a lot","few"],
+["There isn't ___ furniture in the room.","much","many","a few","several"],
+["She gave me some useful ___.","information","informations","an information","informations"],
+["The news ___ not good today.","is","are","were","have"]]}
+]}
+];
+const KYTHI_ANH=[
+{id:"toeic-p5-tuloai",ky:"TOEIC",kieu:"mcq",ten:"Part 5 — Chọn đúng từ loại",
+mo:"Dạng chiếm nhiều câu nhất Part 5. Bốn đáp án là bốn dạng của cùng một gốc từ (success / successful / successfully / succeed). Không cần hiểu cả câu: chỉ cần nhìn CHỖ TRỐNG nằm ở vị trí nào trong câu.",
+cau:[
+["The new manager was very ___ in reducing costs.","successful","success","successfully","succeed","Sau động từ to be (was) là TÍNH TỪ, nên chọn successful. Bẫy ở chỗ success là danh từ, successfully là trạng từ."],
+["All employees must complete the form ___.","correctly","correct","correction","corrects","Đứng sau động từ và bổ nghĩa cho hành động thì phải là TRẠNG TỪ, nhận ra bằng đuôi -ly."],
+["The company announced a significant ___ in profits.","increase","increasing","increased","increasingly","Sau tính từ (significant) phải là DANH TỪ. a + tính từ + ___ là khuôn gần như luôn đúng."],
+["We need a more ___ solution to this problem.","effective","effect","effectively","effects","Sau more và đứng trước danh từ (solution) là chỗ của TÍNH TỪ."],
+["Her ___ to the project was greatly appreciated.","contribution","contribute","contributed","contributing","Sau tính từ sở hữu (Her) là DANH TỪ."],
+["The department works ___ with our overseas office.","closely","close","closer","closing","Bổ nghĩa cho động từ works thì dùng TRẠNG TỪ."],
+["Please review the attached ___ before the meeting.","documents","documentary","documented","documenting","Sau tính từ attached cần một DANH TỪ, và số nhiều hợp với “the”."],
+["The training was highly ___ for new staff.","beneficial","benefit","benefited","benefiting","highly là trạng từ, nó bổ nghĩa cho TÍNH TỪ đứng sau."],
+["The manager spoke ___ about the new policy.","enthusiastically","enthusiasm","enthusiastic","enthusiast","Sau động từ spoke, mô tả CÁCH nói, nên là trạng từ."],
+["There has been a steady ___ in online sales.","growth","grow","grew","growing","Sau mạo từ a và tính từ steady là chỗ của danh từ."]
+]},
+{id:"toeic-p5-thi",ky:"TOEIC",kieu:"mcq",ten:"Part 5 — Chọn đúng thì và dạng động từ",
+mo:"Bí quyết của dạng này là tìm MỐC THỜI GIAN trong câu: since, for, by the time, next week, already… Mỗi mốc chỉ hợp với một hai thì.",
+cau:[
+["She ___ for this company since 2019.","has worked","worked","works","is working","since + mốc bắt đầu luôn kéo theo hiện tại hoàn thành."],
+["By the time we arrived, the meeting ___.","had already started","already started","has already started","starts","Hai việc đều đã qua, việc xảy ra TRƯỚC lùi thêm một bậc thành quá khứ hoàn thành."],
+["The report ___ to the director tomorrow.","will be sent","will send","is sending","sent","Bản báo cáo là thứ BỊ gửi, nên phải bị động; tomorrow nên là tương lai."],
+["If the client ___ tomorrow, please call me.","calls","will call","called","would call","Trong mệnh đề if KHÔNG dùng will, dù nghĩa là tương lai."],
+["They ___ the contract last Friday.","signed","have signed","sign","had signed","Có mốc quá khứ rõ (last Friday) thì dùng quá khứ đơn, không dùng hiện tại hoàn thành."],
+["Our team ___ on this project for three months.","has been working","works","worked","is work","for + độ dài, và nhấn vào quá trình còn tiếp diễn."],
+["The equipment ___ every six months.","is inspected","inspects","inspecting","has inspecting","Máy móc là thứ BỊ kiểm tra; việc lặp lại đều đặn nên dùng hiện tại đơn bị động."],
+["Please wait here until the manager ___.","arrives","will arrive","arriving","arrived","Mệnh đề thời gian (until, when, after) không dùng will."],
+["She said she ___ the email already.","had sent","has sent","sends","send","Câu tường thuật lùi thì: has sent lùi thành had sent."],
+["The new system ___ next month.","will be launched","will launch it","is launching it","launches by","Hệ thống là thứ được ra mắt, nên bị động; next month nên tương lai."]
+]},
+{id:"toeic-p5-gioitu",ky:"TOEIC",kieu:"mcq",ten:"Part 5 — Giới từ và liên từ",
+mo:"Dạng này không đoán theo từ loại được, phải hiểu nghĩa. Mẹo quan trọng nhất: sau giới từ là DANH TỪ hoặc V-ing, sau liên từ là CẢ MỘT MỆNH ĐỀ có chủ ngữ và động từ.",
+cau:[
+["The meeting was postponed ___ the bad weather.","because of","because","although","so","because of + danh từ. because + cả mệnh đề. Ở đây sau chỗ trống chỉ có cụm danh từ."],
+["___ the high price, the product sells well.","Despite","Although","However","Because","Despite + danh từ. Although + mệnh đề. Sau chỗ trống là cụm danh từ nên chọn Despite."],
+["Please submit the form ___ Friday.","by","until","since","during","by = chậm nhất tới lúc đó. until = kéo dài liên tục tới lúc đó. Nộp giấy tờ là một mốc, nên dùng by."],
+["The office will be closed ___ the holiday.","during","while","when","since","during + danh từ chỉ khoảng thời gian. while + mệnh đề."],
+["She is responsible ___ training new employees.","for","of","to","with","responsible for là cụm cố định; sau giới từ for là V-ing."],
+["The order will arrive ___ three business days.","within","during","since","until","within + khoảng thời gian = trong vòng không quá chừng ấy."],
+["Employees must sign in ___ arrival.","upon","while","during of","since","upon + danh từ = ngay khi. Đây là lối viết trang trọng hay gặp trong thông báo công ty."],
+["___ sales increased, profits fell.","Although","Despite","Because of","In spite of","Hai vế trái ngược nhau và vế sau là cả một mệnh đề, nên dùng liên từ Although."],
+["The payment is due ___ the end of the month.","at","in","on","by","at the end of là cụm cố định."],
+["He was promoted ___ his excellent performance.","due to","due","although","however","due to + danh từ, nghĩa là nhờ vào / do bởi."]
+]},
+{id:"toeic-tuvung",ky:"TOEIC",kieu:"tu",ten:"Từ vựng công sở hay ra đề",
+mo:"Những từ đi đi lại lại trong đề TOEIC: hợp đồng, báo giá, họp hành, giao hàng, nhân sự. Nhớ được bảng này là đọc Part 7 nhẹ hẳn.",
+tu:[
+["agenda","/əˈdʒendə/","chương trình họp, nội dung cuộc họp","Please send me the agenda before the meeting.","Gửi tôi nội dung họp trước nhé."],
+["invoice","/ˈɪnvɔɪs/","hoá đơn","The invoice must be paid within 30 days.","Hoá đơn phải thanh toán trong vòng 30 ngày."],
+["deadline","/ˈdedlaɪn/","hạn chót","We missed the deadline by two days.","Chúng tôi trễ hạn hai ngày."],
+["shipment","/ˈʃɪpmənt/","lô hàng, chuyến hàng","The shipment arrived late.","Lô hàng tới trễ."],
+["warranty","/ˈwɒrənti/","bảo hành","The product comes with a two-year warranty.","Sản phẩm bảo hành hai năm."],
+["reimburse","/ˌriːɪmˈbɜːs/","hoàn tiền (cho nhân viên)","The company will reimburse your travel costs.","Công ty sẽ hoàn tiền đi lại cho bạn."],
+["negotiate","/nɪˈɡəʊʃieɪt/","đàm phán","We are negotiating a new contract.","Chúng tôi đang đàm phán hợp đồng mới."],
+["supervisor","/ˈsuːpəvaɪzə/","người quản lý trực tiếp","Ask your supervisor for approval.","Hỏi quản lý của bạn để được duyệt."],
+["applicant","/ˈæplɪkənt/","ứng viên","We received over 200 applicants.","Chúng tôi nhận hơn 200 hồ sơ."],
+["résumé","/ˈrezjumeɪ/","sơ yếu lý lịch, CV","Attach your résumé to the email.","Đính kèm CV vào email."],
+["promotion","/prəˈməʊʃn/","thăng chức; chương trình khuyến mãi","She got a promotion last month.","Tháng trước cô ấy được thăng chức."],
+["revenue","/ˈrevənjuː/","doanh thu","Revenue grew by 15% this year.","Doanh thu năm nay tăng 15%."],
+["expense","/ɪkˈspens/","chi phí","Travel expenses must be approved first.","Chi phí đi lại phải được duyệt trước."],
+["budget","/ˈbʌdʒɪt/","ngân sách","The project is over budget.","Dự án vượt ngân sách."],
+["quotation","/kwəʊˈteɪʃn/","báo giá","Could you send us a quotation?","Bạn gửi chúng tôi báo giá được không?"],
+["inventory","/ˈɪnvəntri/","hàng tồn kho","We check inventory every Monday.","Thứ Hai nào cũng kiểm kho."],
+["vendor","/ˈvendə/","nhà cung cấp","We work with three main vendors.","Chúng tôi làm việc với ba nhà cung cấp chính."],
+["headquarters","/ˈhedkwɔːtəz/","trụ sở chính","Their headquarters is in Singapore.","Trụ sở của họ ở Singapore."],
+["branch","/brɑːntʃ/","chi nhánh","We opened a new branch in Da Nang.","Chúng tôi mở chi nhánh mới ở Đà Nẵng."],
+["renew","/rɪˈnjuː/","gia hạn","Don't forget to renew the contract.","Đừng quên gia hạn hợp đồng."],
+["postpone","/pəˈspəʊn/","hoãn lại","The meeting was postponed to Friday.","Cuộc họp dời sang thứ Sáu."],
+["attend","/əˈtend/","tham dự","All managers must attend the training.","Mọi quản lý phải dự buổi đào tạo."],
+["confirm","/kənˈfɜːm/","xác nhận","Please confirm your attendance.","Vui lòng xác nhận bạn có tham dự."],
+["available","/əˈveɪləbl/","có sẵn; rảnh","Are you available on Tuesday?","Thứ Ba bạn rảnh không?"],
+["require","/rɪˈkwaɪə/","yêu cầu, đòi hỏi","This job requires three years of experience.","Việc này đòi hỏi ba năm kinh nghiệm."],
+["apply","/əˈplaɪ/","nộp đơn; áp dụng","She applied for the manager position.","Cô ấy nộp đơn vị trí quản lý."],
+["submit","/səbˈmɪt/","nộp","Submit your report by Friday.","Nộp báo cáo trước thứ Sáu."],
+["approve","/əˈpruːv/","phê duyệt","The budget was approved yesterday.","Ngân sách được duyệt hôm qua."],
+["delay","/dɪˈleɪ/","sự chậm trễ; làm chậm","We apologise for the delay.","Chúng tôi xin lỗi vì sự chậm trễ."],
+["replacement","/rɪˈpleɪsmənt/","hàng thay thế; người thay thế","We sent a replacement free of charge.","Chúng tôi gửi hàng thay thế miễn phí."],
+["refund","/ˈriːfʌnd/","tiền hoàn lại","You can request a full refund.","Bạn có thể yêu cầu hoàn tiền toàn bộ."],
+["complaint","/kəmˈpleɪnt/","lời khiếu nại","We received a complaint from a customer.","Chúng tôi nhận được khiếu nại của khách."],
+["maintenance","/ˈmeɪntənəns/","bảo trì","The lift is closed for maintenance.","Thang máy đóng để bảo trì."],
+["facility","/fəˈsɪləti/","cơ sở vật chất","The new facility opens next month.","Cơ sở mới mở tháng sau."],
+["colleague","/ˈkɒliːɡ/","đồng nghiệp","I asked a colleague for help.","Tôi nhờ một đồng nghiệp giúp."],
+["department","/dɪˈpɑːtmənt/","phòng ban","She works in the sales department.","Cô ấy làm ở phòng kinh doanh."],
+["shift","/ʃɪft/","ca làm việc","He works the night shift.","Anh ấy làm ca đêm."],
+["overtime","/ˈəʊvətaɪm/","làm thêm giờ","We worked overtime all week.","Cả tuần chúng tôi làm thêm giờ."],
+["benefits","/ˈbenɪfɪts/","phúc lợi","The job offers good benefits.","Công việc có phúc lợi tốt."],
+["resign","/rɪˈzaɪn/","từ chức, nghỉ việc","He resigned after five years.","Anh ấy nghỉ sau năm năm."],
+["hire","/ˈhaɪə/","tuyển dụng","We plan to hire ten people.","Chúng tôi định tuyển mười người."],
+["schedule","/ˈʃedjuːl/","lịch trình; lên lịch","Let's schedule a call for Monday.","Hẹn gọi vào thứ Hai nhé."],
+["estimate","/ˈestɪmət/","ước tính","Our estimate is 2,000 dollars.","Chúng tôi ước tính 2.000 đô."],
+["purchase","/ˈpɜːtʃəs/","mua; việc mua","Keep the receipt for your purchase.","Giữ hoá đơn mua hàng."],
+["receipt","/rɪˈsiːt/","biên lai","Please keep your receipt.","Vui lòng giữ biên lai."],
+["due","/djuː/","đến hạn","The payment is due on the 15th.","Khoản thanh toán đến hạn ngày 15."],
+["efficient","/ɪˈfɪʃnt/","hiệu quả, ít tốn công","The new system is more efficient.","Hệ thống mới hiệu quả hơn."],
+["reliable","/rɪˈlaɪəbl/","đáng tin cậy","He's a reliable supplier.","Đó là nhà cung cấp đáng tin."],
+["temporary","/ˈtemprəri/","tạm thời","This is a temporary solution.","Đây chỉ là giải pháp tạm."],
+["permanent","/ˈpɜːmənənt/","lâu dài, chính thức","She got a permanent contract.","Cô ấy được ký hợp đồng chính thức."]
+]},
+{id:"ielts-awl",ky:"IELTS",kieu:"tu",ten:"Từ học thuật hay gặp (AWL)",
+mo:"Danh sách từ học thuật là nhóm từ xuất hiện dày đặc trong bài đọc và bài viết học thuật, bất kể ngành nào. Biết nhóm này thì bài đọc IELTS bớt hẳn chỗ phải đoán, và bài viết nghe “đúng giọng” hơn nhiều so với dùng từ đời thường.",
+tu:[
+["significant","/sɪɡˈnɪfɪkənt/","đáng kể, có ý nghĩa","There was a significant increase in sales.","Doanh số tăng đáng kể."],
+["approach","/əˈprəʊtʃ/","cách tiếp cận","We need a different approach.","Cần một cách làm khác."],
+["factor","/ˈfæktə/","yếu tố","Cost is the main factor.","Chi phí là yếu tố chính."],
+["impact","/ˈɪmpækt/","tác động","Tourism has a big impact on the economy.","Du lịch tác động lớn tới kinh tế."],
+["evidence","/ˈevɪdəns/","bằng chứng","There is strong evidence for this.","Có bằng chứng vững chắc cho điều này."],
+["consequence","/ˈkɒnsɪkwəns/","hậu quả, hệ quả","As a consequence, prices rose.","Hệ quả là giá tăng."],
+["sufficient","/səˈfɪʃnt/","đủ","The data is not sufficient.","Dữ liệu chưa đủ."],
+["primarily","/praɪˈmerəli/","chủ yếu","The problem is primarily financial.","Vấn đề chủ yếu là tiền."],
+["demonstrate","/ˈdemənstreɪt/","chứng minh, cho thấy","The graph demonstrates a clear trend.","Biểu đồ cho thấy một xu hướng rõ."],
+["contribute","/kənˈtrɪbjuːt/","góp phần","Traffic contributes to air pollution.","Giao thông góp phần gây ô nhiễm."],
+["establish","/ɪˈstæblɪʃ/","thiết lập, thành lập","The school was established in 1990.","Trường thành lập năm 1990."],
+["maintain","/meɪnˈteɪn/","duy trì; khẳng định","It is difficult to maintain this growth.","Khó duy trì đà tăng này."],
+["sustainable","/səˈsteɪnəbl/","bền vững","We need sustainable energy sources.","Cần nguồn năng lượng bền vững."],
+["considerable","/kənˈsɪdərəbl/","khá lớn, đáng kể","There was a considerable difference.","Chênh lệch khá lớn."],
+["alternative","/ɔːlˈtɜːnətɪv/","lựa chọn thay thế","Public transport is a good alternative.","Giao thông công cộng là lựa chọn tốt."],
+["majority","/məˈdʒɒrəti/","đa số","The majority of students agreed.","Đa số sinh viên đồng ý."],
+["minority","/maɪˈnɒrəti/","thiểu số","Only a minority opposed the plan.","Chỉ thiểu số phản đối."],
+["proportion","/prəˈpɔːʃn/","tỷ lệ","A large proportion of income goes to rent.","Phần lớn thu nhập đi vào tiền thuê nhà."],
+["tendency","/ˈtendənsi/","xu hướng","There is a tendency to overspend.","Có xu hướng tiêu quá tay."],
+["phenomenon","/fəˈnɒmɪnən/","hiện tượng","This is a global phenomenon.","Đây là hiện tượng toàn cầu."],
+["implement","/ˈɪmplɪment/","triển khai, thực hiện","The policy was implemented last year.","Chính sách được triển khai năm ngoái."],
+["restrict","/rɪˈstrɪkt/","hạn chế","Some cities restrict car use.","Một số thành phố hạn chế xe hơi."],
+["acquire","/əˈkwaɪə/","có được, tiếp thu","Children acquire language quickly.","Trẻ em tiếp thu ngôn ngữ rất nhanh."],
+["assess","/əˈses/","đánh giá","It is hard to assess the damage.","Khó đánh giá thiệt hại."],
+["constitute","/ˈkɒnstɪtjuːt/","chiếm, tạo thành","Women constitute 60% of the workforce.","Phụ nữ chiếm 60% lực lượng lao động."],
+["derive","/dɪˈraɪv/","bắt nguồn từ","The word derives from Latin.","Từ này bắt nguồn từ tiếng Latin."],
+["emphasise","/ˈemfəsaɪz/","nhấn mạnh","The report emphasises education.","Báo cáo nhấn mạnh giáo dục."],
+["facilitate","/fəˈsɪlɪteɪt/","tạo điều kiện cho","Technology facilitates communication.","Công nghệ tạo điều kiện cho giao tiếp."],
+["inevitable","/ɪnˈevɪtəbl/","không tránh khỏi","Some delay is inevitable.","Chậm trễ đôi chút là khó tránh."],
+["subsequent","/ˈsʌbsɪkwənt/","sau đó, kế tiếp","Subsequent studies confirmed this.","Các nghiên cứu sau đó xác nhận điều này."],
+["widespread","/ˈwaɪdspred/","lan rộng, phổ biến","The practice is widespread in Asia.","Cách làm này phổ biến ở châu Á."],
+["crucial","/ˈkruːʃl/","then chốt","Early education is crucial.","Giáo dục sớm là then chốt."],
+["adequate","/ˈædɪkwət/","đầy đủ, tạm đủ","The housing is not adequate.","Nhà ở chưa đạt yêu cầu."],
+["prohibit","/prəˈhɪbɪt/","cấm","Smoking is prohibited here.","Cấm hút thuốc ở đây."],
+["allocate","/ˈæləkeɪt/","phân bổ","The government allocated more funds.","Chính phủ phân bổ thêm kinh phí."],
+["fluctuate","/ˈflʌktʃueɪt/","dao động","Prices fluctuated throughout the year.","Giá dao động suốt cả năm."],
+["decline","/dɪˈklaɪn/","giảm sút; từ chối","Birth rates have declined sharply.","Tỷ lệ sinh giảm mạnh."],
+["eliminate","/ɪˈlɪmɪneɪt/","loại bỏ","We cannot eliminate the risk entirely.","Không thể loại bỏ hoàn toàn rủi ro."],
+["enhance","/ɪnˈhɑːns/","nâng cao","Exercise enhances concentration.","Vận động giúp tập trung tốt hơn."],
+["undertake","/ˌʌndəˈteɪk/","tiến hành","The university undertook a large study.","Trường tiến hành một nghiên cứu lớn."]
+]},
+{id:"ielts-task1",ky:"IELTS",kieu:"cum",ten:"Writing Task 1 — cụm mô tả biểu đồ",
+mo:"Task 1 là bài tả số liệu, nên nó có một bộ cụm gần như cố định. Giám khảo đọc hàng nghìn bài: dùng đúng bộ cụm này, câu nào cũng rõ việc gì tăng, giảm, bao nhiêu, trong bao lâu.",
+cum:[
+{t:"Mở bài — chép lại đề bằng chữ của mình",
+d:"Không chép nguyên văn đề (không tính điểm), phải diễn đạt lại. Một câu là đủ.",
+vd:[["The chart illustrates the number of visitors to three museums between 2010 and 2020.","Biểu đồ cho thấy lượng khách tới ba bảo tàng từ 2010 tới 2020."],
+["The graph compares the proportion of households owning a car in four countries.","Đồ thị so sánh tỷ lệ hộ gia đình có ô tô ở bốn nước."]]},
+{t:"Câu tổng quan — bắt buộc phải có",
+d:"Đoạn Overview nêu xu hướng LỚN NHẤT, không kèm số. Thiếu đoạn này thì điểm bị chặn trần, dù phần số liệu viết tốt.",
+vd:[["Overall, car ownership rose in all four countries over the period.","Nhìn chung, tỷ lệ sở hữu ô tô tăng ở cả bốn nước trong giai đoạn này."],
+["It is clear that the figures for Vietnam were consistently the highest.","Rõ ràng số liệu của Việt Nam luôn cao nhất."]]},
+{t:"Tăng",
+d:"Đổi chỗ danh từ và động từ để câu không lặp: rose / increased / grew — a rise / an increase / growth.",
+vd:[["The number rose sharply from 20% to 55%.","Con số tăng mạnh từ 20% lên 55%."],
+["There was a steady increase in sales.","Doanh số tăng đều."],
+["Figures climbed to a peak of 80% in 2018.","Số liệu leo lên đỉnh 80% vào năm 2018."]]},
+{t:"Giảm",
+d:"fell / dropped / declined — a fall / a drop / a decline.",
+vd:[["The figure fell slightly to 12%.","Con số giảm nhẹ còn 12%."],
+["There was a sharp decline between 2015 and 2017.","Có một đợt giảm mạnh trong giai đoạn 2015–2017."],
+["Numbers dropped to a low of 5%.","Con số rơi xuống mức thấp nhất 5%."]]},
+{t:"Không đổi và dao động",
+d:"Cũng phải gọi tên, vì giám khảo tính cả chỗ bạn nhận ra sự ỔN ĐỊNH.",
+vd:[["The figure remained stable at around 30%.","Con số giữ ổn định quanh mức 30%."],
+["Numbers fluctuated between 40% and 50%.","Con số dao động trong khoảng 40–50%."],
+["The trend levelled off after 2016.","Xu hướng chững lại sau năm 2016."]]},
+{t:"Mức độ và tốc độ",
+d:"Ghép trạng từ vào động từ, hoặc tính từ vào danh từ: rose sharply = a sharp rise.",
+vd:[["sharply / dramatically / significantly","mạnh / đột ngột / đáng kể"],
+["steadily / gradually","đều đều / từ từ"],
+["slightly / marginally","nhẹ / không đáng kể"]]},
+{t:"So sánh giữa các cột",
+d:"Task 1 chấm cả chỗ bạn so sánh, không chỉ liệt kê từng cột.",
+vd:[["Vietnam had twice as many visitors as Laos.","Việt Nam có lượng khách gấp đôi Lào."],
+["The figure for China was the highest, at 45%.","Số liệu của Trung Quốc cao nhất, ở mức 45%."],
+["By contrast, Japan saw almost no change.","Ngược lại, Nhật gần như không đổi."]]}
+]},
+{id:"ielts-task2",ky:"IELTS",kieu:"cum",ten:"Writing Task 2 — cụm lập luận",
+mo:"Task 2 là bài nghị luận. Điểm Coherence phụ thuộc vào chỗ người đọc có lần theo được mạch lập luận không, nên bộ cụm nối câu dưới đây làm việc đó. Dùng vừa phải: nhồi từ nối vào mọi câu lại thành phản tác dụng.",
+cum:[
+{t:"Nêu quan điểm",
+d:"Tránh mở bài bằng “In my opinion I think” — thừa và trùng.",
+vd:[["I strongly believe that…","Tôi cho rằng…"],
+["From my perspective,…","Theo góc nhìn của tôi,…"],
+["There are convincing arguments on both sides.","Cả hai phía đều có lý lẽ thuyết phục."]]},
+{t:"Thêm ý",
+d:"Furthermore và Moreover đứng đầu câu, kèm dấu phẩy.",
+vd:[["Furthermore, public transport reduces congestion.","Hơn nữa, giao thông công cộng giảm ùn tắc."],
+["In addition to this, costs are lower.","Thêm vào đó, chi phí cũng thấp hơn."]]},
+{t:"Nêu phía ngược lại",
+d:"Bài điểm cao gần như luôn có một đoạn thừa nhận phía kia rồi mới phản bác.",
+vd:[["However, critics argue that…","Tuy nhiên, phía phản đối cho rằng…"],
+["While this may be true, it overlooks…","Điều đó có thể đúng, nhưng bỏ qua…"],
+["On the other hand, some people believe…","Mặt khác, một số người cho rằng…"]]},
+{t:"Nguyên nhân và kết quả",
+d:"Viết rõ chỗ nào là nguyên nhân, chỗ nào là hệ quả — đây là chỗ bài trung bình hay để người đọc tự đoán.",
+vd:[["As a result, air quality has worsened.","Kết quả là chất lượng không khí xấu đi."],
+["This leads to higher living costs.","Điều này dẫn tới chi phí sống cao hơn."],
+["This is largely due to rapid urbanisation.","Nguyên nhân chủ yếu là đô thị hoá nhanh."]]},
+{t:"Ví dụ",
+d:"Ví dụ cụ thể kéo điểm Task Response lên rõ rệt, kể cả ví dụ tự nghĩ ra.",
+vd:[["For instance, in Hanoi…","Chẳng hạn, ở Hà Nội…"],
+["A clear example of this is…","Một ví dụ rõ ràng là…"]]},
+{t:"Kết bài",
+d:"Nhắc lại quan điểm bằng chữ khác, không chép lại mở bài.",
+vd:[["In conclusion, the benefits outweigh the drawbacks.","Tóm lại, lợi ích lớn hơn bất lợi."],
+["To sum up, governments should prioritise education.","Tóm lại, nhà nước nên ưu tiên giáo dục."]]}
+]},
+{id:"ielts-speaking",ky:"IELTS",kieu:"cum",ten:"Speaking — cụm nói trôi và cách kéo dài câu trả lời",
+mo:"Phần Nói trượt điểm nhiều nhất không phải vì sai ngữ pháp mà vì trả lời cụt. Giám khảo cần nghe đủ dài để chấm. Ba bước gần như luôn dùng được: trả lời thẳng, nêu lý do, cho ví dụ.",
+cum:[
+{t:"Câu giữ nhịp khi chưa nghĩ ra",
+d:"Im lặng lâu bị trừ điểm, nhưng “ờ… ờ…” cũng vậy. Mấy câu này mua thời gian mà vẫn là tiếng Anh thật.",
+vd:[["That's an interesting question.","Câu hỏi hay đấy."],
+["Let me think for a second.","Để tôi nghĩ một chút."],
+["I've never really thought about that, but…","Tôi chưa nghĩ tới chuyện đó bao giờ, nhưng…"]]},
+{t:"Trả lời thẳng rồi mở rộng",
+d:"Khuôn ba bước: trả lời — vì sao — ví dụ. Nhớ khuôn này là không bao giờ trả lời cụt một câu.",
+vd:[["Yes, definitely. The main reason is… For example,…","Có chứ. Lý do chính là… Ví dụ,…"],
+["Not really, to be honest. I'd say it's because…","Thật ra là không. Tôi nghĩ là vì…"]]},
+{t:"Nói về thói quen và quá khứ",
+d:"Part 1 và Part 2 hỏi nhiều về thói quen, nên hai khuôn này dùng đi dùng lại được.",
+vd:[["I tend to… at weekends.","Cuối tuần tôi hay…"],
+["I used to… when I was younger.","Hồi nhỏ tôi hay…"],
+["I'm not as keen on it as I used to be.","Giờ tôi không còn mê như trước."]]},
+{t:"Diễn đạt lại khi quên từ",
+d:"Quên từ không mất điểm; đứng im mới mất. Nói vòng quanh là kỹ năng được chấm điểm hẳn hoi.",
+vd:[["I can't remember the word, but it's a kind of…","Tôi quên mất từ, nhưng đại khái nó là một loại…"],
+["It's the thing you use to…","Là cái dùng để…"]]},
+{t:"Nêu ý kiến mạnh hơn",
+d:"Thay “I think” bằng mấy cụm này cho đỡ lặp — Part 3 đặc biệt cần.",
+vd:[["I'd say that…","Tôi cho là…"],
+["As far as I'm concerned,…","Theo tôi thấy,…"],
+["It really depends on…","Cái đó còn tuỳ vào…"]]}
+]},
+{id:"collocation",ky:"Dùng chung",kieu:"cum",ten:"Collocation — những từ đi với nhau",
+mo:"Collocation là chỗ phân biệt người viết đúng ngữ pháp với người viết tự nhiên. Không có luật nào cả, chỉ là người bản xứ ghép như vậy: make a decision chứ không do a decision. Đây là nhóm người Việt dịch thẳng từ tiếng Việt nên sai rất đều.",
+cum:[
+{t:"make hay do",
+d:"make là TẠO RA một thứ mới (quyết định, lỗi, tiếng ồn). do là THỰC HIỆN một việc có sẵn (bài tập, việc nhà, công việc).",
+vd:[["make a decision / make a mistake / make progress","ra quyết định / mắc lỗi / tiến bộ"],
+["do homework / do the dishes / do business","làm bài tập / rửa bát / làm ăn"],
+["Sai: do a decision, make homework.","Hai cụm này không tồn tại."]]},
+{t:"take",
+d:"Nhóm này tiếng Việt dùng nhiều động từ khác nhau nên hay dịch sai.",
+vd:[["take a photo / take a break / take a risk","chụp ảnh / nghỉ giải lao / chấp nhận rủi ro"],
+["take medicine / take a shower / take responsibility","uống thuốc / tắm / chịu trách nhiệm"],
+["Sai: drink medicine (dịch thẳng từ “uống thuốc”).","Phải là take medicine."]]},
+{t:"have và get",
+d:"have đi với bữa ăn và trải nghiệm; get đi với chuyện nhận được hoặc trở nên.",
+vd:[["have breakfast / have a good time / have a problem","ăn sáng / chơi vui / gặp vấn đề"],
+["get a job / get married / get better","kiếm được việc / cưới / đỡ hơn"]]},
+{t:"Tính từ đi kèm cố định",
+d:"Mấy cặp này nhớ nguyên cụm, đừng ghép lại.",
+vd:[["heavy rain / strong wind / high price","mưa to / gió mạnh / giá cao"],
+["Sai: big rain, strong price.","Tiếng Việt nói “mưa to” nhưng tiếng Anh là heavy rain."],
+["deeply concerned / highly recommended / widely used","rất lo ngại / rất được khuyên dùng / dùng rộng rãi"]]},
+{t:"Động từ + giới từ cố định",
+d:"Sai giới từ ở đây là lỗi lộ ngay, vì không có cách nào đoán được — phải nhớ.",
+vd:[["depend on / apply for / consist of","phụ thuộc vào / nộp đơn xin / gồm có"],
+["succeed in / insist on / result in","thành công ở / khăng khăng / dẫn tới"],
+["Sai: depend of, apply to a job.","Phải là depend on, apply for a job."]]}
 ]}
 ];
 const CAP_RU=[
@@ -3752,7 +4738,7 @@ ten:"Bài hát ABC",
 mo:"26 chữ trên điệu “Twinkle twinkle” — đúng bài trẻ con nói tiếng Anh nào cũng thuộc.",
 dan:"26 chữ chia 5 dòng. Bài ABC và “Twinkle twinkle” vốn là cùng một điệu dân ca Pháp “Ah! vous dirai-je, maman”, nên hát theo là ra đúng bài gốc. Một bè ngân nguyên âm đi theo giai điệu, chữ nào tới lượt thì sáng lên ở dưới. Nhạc do chính app dựng ra, không lấy của ai.",
 cuoi:"Bấm một ô để mở trang chữ đó. W đọc là “double-u” — tên dài nhất bảng, hát tới đó phải nhanh miệng."},
-phienAm:"phiên âm IPA",nhom:NHOM_ANH,nap:napMonAnh},
+phienAm:"phiên âm IPA",nhom:NHOM_ANH,hieu:HIEU_ANH,kythi:KYTHI_ANH,nap:napMonAnh},
 {ma:"zh",ten:"Tiếng Trung",ban:"中文",hh:"中",bcp:"zh-CN",enTen:"Chinese",
 mau:"#DC5A50",chu:"Chữ Hán + pinyin, 4 thanh",vd:"你好",giongOS:"中文 (Chinese, Simplified)",capTien:"进度",
 trongam:"thanh",trongamTen:"Thanh điệu",trongamDong:"Thanh của chữ này",
@@ -4788,7 +5774,7 @@ document.body.classList.remove("cover-on");
 var biaTuDong=canDangNhap();
 var bia=biaTuDong||view.n==="bia";
 if(biaTuDong)view={n:"home"};
-document.body.classList.toggle("hep",!bia&&["study","gram","set","browse","song","nhanh","anhnga","tiendo","doc"].indexOf(view.n)>=0);
+document.body.classList.toggle("hep",!bia&&["study","gram","hieu","hieuct","kythi","kythict","kythitu","quantri","set","browse","song","nhanh","anhnga","tiendo","doc"].indexOf(view.n)>=0);
 document.body.classList.remove("rong");
 document.body.classList.remove("vua");
 syncHeader();
@@ -4803,6 +5789,12 @@ if(view.n==="doc"){renderDoc();sauKhiVe();return;}
 if(view.n==="tiendo"){renderTienDo();sauKhiVe();return;}
 if(view.n==="anhnga"){renderAnhNga();sauKhiVe();return;}
 if(view.n==="browse"){renderBrowse();sauKhiVe();return;}
+if(view.n==="quantri"){renderQuanTri();sauKhiVe();return;}
+if(view.n==="hieu"){renderHieu();sauKhiVe();return;}
+if(view.n==="kythi"){renderKyThi();sauKhiVe();return;}
+if(view.n==="kythict"){renderKyThiCt();sauKhiVe();return;}
+if(view.n==="kythitu"){renderKyThiTu();sauKhiVe();return;}
+if(view.n==="hieuct"){renderHieuCt();sauKhiVe();return;}
 if(view.n==="gram"){renderGram();sauKhiVe();return;}
 if(view.n==="set"){renderSet();sauKhiVe();return;}
 renderHome();
@@ -4992,7 +5984,13 @@ if(chuoi)nc.appendChild(el('<b class="chuoi">'+chuoi+'</b>'));
 nc.setAttribute("data-tip","Cấp "+cc.so+" · "+cc.cap.ten+(chuoi?" · chuỗi "+chuoi+" ngày":""));
 nc.onclick=function(){go({n:"tiendo"});};
 }
-["song","gram","browse","set","tiendo"].forEach(function(n){
+var nh=document.getElementById("nav-hieu");
+if(nh)nh.hidden=!monNay().hieu;
+var nk=document.getElementById("nav-kythi");
+if(nk)nk.hidden=!monNay().kythi;
+var nq=document.getElementById("nav-quantri");
+if(nq)nq.hidden=!laChuApp();
+["song","gram","hieu","kythi","quantri","browse","set","tiendo"].forEach(function(n){
 var x=document.getElementById("nav-"+(n==="tiendo"?"cap":n));
 if(x)x.setAttribute("aria-current",view.n===n?"true":"false");
 });
@@ -5339,6 +6337,8 @@ dai.appendChild(o);
 return dai;
 }
 function renderHome(){
+napThongBao();
+veDaiThongBao();
 var mnHome=monNay();
 var due=dueItems(ALL_ITEMS);
 var learned=ALL_ITEMS.filter(function(it){var p=rec(it.id);return p&&p.b>=4;}).length;
@@ -5488,6 +6488,28 @@ if(ss)startSession(ss);else flash("Cần học thêm vài từ nữa đã.");
 };
 grow.querySelector(".act").appendChild(gbtn);
 hangLuyen.appendChild(grow);
+if(mnHome.hieu){
+var soHieu=0;
+mnHome.hieu.forEach(function(x){soHieu+=x.muc.length;});
+var hrow=el('<div class="set"><div class="l"><div class="n">Hiểu bản chất</div>'+
+'<div class="d">'+soHieu+' mục: mỗi giới từ, mỗi thì, mỗi mạo từ là MỘT HÌNH ẢNH trong đầu người bản xứ — nắm hình ảnh ấy thì khỏi học thuộc bảng nghĩa. Kèm chỗ người Việt hay sa và bài thử ngay tại trang.</div></div>'+
+'<div class="act"></div></div>');
+var hbtn=el('<button class="btn sm ghost">'+ic("choi",18)+'<span>Mở</span></button>');
+hbtn.onclick=function(){go({n:"hieu"});};
+hrow.querySelector(".act").appendChild(hbtn);
+hangLuyen.appendChild(hrow);
+}
+if(mnHome.kythi){
+var soCau=0;
+mnHome.kythi.forEach(function(x){soCau+=(x.cau||x.tu||x.cum||[]).length;});
+var krow=el('<div class="set"><div class="l"><div class="n">Luyện thi TOEIC &amp; IELTS</div>'+
+'<div class="d">'+soCau+' mục: đề Part 5 có lời giải từng câu, từ vựng công sở, từ học thuật, và bộ cụm viết sẵn cho Writing với Speaking. Làm bao nhiêu cũng được — phần này không đụng vào lịch nhắc lại.</div></div>'+
+'<div class="act"></div></div>');
+var kbtn=el('<button class="btn sm ghost">'+ic("moc",18)+'<span>Luyện</span></button>');
+kbtn.onclick=function(){go({n:"kythi"});};
+krow.querySelector(".act").appendChild(kbtn);
+hangLuyen.appendChild(krow);
+}
 var soCho=tuChoKhong().length;
 if(soCho>=10){
 var arow=el('<div class="set"><div class="l"><div class="n">Từ cho không</div>'+
@@ -6526,7 +7548,7 @@ var batch=nw.slice(0,6),pool=m.items,steps=[];
 batch.forEach(function(it){steps.push(introStep(it));});
 var quiz=[];
 batch.forEach(function(it){
-if(it.t==="C"){quiz.push(cauStep(it));}
+if(it.t==="C"){quiz.push(cauStep(it));quiz.push(vietStep(it));}
 else if(it.t==="L"){quiz.push(mcLetter(it,"snd",pool));quiz.push(mcLetter(it,"pick",pool));if(hasRu())quiz.push(mcLetter(it,"listen",pool));}
 else{
 quiz.push(mcVocab(it,"ru2vi",pool));quiz.push(mcVocab(it,"vi2ru",pool));
@@ -6570,7 +7592,7 @@ if(gh)steps.push(gh);
 shuffle(items).slice(0,soCauOn()).forEach(function(it){
 var pool=modById(it.mod).items;
 var r=Math.random();
-if(it.t==="C"){steps.push(cauStep(it));return;}
+if(it.t==="C"){steps.push(Math.random()<.5?cauStep(it):vietStep(it));return;}
 if(it.t==="L")steps.push(r<.33?mcLetter(it,"snd",pool):(r<.58?mcLetter(it,"pick",pool):((r<.78&&monNay().viettay)?mcLetter(it,"hand",pool):(hasRu()?mcLetter(it,"listen",pool):typeStep(it)))));
 else{
 var ss=(r>=.62&&r<.78)?stressStep(it):null;
@@ -6673,6 +7695,7 @@ if(st.k==="pair")return stepPair(st);
 if(st.k==="mc")return stepMC(st);
 if(st.k==="type")return stepType(st);
 if(st.k==="cau")return stepCau(st);
+if(st.k==="viet")return stepViet(st);
 }
 function confirmLeave(){return true;}
 function next(){ if(S.i>=S.steps.length-1){S.done=true;} else {S.i++;} render(); }
@@ -6927,6 +7950,124 @@ return trRu(v);
 var TRHINT="zh=ж · ch=ч · sh=ш · sch=щ · yo=ё · yu=ю · ya=я · y=ы/й · c=ц · h=х · j=й · q=ъ · '=ь · đầu từ e=э";
 var KB=[["й","ц","у","к","е","н","г","ш","щ","з","х","ъ"],["ф","ы","в","а","п","р","о","л","д","ж","э"],["я","ч","с","м","и","т","ь","б","ю","ё"]];
 function cauStep(it){return {k:"cau",it:it};}
+function vietStep(it){return {k:"viet",it:it};}
+function oChu(cau){
+var ra=[],i=0,t=String(cau||"");
+while(i<t.length){
+var o=t.charAt(i++);
+while(i<t.length&&/[\u0300-\u036f]/.test(t.charAt(i)))o+=t.charAt(i++);
+ra.push(o);
+}
+return ra;
+}
+function oPhaiGo(o){return !/^[\s.,!?;:"'\u201c\u201d\u2018\u2019()\-\u2014\u2013\u2026]/.test(o);}
+function oKhop(o,c){
+function gon(x){
+x=String(x||"").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/\u0451/g,"\u0435");
+return monNay().goPinyin?khongThanh(x):x;
+}
+return gon(o)!==""&&gon(o)===gon(c);
+}
+function stepViet(st){
+var it=st.it;
+var dich=monNay().goPinyin?(it.tr||it.ru):it.ru;
+var o=oChu(dich),tongChu=0,ii;
+for(ii=0;ii<o.length;ii++)if(oPhaiGo(o[ii]))tongChu++;
+var q=el('<div class="q anim"><div class="ask">Đọc câu tiếng Việt rồi gõ lại bằng '+esc(tenmon())+'</div>'+
+'<div class="big lat">'+esc(it.vi)+'</div>'+
+((it.en&&it.en!==it.ru&&!dungTiengAnh())?'<div class="sub">'+esc(it.en)+'</div>':'')+'</div>');
+app.appendChild(q);
+var mau=el('<div class="viet-mau"></div>');
+app.appendChild(mau);
+var dem=el('<div class="viet-dem"><span>Còn <b class="con">'+tongChu+'</b>/'+tongChu+' chữ</span><span class="meo"></span></div>');
+app.appendChild(dem);
+var choGo=!!monNay().goLatin;
+var latin=choGo&&prog.settings.latinType!==false;
+if(choGo){
+var modes=el('<div class="row" style="justify-content:center;margin:11px 0 0"><div class="seg"></div></div>');
+var seg=modes.querySelector(".seg");
+[["Gõ Latin",true],["Bàn phím Nga",false]].forEach(function(x){
+var mb=el('<button aria-pressed="'+(latin===x[1])+'">'+x[0]+'</button>');
+mb.onclick=function(){prog.settings.latinType=x[1];touch();render();};
+seg.appendChild(mb);
+});
+app.appendChild(modes);
+}
+var inp=el('<textarea class="tin viet-o" id="type-in" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="gõ cả câu ở đây…"></textarea>');
+app.appendChild(inp);
+var goiSo=0,khoa=false;
+function veMau(){
+var typed=inp.value,p=0,h="",dung=0,hong=-1,i,c,ro;
+for(i=0;i<o.length;i++){
+c=o[i];
+if(!oPhaiGo(c)){
+if(p<typed.length&&oKhop(c,typed.charAt(p)))p++;
+ro=(hong<0);
+h+=(ro?"<b>":"<i>")+(c===" "?"&nbsp;":esc(c))+(ro?"</b>":"</i>");
+continue;
+}
+if(hong<0&&p<typed.length&&oKhop(c,typed.charAt(p))){p++;dung++;h+="<b>"+esc(c)+"</b>";continue;}
+if(hong<0&&p<typed.length){hong=i;h+="<u>"+esc(c)+"</u>";continue;}
+h+=(i<goiSo?"<b>"+esc(c)+"</b>":"<i>*</i>");
+}
+mau.innerHTML=h;
+dem.querySelector(".con").textContent=Math.max(0,tongChu-dung);
+dem.querySelector(".meo").innerHTML=hong>=0?'<span style="color:var(--bad)">Sai từ chữ tô đỏ</span>':"";
+return {dung:dung,hong:hong};
+}
+inp.oninput=function(){
+if(khoa)return;
+if(latin){
+var cuoi=inp.selectionStart===inp.value.length,v=trLive(inp.value);
+if(v!==inp.value){inp.value=v;if(cuoi)inp.selectionStart=inp.selectionEnd=v.length;}
+}
+var r=veMau();
+if(r.hong<0&&tongChu>0&&r.dung>=tongChu)cham();
+};
+var hang=el('<div class="row" style="margin-top:14px"></div>');
+var bGoi=el('<button class="btn sm ghost">'+ic("sao",17)+'<span>Gợi ý một chữ</span></button>');
+var nut=el('<button class="btn wide">Kiểm tra</button>');
+bGoi.onclick=function(){
+if(khoa)return;
+goiSo=goiSo+1;veMau();inp.focus();
+};
+hang.appendChild(bGoi);hang.appendChild(nut);
+app.appendChild(hang);
+function cham(){
+if(khoa)return;
+khoa=true;
+var typed=latin?trRu(inp.value):inp.value;
+if(latin&&typed!==inp.value)inp.value=typed;
+var ok=chuanGo(typed)===chuanGo(dich);
+grade(it.id,ok&&goiSo===0);
+if(ok)S.right++;else{S.wrong++;ghiSai(it);}
+inp.disabled=true;bGoi.disabled=true;
+veMau();
+if(ok)tingDung();
+var fb=el('<div class="fb '+(ok?"ok":"no")+'" style="margin-top:14px">'+
+(ok?(goiSo?"Đúng rồi — nhưng có dùng gợi ý nên câu này còn quay lại.":"Chính xác."):"Chưa đúng. Câu đúng là:")+
+'<div class="cau-dap">'+esc(it.ru)+'</div>'+
+((it.tr&&it.tr!==it.ru)?'<div class="muted" style="font-size:14px;margin-top:3px">'+esc(it.tr)+'</div>':'')+
+(it.ghi?'<div class="tipbox" style="margin-top:12px"><b>Đáng nhớ</b>'+esc(it.ghi)+'</div>':'')+
+'</div>');
+app.insertBefore(fb,hang);
+var nghe=el('<button class="btn sm ghost" style="margin-top:12px">'+ic("loa",17)+'<span>Nghe câu</span></button>');
+nghe.onclick=function(){speak(it.ru);};
+fb.appendChild(nghe);
+speak(it.ru);
+nut.textContent="Tiếp tục";nut.disabled=false;
+nut.onclick=function(){next();};
+nut.focus();
+}
+nut.onclick=function(){cham();};
+inp.onkeydown=function(e){if(e.key==="Enter"){e.preventDefault();if(khoa)next();else cham();}};
+veMau();
+setTimeout(function(){inp.focus();},40);
+app.appendChild(el('<div class="note">'+(choGo
+?(latin?"Gõ bằng bàn phím Latin, chữ Nga tự hiện ra. ":"Dùng bàn phím Nga của máy. ")
+:(monNay().goPinyin?"Gõ pinyin, không cần dấu thanh. ":""))+
+'Dấu câu và viết hoa không tính — chỉ cần đúng chữ.</div>'));
+}
 function stepCau(st){
 var it=st.it, dung=String(it.manh||"").split("|").filter(Boolean);
 var khacCau=it.en&&it.en!==it.ru;
@@ -7928,6 +9069,362 @@ out.appendChild(danhSachDan(yeu,veHang,20,"mục"));
 }
 s.oninput=draw;draw();setTimeout(function(){s.focus();},40);
 }
+function boHieu(){return monNay().hieu||null;}
+function renderHieu(){
+var bo=boHieu();
+if(!bo){go({n:"home"});return;}
+var back=el('<button class="back">← Lộ trình</button>');back.onclick=function(){go({n:"home"});};
+app.appendChild(back);
+app.appendChild(el('<div class="eyebrow">UNDERSTAND · HIỂU</div><h1 style="margin-bottom:6px">Hiểu bản chất</h1>'));
+app.appendChild(el('<div class="note" style="margin-bottom:16px">Phần Ngữ pháp trả lời <b>luật là gì</b>. Phần này trả lời <b>vì sao người bản xứ chọn đúng từ đó</b> — mỗi từ một hình ảnh trong đầu, nắm được hình ảnh thì khỏi học thuộc bảng nghĩa. Phần này không tính điểm.</div>'));
+bo.forEach(function(sec){
+app.appendChild(el('<div class="sec-head"><h2>'+esc(sec.ten)+'</h2><div class="ln"></div></div>'));
+if(sec.mo)app.appendChild(el('<div class="note" style="margin:0 0 11px">'+esc(sec.mo)+'</div>'));
+var ds=el('<div class="hi-ds"></div>');
+sec.muc.forEach(function(m,i){
+var o=el('<button class="hi-o"><div class="tu"></div><div class="loi"></div></button>');
+o.querySelector(".tu").textContent=m.tu;
+o.querySelector(".loi").textContent=m.loi;
+o.onclick=function(){go({n:"hieuct",g:sec.id,i:i});};
+ds.appendChild(o);
+});
+app.appendChild(ds);
+});
+}
+function renderHieuCt(){
+var bo=boHieu();
+if(!bo){go({n:"home"});return;}
+var sec=null,i;
+for(i=0;i<bo.length;i++)if(bo[i].id===view.g)sec=bo[i];
+var m=sec&&sec.muc[view.i];
+if(!m){go({n:"hieu"});return;}
+var back=el('<button class="back">← Hiểu bản chất</button>');back.onclick=function(){go({n:"hieu"});};
+app.appendChild(back);
+app.appendChild(el('<h1 style="font-size:40px;margin-bottom:2px">'+esc(m.tu)+'</h1>'));
+var loi=el('<div class="hi-loi"><div class="nhan">Hình ảnh gốc</div><div class="t"></div><div class="h"></div></div>');
+loi.querySelector(".t").textContent=m.loi;
+loi.querySelector(".h").textContent=m.hinh;
+app.appendChild(loi);
+function veVd(ds,vao){
+var k=el('<div class="hi-vd"></div>');
+ds.forEach(function(v){
+var r=el('<div class="v"><div class="l"><div class="en"></div><div class="vi"></div></div>'+
+'<button class="spk" aria-label="Nghe">'+ic("loa",18)+'</button></div>');
+r.querySelector(".en").textContent=v[0];
+r.querySelector(".vi").textContent=v[1];
+r.querySelector(".spk").onclick=function(){speak(v[0]);};
+k.appendChild(r);
+});
+vao.appendChild(k);
+}
+if(m.vd&&m.vd.length){
+var s1=el('<div class="hi-sec"><h3>Chính hình ảnh ấy</h3></div>');
+veVd(m.vd,s1);app.appendChild(s1);
+}
+if(m.rong&&m.rong.length){
+var s2=el('<div class="hi-sec"><h3>Các nghĩa mọc ra từ đó</h3></div>');
+m.rong.forEach(function(r){
+var c=el('<div style="margin-bottom:13px"><div style="font-weight:700;font-size:15.5px;line-height:1.4"></div>'+
+'<div class="note" style="margin:5px 0 8px"></div></div>');
+c.children[0].textContent=r.t;
+c.children[1].textContent=r.d;
+if(r.vd&&r.vd.length)veVd(r.vd,c);
+s2.appendChild(c);
+});
+app.appendChild(s2);
+}
+if(m.bay){
+var s3=el('<div class="hi-sec"><h3>Chỗ người Việt hay sa</h3></div>');
+var b=el('<div class="hi-bay"></div>');b.textContent=m.bay;s3.appendChild(b);
+app.appendChild(s3);
+}
+if(m.doi&&m.doi.length){
+var s4=el('<div class="hi-sec"><h3>Đối chiếu với từ dễ lẫn</h3></div>');
+var kd=el('<div class="hi-doi"></div>');
+m.doi.forEach(function(d){
+var c=el('<div class="c"><div class="h"><b></b><i>khác</i><b></b></div><div class="d"></div></div>');
+c.querySelectorAll("b")[0].textContent=d[0];
+c.querySelectorAll("b")[1].textContent=d[1];
+c.querySelector(".d").textContent=d[2];
+kd.appendChild(c);
+});
+s4.appendChild(kd);app.appendChild(s4);
+}
+if(m.luyen&&m.luyen.length){
+var s5=el('<div class="hi-sec"><h3>Thử lại ngay</h3><div class="note" style="margin:0 0 8px">Làm xong biết đúng sai liền. Phần này không tính vào lịch nhắc lại — đây là chỗ thử xem đã hiểu chưa, không phải chỗ đo thuộc.</div></div>');
+m.luyen.forEach(function(q){
+var h=el('<div class="hi-hoi"><div class="cau"></div><div class="dap"></div></div>');
+h.querySelector(".cau").textContent=q[0];
+var o=h.querySelector(".dap"),dapDung=q[1];
+shuffle(q.slice(1)).forEach(function(t){
+var b=el('<button></button>');b.textContent=t;
+b.onclick=function(){
+var dung=(t===dapDung);
+Array.prototype.forEach.call(o.children,function(x){
+x.disabled=true;
+if(x.textContent===dapDung)x.classList.add("dung");
+});
+if(!dung)b.classList.add("sai");
+if(dung)tingDung();
+if(!h.querySelector(".kq")){
+var kq=el('<div class="kq note" style="margin-top:9px"></div>');
+kq.textContent=dung?("Đúng. "+q[0].replace("___",dapDung)):("Chưa đúng. Câu đủ là: "+q[0].replace("___",dapDung));
+h.appendChild(kq);
+}
+};
+o.appendChild(b);
+});
+s5.appendChild(h);
+});
+app.appendChild(s5);
+}
+}
+function boKyThi(){return monNay().kythi||null;}
+function renderKyThi(){
+var bo=boKyThi();
+if(!bo){go({n:"home"});return;}
+var back=el('<button class="back">← Lộ trình</button>');back.onclick=function(){go({n:"home"});};
+app.appendChild(back);
+app.appendChild(el('<div class="eyebrow">EXAMS · LUYỆN THI</div><h1 style="margin-bottom:6px">Luyện thi TOEIC &amp; IELTS</h1>'));
+app.appendChild(el('<div class="note" style="margin-bottom:16px">Phần này tách riêng khỏi lộ trình học: làm bao nhiêu cũng được, không ảnh hưởng tới lịch nhắc lại. Câu trắc nghiệm nào cũng có lời giải ngay sau khi chọn — chọn đúng mà không biết vì sao đúng thì lần sau vẫn sai.</div>'));
+var kys=[];
+bo.forEach(function(x){if(kys.indexOf(x.ky)<0)kys.push(x.ky);});
+kys.forEach(function(ky){
+app.appendChild(el('<div class="sec-head"><h2>'+esc(ky)+'</h2><div class="ln"></div></div>'));
+var ds=el('<div class="kt-ds"></div>');
+bo.forEach(function(sec){
+if(sec.ky!==ky)return;
+var dem=(sec.cau||sec.tu||sec.cum||[]).length;
+var don=sec.kieu==="mcq"?"câu hỏi":(sec.kieu==="tu"?"từ":"cụm");
+var o=el('<button class="kt-o"><div class="ten"></div><div class="mo"></div><div class="so"></div></button>');
+o.querySelector(".ten").textContent=sec.ten;
+o.querySelector(".mo").textContent=sec.mo||"";
+o.querySelector(".so").textContent=dem+" "+don;
+o.onclick=function(){go({n:"kythict",s:sec.id});};
+ds.appendChild(o);
+});
+app.appendChild(ds);
+});
+}
+function renderKyThiCt(){
+var bo=boKyThi();
+if(!bo){go({n:"home"});return;}
+var sec=null,i;
+for(i=0;i<bo.length;i++)if(bo[i].id===view.s)sec=bo[i];
+if(!sec){go({n:"kythi"});return;}
+var back=el('<button class="back">← Luyện thi</button>');back.onclick=function(){go({n:"kythi"});};
+app.appendChild(back);
+app.appendChild(el('<div class="kt-ky">'+esc(sec.ky)+'</div><h1 style="margin-bottom:6px">'+esc(sec.ten)+'</h1>'));
+if(sec.mo)app.appendChild(el('<div class="note" style="margin-bottom:14px">'+esc(sec.mo)+'</div>'));
+if(sec.kieu==="mcq")return veMcq(sec);
+if(sec.kieu==="tu")return veBangTu(sec);
+return veCum(sec);
+}
+function veMcq(sec){
+var dung=0,lam=0;
+var bang=el('<div class="kt-diem"><span>Đã làm <b class="lam">0</b>/'+sec.cau.length+'</span><span>Đúng <b class="dg">0</b></span><span class="muted" style="font-size:13px"></span></div>');
+app.appendChild(bang);
+function capNhat(){
+bang.querySelector(".lam").textContent=lam;
+bang.querySelector(".dg").textContent=dung;
+bang.querySelector(".muted").textContent=lam?Math.round(dung/lam*100)+"%":"";
+}
+sec.cau.forEach(function(q,idx){
+var h=el('<div class="hi-hoi"><div class="cau"></div><div class="dap"></div></div>');
+h.querySelector(".cau").textContent=(idx+1)+". "+q[0];
+var o=h.querySelector(".dap"),dapDung=q[1],giai=q[5]||"";
+shuffle(q.slice(1,5)).forEach(function(t){
+var b=el('<button></button>');b.textContent=t;
+b.onclick=function(){
+var ok=(t===dapDung);
+lam++;if(ok)dung++;capNhat();
+Array.prototype.forEach.call(o.children,function(x){
+x.disabled=true;
+if(x.textContent===dapDung)x.classList.add("dung");
+});
+if(!ok)b.classList.add("sai");else tingDung();
+if(!h.querySelector(".kt-giai")){
+var g=el('<div class="kt-giai"></div>');
+g.textContent=(ok?"Đúng. ":"Đáp án đúng là “"+dapDung+"”. ")+giai;
+h.appendChild(g);
+}
+};
+o.appendChild(b);
+});
+app.appendChild(h);
+});
+capNhat();
+}
+function veBangTu(sec){
+var k=el('<div class="kt-tu"></div>');
+sec.tu.forEach(function(t){
+var r=el('<div class="r"><div class="l"><div class="en"><span class="w"></span><span class="ipa"></span></div>'+
+'<div class="vi"></div><div class="vd"></div></div>'+
+'<button class="spk" aria-label="Nghe">'+ic("loa",18)+'</button></div>');
+r.querySelector(".w").textContent=t[0];
+r.querySelector(".ipa").textContent=t[1]||"";
+r.querySelector(".vi").textContent=t[2];
+r.querySelector(".vd").textContent=t[3]?(t[3]+(t[4]?" — "+t[4]:"")):"";
+r.querySelector(".spk").onclick=function(){speak(t[3]||t[0]);};
+k.appendChild(r);
+});
+app.appendChild(k);
+if(sec.tu.length>=4){
+var hang=el('<div class="row" style="margin:16px 0"></div>');
+var b=el('<button class="btn wide">Luyện 10 câu từ bảng này</button>');
+b.onclick=function(){go({n:"kythitu",s:sec.id});};
+hang.appendChild(b);app.appendChild(hang);
+}
+}
+function veCum(sec){
+sec.cum.forEach(function(c){
+var k=el('<div class="hi-sec"><h3></h3><div class="note" style="margin:0 0 9px"></div></div>');
+k.querySelector("h3").textContent=c.t;
+k.querySelector(".note").textContent=c.d||"";
+var vd=el('<div class="hi-vd"></div>');
+(c.vd||[]).forEach(function(v){
+var r=el('<div class="v"><div class="l"><div class="en"></div><div class="vi"></div></div>'+
+'<button class="spk" aria-label="Nghe">'+ic("loa",18)+'</button></div>');
+r.querySelector(".en").textContent=v[0];
+r.querySelector(".vi").textContent=v[1]||"";
+r.querySelector(".spk").onclick=function(){speak(v[0]);};
+vd.appendChild(r);
+});
+k.appendChild(vd);
+app.appendChild(k);
+});
+}
+function renderKyThiTu(){
+var bo=boKyThi(),sec=null,i;
+if(bo)for(i=0;i<bo.length;i++)if(bo[i].id===view.s)sec=bo[i];
+if(!sec||!sec.tu){go({n:"kythi"});return;}
+var back=el('<button class="back">← '+esc(sec.ten)+'</button>');
+back.onclick=function(){go({n:"kythict",s:sec.id});};
+app.appendChild(back);
+app.appendChild(el('<h1 style="margin-bottom:12px">Luyện từ · '+esc(sec.ten)+'</h1>'));
+var chon=shuffle(sec.tu.slice()).slice(0,10),dung=0,lam=0;
+var bang=el('<div class="kt-diem"><span>Đã làm <b class="lam">0</b>/'+chon.length+'</span><span>Đúng <b class="dg">0</b></span></div>');
+app.appendChild(bang);
+chon.forEach(function(t,idx){
+var nhieu=shuffle(sec.tu.filter(function(x){return x[0]!==t[0]&&x[2]!==t[2];})).slice(0,3);
+var h=el('<div class="hi-hoi"><div class="cau"></div><div class="dap"></div></div>');
+h.querySelector(".cau").textContent=(idx+1)+". "+t[0]+" nghĩa là gì?";
+var o=h.querySelector(".dap");
+shuffle([t].concat(nhieu)).forEach(function(x){
+var b=el('<button></button>');b.textContent=x[2];
+b.onclick=function(){
+var ok=(x[0]===t[0]);
+lam++;if(ok)dung++;
+bang.querySelector(".lam").textContent=lam;bang.querySelector(".dg").textContent=dung;
+Array.prototype.forEach.call(o.children,function(y){
+y.disabled=true;
+if(y.textContent===t[2])y.classList.add("dung");
+});
+if(!ok)b.classList.add("sai");else tingDung();
+if(!h.querySelector(".kt-giai")){
+var g=el('<div class="kt-giai"></div>');
+g.textContent=t[3]?(t[3]+(t[4]?" — "+t[4]:"")):"";
+h.appendChild(g);
+}
+speak(t[0]);
+};
+o.appendChild(b);
+});
+app.appendChild(h);
+});
+}
+const THU_CHU_APP="win.trungle.dev@gmail.com";
+function laChuApp(){
+var a=acctState();
+return !!(a&&a.signed&&a.mail&&a.mail.toLowerCase()===THU_CHU_APP);
+}
+var thongBaoChung=null,daDocThongBao=false;
+function napThongBao(){
+if(daDocThongBao||!window.CLOUD||!window.CLOUD.chung)return;
+daDocThongBao=true;
+window.CLOUD.chung.doc("ws_thongbao/hien").get().then(function(d){
+if(d.exists&&d.data()&&d.data().noi){thongBaoChung=d.data();render();}
+}).catch(function(){});
+}
+function veDaiThongBao(){
+if(!thongBaoChung||!thongBaoChung.noi)return;
+var khoa="winspeak.tb.tat";
+try{if(window.localStorage.getItem(khoa)===thongBaoChung.noi)return;}catch(e){}
+var d=el('<div class="tb-dai"><b></b><span></span>'+
+'<button class="btn sm ghost" style="margin-top:9px">Đã hiểu</button></div>');
+d.querySelector("b").textContent=thongBaoChung.tieu||"Thông báo";
+d.querySelector("span").textContent=thongBaoChung.noi;
+d.querySelector("button").onclick=function(){
+try{window.localStorage.setItem(khoa,thongBaoChung.noi);}catch(e){}
+d.remove();
+};
+app.appendChild(d);
+}
+function renderQuanTri(){
+var back=el('<button class="back">← Lộ trình</button>');back.onclick=function(){go({n:"home"});};
+app.appendChild(back);
+app.appendChild(el('<div class="eyebrow">ADMIN · QUẢN TRỊ</div><h1 style="margin-bottom:6px">Trang quản trị</h1>'));
+if(!laChuApp()){
+app.appendChild(el('<div class="qt-canh">Trang này chỉ dành cho chủ app. Đăng nhập bằng đúng tài khoản Google của chủ rồi mở lại.</div>'));
+return;
+}
+app.appendChild(el('<div class="qt-canh"><b>Nhớ:</b> màn hình này chỉ là cái điều khiển. Thứ thật sự chặn người lạ là <b>firestore.rules</b> — địa chỉ thư của chủ chốt cứng ở đó. Ai sửa mã trong trình duyệt thì mở được màn này, nhưng đọc ghi vẫn bị Firestore chặn.</div>'));
+var o1=el('<div class="qt-o"><h3>Thông báo gửi tất cả người học</h3>'+
+'<div class="note" style="margin-bottom:9px">Hiện thành một dải ở đầu trang chủ. Mỗi người tắt được dải ấy, nhưng đăng nội dung mới thì nó hiện lại.</div></div>');
+var iTieu=el('<input class="tin" placeholder="Tiêu đề, ví dụ: Bản mới có phần luyện thi">');
+var iNoi=el('<textarea class="tin" style="min-height:84px;margin-top:9px" placeholder="Nội dung thông báo…"></textarea>');
+if(thongBaoChung){iTieu.value=thongBaoChung.tieu||"";iNoi.value=thongBaoChung.noi||"";}
+o1.appendChild(iTieu);o1.appendChild(iNoi);
+var h1=el('<div class="row" style="margin-top:11px"></div>');
+var bDang=el('<button class="btn">Đăng</button>');
+var bXoa=el('<button class="btn sm ghost">Gỡ thông báo</button>');
+bDang.onclick=function(){
+if(!window.CLOUD||!window.CLOUD.chung)return;
+bDang.disabled=true;
+window.CLOUD.chung.doc("ws_thongbao/hien")
+.set({tieu:iTieu.value.trim(),noi:iNoi.value.trim(),luc:Date.now()})
+.then(function(){
+thongBaoChung={tieu:iTieu.value.trim(),noi:iNoi.value.trim()};
+flash("Đã đăng thông báo.");
+})
+.catch(function(e){flash("Không đăng được: "+(e&&e.code||e));})
+.then(function(){bDang.disabled=false;});
+};
+bXoa.onclick=function(){
+if(!window.CLOUD||!window.CLOUD.chung)return;
+window.CLOUD.chung.doc("ws_thongbao/hien").set({tieu:"",noi:"",luc:Date.now()})
+.then(function(){thongBaoChung=null;iTieu.value="";iNoi.value="";flash("Đã gỡ thông báo.");})
+.catch(function(e){flash("Không gỡ được: "+(e&&e.code||e));});
+};
+h1.appendChild(bDang);h1.appendChild(bXoa);o1.appendChild(h1);
+app.appendChild(o1);
+var o2=el('<div class="qt-o"><h3>Góp ý của người học</h3>'+
+'<div class="note" style="margin-bottom:9px">Chỉ chủ app đọc được. Luật Firestore cho người đã đăng nhập GỬI, nhưng không cho ai đọc hay xoá ngoài chủ.</div></div>');
+var dsGy=el('<div class="qt-gy"><div class="note">Đang tải…</div></div>');
+o2.appendChild(dsGy);app.appendChild(o2);
+if(window.CLOUD&&window.CLOUD.chung){
+window.CLOUD.chung.liet("ws_phanhoi",50).then(function(ds){
+dsGy.innerHTML="";
+if(!ds.length){dsGy.appendChild(el('<div class="note">Chưa có góp ý nào.</div>'));return;}
+ds.forEach(function(g){
+var r=el('<div class="r"><div class="m"></div><div class="n"><span class="t"></span>'+
+'<button class="btn sm ghost">Xoá</button></div></div>');
+r.querySelector(".m").textContent=g.noi||"(trống)";
+var luc=g.luc&&g.luc.toDate?g.luc.toDate():null;
+r.querySelector(".t").textContent=(luc?luc.toLocaleString("vi-VN"):"—")+" · "+(g.mon||"?")+" · uid "+String(g.uid||"?").slice(0,8);
+r.querySelector("button").onclick=function(){
+window.CLOUD.chung.doc("ws_phanhoi/"+g.id).del()
+.then(function(){r.remove();})
+.catch(function(e){flash("Không xoá được: "+(e&&e.code||e));});
+};
+dsGy.appendChild(r);
+});
+}).catch(function(e){
+dsGy.innerHTML="";
+dsGy.appendChild(el('<div class="note">Không đọc được: '+esc(String(e&&e.code||e))+'</div>'));
+});
+}
+}
 function renderGram(){
 var back=el('<button class="back">← Lộ trình</button>');back.onclick=function(){go({n:"home"});};
 app.appendChild(back);
@@ -8356,6 +9853,25 @@ app.appendChild(el('<div class="set"><div class="l"><div class="n">Đồng bộ<
 (cloud?"Tiến độ đang được lưu lên tài khoản, mở máy khác vẫn còn.":"Chưa bật đồng bộ — tiến độ chỉ nằm trong trình duyệt này. Dùng nút chép bên dưới để mang sang máy khác.")+
 '</div></div></div>'));
 }
+if(window.CLOUD&&window.CLOUD.chung&&acctState()&&acctState().signed){
+var gy=el('<div class="set col"><div class="l" style="width:100%"><div class="n">Góp ý cho người làm app</div>'+
+'<div class="d">Thấy chỗ nào sai, thiếu, hay khó dùng thì viết vào đây. Chỉ chủ app đọc được. Gửi kèm mã tài khoản và môn đang học để còn lần ra chỗ hỏng, ngoài ra không gửi gì khác.</div></div></div>');
+var oGy=el('<textarea class="tin" style="min-height:76px;margin-top:9px" placeholder="Viết góp ý ở đây…"></textarea>');
+var hGy=el('<div class="row" style="margin-top:9px"></div>');
+var bGy=el('<button class="btn sm">Gửi góp ý</button>');
+bGy.onclick=function(){
+var noi=oGy.value.trim();
+if(!noi){flash("Chưa viết gì cả.");return;}
+bGy.disabled=true;
+window.CLOUD.chung.them("ws_phanhoi",{noi:noi,mon:monNay().ma,ban:"v170"})
+.then(function(){oGy.value="";flash("Đã gửi. Cảm ơn bạn.");})
+.catch(function(e){flash("Không gửi được: "+(e&&e.code||e));})
+.then(function(){bGy.disabled=false;});
+};
+hGy.appendChild(bGy);
+gy.appendChild(oGy);gy.appendChild(hGy);
+app.appendChild(gy);
+}
 var exp=el('<div class="set"><div class="l"><div class="n">Sao lưu tiến độ</div><div class="d">Chép ra một đoạn mã để dán sang máy khác, phòng khi chưa dùng tài khoản.</div></div>'+
 '<button class="btn sm ghost">Chép</button></div>');
 exp.querySelector("button").onclick=function(){
@@ -8493,6 +10009,9 @@ document.getElementById("nav-acct").onclick=function(){go({n:"set"});};
 document.getElementById("nav-song").onclick=function(){go({n:"song"});};
 document.getElementById("nav-bia").onclick=function(){go({n:"bia"});};
 document.getElementById("nav-gram").onclick=function(){go({n:"gram"});};
+document.getElementById("nav-hieu").onclick=function(){go({n:"hieu"});};
+document.getElementById("nav-kythi").onclick=function(){go({n:"kythi"});};
+document.getElementById("nav-quantri").onclick=function(){go({n:"quantri"});};
 document.getElementById("nav-browse").onclick=function(){go({n:"browse"});};
 document.getElementById("nav-set").onclick=function(){go({n:"set"});};
 document.getElementById("nav-theme").onclick=function(){
@@ -8612,7 +10131,10 @@ GoogleAuthProvider,
 signInWithRedirect, linkWithRedirect, getRedirectResult, signInWithCredential,
 updateProfile
 } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-auth.js";
-import { getFirestore, doc, getDoc, setDoc } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore.js";
+import {
+getFirestore, doc, getDoc, setDoc, deleteDoc,
+collection, addDoc, getDocs, query, orderBy, limit, serverTimestamp
+} from "https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore.js";
 const cfg = window.FIREBASE_CONFIG;
 if (!cfg || !cfg.apiKey || /DÁN|PASTE|XXX/.test(cfg.apiKey)) {
 console.warn("[nga] Chưa điền firebase-config.js — app chạy offline, tiến độ chỉ lưu trong trình duyệt.");
@@ -8738,8 +10260,38 @@ await signInWithRedirect(auth, provider);
 }
 }
 setTimeout(() => settle(null), 15000);
+const chung = {
+doc(path) {
+const parts = String(path).split("/").filter(Boolean);
+const ref = doc(fs, ...parts);
+return {
+async get() {
+const snap = await getDoc(ref);
+return { exists: snap.exists(), data: () => snap.data() };
+},
+async set(value) { await setDoc(ref, JSON.parse(JSON.stringify(value))); },
+async del() { await deleteDoc(ref); }
+};
+},
+async them(coll, value) {
+const ref = await addDoc(collection(fs, coll), {
+...JSON.parse(JSON.stringify(value)),
+uid: uid || null,
+luc: serverTimestamp()
+});
+return ref.id;
+},
+async liet(coll, n) {
+const q = query(collection(fs, coll), orderBy("luc", "desc"), limit(n || 50));
+const snap = await getDocs(q);
+const ra = [];
+snap.forEach(d => ra.push({ id: d.id, ...d.data() }));
+return ra;
+}
+};
 window.CLOUD = {
 ready: () => readyP,
+chung,
 state: () => {
 const u = auth.currentUser || user;
 return {
