@@ -2,7 +2,7 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://apis.google.com 'sha256-ahWu56gxNiBDTRXw1Tg4WnyBQTzWZNYRkiNQ/b7+zXA=' 'sha256-vgZbjmW3wQDp2XStwOzPZR48CxDchbX3l5MOje7bikU=' 'sha256-hADZxAYqaSy/YUTKQYPsqWGquOW3E/parN+JXP8zmAM=' 'sha256-Bq49RA4GDKmPUw2Nq+HYW//HHv2+jOT++R36qZVYB1I=' 'sha256-0DwxjqKHu+giatjcSBgh6I+o/H6UXGTfCpQ5+pu3fv4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.googleusercontent.com; font-src 'self' data:; connect-src 'self' https://*.googleapis.com https://www.gstatic.com; worker-src 'self'; manifest-src 'self'; media-src 'self' data: blob:; frame-src 'self' https://winspeak.web.app https://accounts.google.com https://apis.google.com; base-uri 'none'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://apis.google.com 'sha256-ahWu56gxNiBDTRXw1Tg4WnyBQTzWZNYRkiNQ/b7+zXA=' 'sha256-vgZbjmW3wQDp2XStwOzPZR48CxDchbX3l5MOje7bikU=' 'sha256-rF96IKT6mIiaKVagcvyYiedN+p1JkVaNLleP/mpYYEs=' 'sha256-Bq49RA4GDKmPUw2Nq+HYW//HHv2+jOT++R36qZVYB1I=' 'sha256-0DwxjqKHu+giatjcSBgh6I+o/H6UXGTfCpQ5+pu3fv4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.googleusercontent.com; font-src 'self' data:; connect-src 'self' https://*.googleapis.com https://www.gstatic.com; worker-src 'self'; manifest-src 'self'; media-src 'self' data: blob:; frame-src 'self' https://winspeak.web.app https://accounts.google.com https://apis.google.com; base-uri 'none'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#3D5CE0">
 <meta name="referrer" content="no-referrer">
@@ -564,6 +564,9 @@ padding:16px 17px;cursor:pointer;transition:.14s;width:100%;font-family:inherit;
 .nt-o .noi{font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--accent)}
 .nt-o .ten{font-family:var(--f-head);font-size:19px;font-weight:700;line-height:1.25;margin-top:5px}
 .nt-o .boi{font-size:13.5px;color:var(--muted);line-height:1.5;margin-top:6px}
+.nt-o .moc{display:inline-flex;align-items:center;gap:5px;margin-top:9px;font-size:12px;font-weight:700;
+letter-spacing:.03em;padding:4px 9px;border-radius:var(--r-pill);background:var(--sunken);color:var(--muted)}
+.nt-o .moc.du{background:var(--ok-bg);color:var(--ok)}
 .nt-buoc{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0 16px}
 .nt-buoc button{font-family:inherit;font-size:13.5px;font-weight:600;padding:8px 13px;border:0;
 border-radius:var(--r-pill);background:var(--sunken);color:var(--muted);cursor:pointer;transition:.14s}
@@ -5453,6 +5456,19 @@ ownKeys(ha).forEach(function(h){out.stats.hist[h]=ha[h];});
 ownKeys(hb).forEach(function(h){out.stats.hist[h]=Math.max(out.stats.hist[h]||0,hb[h]);});
 out.stats.last=(newer.stats&&newer.stats.last)||"";
 out.stats.streak=Math.max((a.stats&&a.stats.streak)||0,(b.stats&&b.stats.streak)||0);
+var noiA=(a.stats&&a.stats.noi)||{},noiB=(b.stats&&b.stats.noi)||{},coNoi=false;
+var gom={};
+ownKeys(noiA).forEach(function(k){gom[k]=1;});
+ownKeys(noiB).forEach(function(k){gom[k]=1;});
+var kNoi=ownKeys(gom);
+for(i=0;i<kNoi.length;i++){
+var kk=kNoi[i],x=noiA[kk],y=noiB[kk],giu;
+if(!x)giu=y; else if(!y)giu=x;
+else if((y.b||0)>(x.b||0))giu=y;
+else if((x.b||0)>(y.b||0))giu=x;
+else giu=(y.luc||0)>(x.luc||0)?y:x;
+if(giu){if(!coNoi){out.stats.noi={};coNoi=true;}out.stats.noi[kk]=giu;}
+}
 return out;
 }
 function loadLocal(){
@@ -9950,6 +9966,20 @@ dsGy.appendChild(el('<div class="note">Không đọc được: '+esc(String(e&&e
 }
 }
 function boNoi(){return monNay().noi||null;}
+function mocNoi(id){
+var n=prog.stats&&prog.stats.noi;
+var m=n&&!badKey(id)?n[id]:null;
+return m&&m.b?Math.max(1,Math.min(5,m.b)):0;
+}
+function ghiMocNoi(id,b){
+if(badKey(id))return;
+var moc=Math.max(1,Math.min(5,(b|0)+1));
+if(mocNoi(id)>=moc)return;
+if(!prog.stats)prog.stats={streak:0,last:"",hist:{}};
+if(!prog.stats.noi)prog.stats.noi={};
+prog.stats.noi[id]={b:moc,luc:Date.now()};
+touch();
+}
 var dungChuoiNoi=null;
 function docChuoi(ds,xong){
 if(!window.speechSynthesis){warnVoice();return function(){};}
@@ -10053,13 +10083,22 @@ var back=el('<button class="back">← Lộ trình</button>');back.onclick=functi
 app.appendChild(back);
 app.appendChild(el('<div class="eyebrow">SPEAKING · LUYỆN NÓI</div><h1 style="margin-bottom:6px">Luyện nói theo tình huống</h1>'));
 app.appendChild(el('<div class="note" style="margin-bottom:16px">Mỗi tình huống đi qua năm bước, đúng lối giáo viên bản xứ dạy lớp người lớn: <b>nghe hiểu</b> → <b>thuộc cụm</b> → <b>nhắc lại</b> → <b>đổi từ</b> → <b>đóng vai</b>. Không có đồng hồ, không có điểm, nghe lại bao nhiêu lần cũng được. Không có micrô thì vẫn đi hết được cả năm bước.</div>'));
+var du=0;
+bo.forEach(function(t){if(mocNoi(t.id)>=5)du++;});
+if(du)app.appendChild(el('<div class="fb ok" style="margin-bottom:14px">Bạn đã đi hết năm bước ở <b>'+du+'/'+bo.length+'</b> tình huống.</div>'));
 var ds=el('<div class="nt-ds"></div>');
 bo.forEach(function(t){
 var o=el('<button class="nt-o"><div class="noi"></div><div class="ten"></div><div class="boi"></div></button>');
 o.querySelector(".noi").textContent=t.noi;
 o.querySelector(".ten").textContent=t.ten;
 o.querySelector(".boi").textContent=t.boi;
-o.onclick=function(){go({n:"noict",s:t.id,b:0});};
+var moc=mocNoi(t.id);
+if(moc){
+var ch=el('<div class="moc'+(moc>=5?" du":"")+'"></div>');
+ch.textContent=moc>=5?"Đã đi hết 5 bước":"Đang dở ở bước "+moc;
+o.appendChild(ch);
+}
+o.onclick=function(){go({n:"noict",s:t.id,b:moc&&moc<5?moc-1:0});};
 ds.appendChild(o);
 });
 app.appendChild(ds);
@@ -10084,6 +10123,7 @@ nut.onclick=function(){go({n:"noict",s:t.id,b:k});};
 dai.appendChild(nut);
 });
 app.appendChild(dai);
+ghiMocNoi(t.id,b);
 if(b===0)veB1(t);
 else if(b===1)veB2(t);
 else if(b===2)veB3(t);
@@ -10562,6 +10602,19 @@ var h=el('<div class="hero mot"><div class="stats ba">'+
 '</div></div>');
 h.appendChild(theTienDo());
 app.appendChild(h);
+var boTD=boNoi();
+if(boTD&&boTD.length){
+var duTD=0;
+boTD.forEach(function(t){if(mocNoi(t.id)>=5)duTD++;});
+var oNoi=el('<button class="nt-o" style="margin-top:14px;width:100%">'+
+'<div class="noi">LUYỆN NÓI</div><div class="ten"></div><div class="boi"></div></button>');
+oNoi.querySelector(".ten").textContent=duTD+"/"+boTD.length+" tình huống đã đi hết năm bước";
+oNoi.querySelector(".boi").textContent=duTD>=boTD.length
+? "Xong cả bộ. Quay lại tình huống nào cũng ôn lại được."
+: "Phần này không vào lịch nhắc lại — cứ mở lúc nào muốn nói.";
+oNoi.onclick=function(){go({n:"noi"});};
+app.appendChild(oNoi);
+}
 }
 function renderSet(){
 var back=el('<button class="back">← Lộ trình</button>');back.onclick=function(){go({n:"home"});};
