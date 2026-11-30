@@ -2,7 +2,7 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://apis.google.com 'sha256-ahWu56gxNiBDTRXw1Tg4WnyBQTzWZNYRkiNQ/b7+zXA=' 'sha256-vgZbjmW3wQDp2XStwOzPZR48CxDchbX3l5MOje7bikU=' 'sha256-3PITua055FrDzdF9n3AikHnIKNSir9qkNV5vPCwhptA=' 'sha256-Bq49RA4GDKmPUw2Nq+HYW//HHv2+jOT++R36qZVYB1I=' 'sha256-0DwxjqKHu+giatjcSBgh6I+o/H6UXGTfCpQ5+pu3fv4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.googleusercontent.com; font-src 'self' data:; connect-src 'self' https://*.googleapis.com https://www.gstatic.com; worker-src 'self'; manifest-src 'self'; media-src 'self' data: blob:; frame-src 'self' https://winspeak.web.app https://accounts.google.com https://apis.google.com; base-uri 'none'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://apis.google.com 'sha256-ahWu56gxNiBDTRXw1Tg4WnyBQTzWZNYRkiNQ/b7+zXA=' 'sha256-vgZbjmW3wQDp2XStwOzPZR48CxDchbX3l5MOje7bikU=' 'sha256-9uSXdsrrcO8ouTSoahD9PLz4iRHeGL0vFbFrq9Rx0s8=' 'sha256-Bq49RA4GDKmPUw2Nq+HYW//HHv2+jOT++R36qZVYB1I=' 'sha256-0DwxjqKHu+giatjcSBgh6I+o/H6UXGTfCpQ5+pu3fv4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.googleusercontent.com; font-src 'self' data:; connect-src 'self' https://*.googleapis.com https://www.gstatic.com; worker-src 'self'; manifest-src 'self'; media-src 'self' data: blob:; frame-src 'self' https://winspeak.web.app https://accounts.google.com https://apis.google.com; base-uri 'none'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#3D5CE0">
 <meta name="referrer" content="no-referrer">
@@ -656,6 +656,29 @@ padding:13px 16px;margin-bottom:12px;position:sticky;top:60px;z-index:3;box-shad
 .kt-cue ul{margin:0 0 12px;padding-left:20px}
 .kt-cue li{font-size:16px;line-height:1.7}
 .kt-cue .khung{background:var(--sunken);border-radius:var(--r-sm);padding:12px 14px;font-size:15px;line-height:1.7;margin-bottom:10px}
+.pa-cap{display:grid;gap:10px;margin:14px 0}
+.pa-hang{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pa-o{display:flex;align-items:center;justify-content:space-between;gap:8px;min-width:0;
+background:var(--surface);border:1px solid var(--line);border-radius:var(--r-sm);padding:11px 13px}
+.pa-o .w{font-weight:700;font-size:17px}
+.pa-o .n{color:var(--muted);font-size:13px;margin-top:2px}
+.pa-o .spk{width:34px;height:34px;flex:none}
+.pa-o .spk .ic-svg{width:17px;height:17px}
+.pa-am{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:4px 0 14px}
+.pa-am .k{background:var(--sunken);border-radius:var(--r-sm);padding:12px 14px}
+.pa-am .ipa{font-size:24px;font-weight:700;color:var(--deep);line-height:1.1}
+.pa-am .ten{font-weight:600;margin-top:3px}
+.pa-am .meo{font-size:14px;line-height:1.6;color:var(--muted);margin-top:6px}
+.pa-thu{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:15px;margin:14px 0}
+.pa-thu h4{margin:0 0 4px;font-family:var(--f-head);font-size:16px}
+.pa-thu .mo{font-size:13.5px;color:var(--muted);line-height:1.6}
+.pa-chon{display:flex;flex-wrap:wrap;gap:9px;margin-top:11px}
+.pa-chon button{flex:1 1 130px;font-size:16px;font-weight:700;padding:12px 10px;border-radius:var(--r-sm);
+border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;font-family:var(--f-ui)}
+.pa-chon button:hover:not(:disabled){box-shadow:inset 0 0 0 1px var(--accent)}
+.pa-chon button.dung{background:var(--ok-bg);color:var(--ok);border-color:transparent}
+.pa-chon button.sai{background:var(--bad-bg);color:var(--bad);border-color:transparent}
+@media(max-width:520px){.pa-hang{grid-template-columns:1fr}.pa-am{grid-template-columns:1fr}}
 .kt-hinh{margin:12px 0;padding:14px;border-radius:var(--r-sm);background:var(--sunken);
 display:grid;justify-items:center}
 .kt-hinh img{width:100%;max-width:520px;height:auto;border-radius:var(--r-sm);display:block}
@@ -1471,6 +1494,7 @@ font-weight:600;font-size:14.5px;line-height:1.2;transition:transform .12s,box-s
       <button class="icb tip" id="nav-gram" data-tip="Ngữ pháp" aria-label="Ngữ pháp"><i data-ic="sach"></i><b>Ngữ pháp</b></button>
       <button class="icb tip" id="nav-hieu" data-tip="Hiểu bản chất" aria-label="Hiểu bản chất"><i data-ic="choi"></i><b>Hiểu bản chất</b></button>
       <button class="icb tip" id="nav-noi" data-tip="Luyện nói" aria-label="Luyện nói theo tình huống"><i data-ic="mic"></i><b>Luyện nói</b></button>
+      <button class="icb tip" id="nav-phatam" data-tip="Luyện phát âm" aria-label="Luyện phát âm"><i data-ic="nhip"></i><b>Phát âm</b></button>
       <button class="icb tip" id="nav-kythi" data-tip="Luyện thi" aria-label="Luyện thi TOEIC và IELTS"><i data-ic="moc"></i><b>Luyện thi</b></button>
       <button class="icb tip" id="nav-quantri" data-tip="Quản trị" aria-label="Trang quản trị"><i data-ic="khoa"></i><b>Quản trị</b></button>
       <button class="icb tip" id="nav-browse" data-tip="Tra cứu" aria-label="Tra cứu"><i data-ic="tim"></i><b>Tra cứu</b></button>
@@ -2617,6 +2641,19 @@ luyen:[["How ___ money do you have?","much","many","a lot","few"],
 ["She gave me some useful ___.","information","informations","an information","informations"],
 ["The news ___ not good today.","is","are","were","have"]]}
 ]}
+];
+const PHATAM_ANH=[
+{id: "pa-i-dai-ngan", nhom: "Cặp âm trộn vào nhau", kieu: "cap", ten: "/iː/ và /ɪ/ — sheep hay ship", mo: "Cặp sai nhiều nhất. Tiếng Việt chỉ có một âm “i”, nên hai âm này nhập làm một — và *leave* thành *live*, *beach* thành một từ không nên nói ở chỗ đông người.", sua: "/iː/ kéo dài và căng môi sang hai bên như đang cười; /ɪ/ ngắn, lỏng, miệng thả tự nhiên.", a: {ipa: "iː", ten: "i dài, căng", meo: "Kéo dài gấp đôi, môi **căng sang hai bên**. Nghĩ tới chữ “i” trong tiếng Việt kéo thật dài: iiii."}, b: {ipa: "ɪ", ten: "i ngắn, lỏng", meo: "Ngắn, cơ miệng **thả lỏng**, lưỡi thấp hơn một chút. Gần với âm “i” trong *bịt* nói nhanh."}, cap: [["sheep", "ship", "con cừu", "con tàu"], ["leave", "live", "rời đi", "sống"], ["feel", "fill", "cảm thấy", "đổ đầy"], ["seat", "sit", "chỗ ngồi", "ngồi"], ["reach", "rich", "với tới", "giàu"], ["heat", "hit", "sức nóng", "đánh"]]},
+{id: "pa-ae-e", nhom: "Cặp âm trộn vào nhau", kieu: "cap", ten: "/æ/ và /e/ — bad hay bed", mo: "Tiếng Việt không có /æ/. Người học thường đọc thành “e”, nên *man* nghe ra *men*, *sat* nghe ra *set*.", sua: "/æ/ phải **mở miệng rộng hơn hẳn** và hạ hàm xuống, gần với “a” hơn là “e”.", a: {ipa: "æ", ten: "a bẹt", meo: "Hạ hàm, **mở rộng miệng**, lưỡi thấp và trước. Nằm giữa “a” và “e” tiếng Việt, nhưng nghiêng về “a”."}, b: {ipa: "e", ten: "e thường", meo: "Giống “e” tiếng Việt trong *em*. Miệng mở vừa phải, không bẹt."}, cap: [["bad", "bed", "tệ", "cái giường"], ["man", "men", "người đàn ông", "những người đàn ông"], ["sat", "set", "đã ngồi", "bộ, đặt"], ["had", "head", "đã có", "cái đầu"], ["pan", "pen", "cái chảo", "cái bút"], ["sad", "said", "buồn", "đã nói"]]},
+{id: "pa-th", nhom: "Cặp âm trộn vào nhau", kieu: "cap", ten: "/θ/ và /s/ — think hay sink", mo: "Tiếng Việt không có âm thè lưỡi. Người học thay bằng /t/ hoặc /s/, nên *think* thành *sink*, *three* thành *tree*.", sua: "Đặt **đầu lưỡi chạm nhẹ vào mép răng cửa trên** rồi thổi hơi ra. Nhìn trong gương: phải thấy đầu lưỡi.", a: {ipa: "θ", ten: "th thè lưỡi, không rung", meo: "Đầu lưỡi **chạm răng cửa trên**, hơi thoát qua khe. Không rung cổ họng. Đặt tay lên cổ, không thấy rung mới đúng."}, b: {ipa: "s", ten: "s thường", meo: "Lưỡi ở **sau răng**, không thè ra. Đây là âm người Việt hay dùng thay cho /θ/."}, cap: [["think", "sink", "nghĩ", "bồn rửa"], ["thick", "sick", "dày", "ốm"], ["thing", "sing", "thứ, vật", "hát"], ["mouth", "mouse", "cái miệng", "con chuột"], ["path", "pass", "lối đi", "đi qua"], ["worth", "worse", "đáng giá", "tệ hơn"]]},
+{id: "pa-l-n-cuoi", nhom: "Cặp âm trộn vào nhau", kieu: "cap", ten: "/l/ và /n/ — light hay night", mo: "Nhiều vùng ở Việt Nam đọc lẫn l với n ngay trong tiếng Việt, và thói quen ấy đi thẳng sang tiếng Anh.", sua: "/l/ đầu lưỡi chạm **lợi trên** và hơi thoát ra **hai bên lưỡi**; /n/ cũng chạm lợi nhưng hơi đi **qua mũi** — bịt mũi lại thì /n/ tắc, /l/ vẫn kêu.", a: {ipa: "l", ten: "l — hơi ra hai bên lưỡi", meo: "Đầu lưỡi chạm lợi trên, hơi lách ra **hai bên**. Bịt mũi vẫn phát âm được."}, b: {ipa: "n", ten: "n — hơi ra đằng mũi", meo: "Đầu lưỡi cũng chạm lợi trên, nhưng hơi đi **qua mũi**. Bịt mũi là tắc tiếng ngay."}, cap: [["light", "night", "ánh sáng", "ban đêm"], ["low", "no", "thấp", "không"], ["lead", "need", "dẫn dắt", "cần"], ["lap", "nap", "lòng, vòng đua", "giấc ngủ ngắn"], ["lot", "not", "nhiều", "không"], ["line", "nine", "đường kẻ", "số chín"]]},
+{id: "pa-amcuoi", nhom: "Âm cuối", kieu: "cap", ten: "Âm cuối bật ra — bag hay back", mo: "Tiếng Việt có âm cuối nhưng **không bật hơi**. Trong tiếng Anh thì phải bật, và đây là lý do số một khiến người bản xứ nghe không ra chữ bạn nói, dù từ vựng với ngữ pháp đều đúng.", sua: "Âm cuối có rung (b, d, g, v, z) thì nguyên âm trước nó **dài hơn hẳn**; âm cuối không rung (p, t, k, f, s) thì nguyên âm **ngắn và cắt gọn**. Khác nhau nghe được là ở độ dài nguyên âm, không phải ở sức bật của phụ âm.", a: {ipa: "…g, …d, …b", ten: "âm cuối có rung", meo: "Cổ họng rung ở cuối, và **nguyên âm trước đó kéo dài ra**. Tay đặt lên cổ sẽ thấy rung."}, b: {ipa: "…k, …t, …p", ten: "âm cuối không rung", meo: "Chỉ có hơi bật ra, không rung. **Nguyên âm ngắn lại**, cả từ nghe gọn và dứt."}, cap: [["bag", "back", "cái túi", "phía sau"], ["bad", "bat", "tệ", "con dơi, cây gậy"], ["hard", "heart", "khó, cứng", "trái tim"], ["cab", "cap", "xe taxi", "cái mũ lưỡi trai"], ["prize", "price", "giải thưởng", "giá cả"], ["leave", "leaf", "rời đi", "chiếc lá"]]},
+{id: "pa-duoi-s", nhom: "Đuôi từ", kieu: "mcq", ten: "Đuôi -s đọc thế nào", mo: "Số nhiều và ngôi thứ ba số ít đều thêm -s, nhưng **đọc ba kiểu khác nhau** tuỳ âm đứng trước. Quy tắc chỉ có ba dòng, và người Việt hay bỏ luôn đuôi -s vì tiếng Việt không có âm cuối kiểu này.", cau: [["books — đuôi -s đọc là gì?", "/s/", "/z/", "/ɪz/", "Sau âm **không rung** (p, t, k, f, θ) thì đuôi -s đọc /s/. Chữ *k* trong *book* không rung, nên -s cũng không rung. Quy tắc gốc: đuôi đi theo âm đứng trước nó."], ["dogs — đuôi -s đọc là gì?", "/z/", "/s/", "/ɪz/", "Sau âm **có rung** (b, d, g, v, m, n, l, r và mọi nguyên âm) thì đuôi -s đọc /z/. Đây là trường hợp phổ biến nhất — khi phân vân thì /z/ xác suất đúng cao hơn."], ["watches — đuôi -es đọc là gì?", "/ɪz/", "/s/", "/z/", "Sau các âm **xuýt** (s, z, ʃ, ʒ, tʃ, dʒ) thì phải thêm cả một vần: /ɪz/. Lý do rất thực tế — nối /s/ vào sau /tʃ/ thì không ai nghe ra, nên tiếng Anh chèn một nguyên âm vào giữa."], ["maps — đuôi -s đọc là gì?", "/s/", "/z/", "/ɪz/", "*p* không rung → /s/. Thử đặt tay lên cổ họng khi đọc *p*: không rung, nên đuôi cũng không rung."], ["pages — đuôi -es đọc là gì?", "/ɪz/", "/z/", "/s/", "*ge* ở đây là âm /dʒ/ — một âm xuýt, nên phải thêm vần /ɪz/. Nghe ra thành hai âm tiết: *pa-ges*."], ["plays — đuôi -s đọc là gì?", "/z/", "/s/", "/ɪz/", "Trước -s là một **nguyên âm**, mà mọi nguyên âm đều rung, nên đuôi đọc /z/. Từ kết thúc bằng nguyên âm luôn lấy /z/."]]},
+{id: "pa-duoi-ed", nhom: "Đuôi từ", kieu: "mcq", ten: "Đuôi -ed đọc thế nào", mo: "Cũng ba kiểu, và cũng theo âm đứng trước. Chú ý: chỉ sau **t** và **d** thì -ed mới thành một vần riêng — nhiều người thêm vần ở mọi từ, nghe rất lạ tai.", cau: [["worked — đuôi -ed đọc là gì?", "/t/", "/d/", "/ɪd/", "Sau âm **không rung** (k, p, f, s, ʃ, tʃ) thì -ed đọc /t/, KHÔNG thêm vần. *Worked* vẫn là một âm tiết, không phải *work-ed*."], ["played — đuôi -ed đọc là gì?", "/d/", "/t/", "/ɪd/", "Sau âm **có rung** hoặc nguyên âm thì -ed đọc /d/, cũng không thêm vần."], ["wanted — đuôi -ed đọc là gì?", "/ɪd/", "/d/", "/t/", "Chỉ sau **t** và **d** mới thêm hẳn một vần /ɪd/ — vì nối /t/ vào sau /t/ thì không nghe ra được. *Wanted* có hai âm tiết."], ["stopped — đuôi -ed đọc là gì?", "/t/", "/d/", "/ɪd/", "*p* không rung → /t/. Một âm tiết, đọc là /stɒpt/. Viết hai chữ *p* chỉ là quy tắc chính tả, không thêm âm nào."], ["needed — đuôi -ed đọc là gì?", "/ɪd/", "/d/", "/t/", "Trước -ed là **d**, nên thêm vần /ɪd/. Hai âm tiết: *nee-ded*."], ["lived — đuôi -ed đọc là gì?", "/d/", "/t/", "/ɪd/", "*v* có rung → /d/. Một âm tiết. Người học hay đọc thành *li-ved* hai vần — đó là lỗi thêm vần không có."]]},
+{id: "pa-trongam", nhom: "Trọng âm", kieu: "mcq", ten: "Trọng âm rơi vào đâu", mo: "Sai trọng âm thì người nghe **không nhận ra từ**, dù từng âm đều đúng. Tiếng Việt không có trọng âm từ nên đây là thứ phải học hẳn, không tự quen được.", cau: [["PHOtograph · phoTOgrapher · photoGRAPHic — ba từ cùng gốc, vì sao trọng âm chạy?", "Vì đuôi từ quyết định trọng âm", "Vì nghĩa khác nhau", "Vì số âm tiết khác nhau", "Đuôi từ kéo trọng âm theo nó. Đuôi **-grapher, -logy, -ity, -ian** kéo trọng âm về âm tiết **ngay trước đuôi**; đuôi **-ic, -ical, -tion** cũng vậy. Thuộc mấy đuôi này là đoán được trọng âm của hàng trăm từ."], ["Trọng âm của *record* khi nó là DANH TỪ (bản ghi) rơi vào đâu?", "Âm tiết đầu: REcord", "Âm tiết sau: reCORD", "Cả hai đều được", "Có khoảng vài chục cặp danh–động viết giống nhau mà **đổi trọng âm**: danh từ nhấn đầu, động từ nhấn sau. Cùng nhóm: PREsent / preSENT, INcrease / inCREASE, EXport / exPORT. Mẹo nhớ: **danh từ nhấn đằng trước**."], ["Trọng âm của *increase* khi nó là ĐỘNG TỪ rơi vào đâu?", "Âm tiết sau: inCREASE", "Âm tiết đầu: INcrease", "Không có trọng âm", "Động từ nhấn âm tiết sau. Câu *Sales inCREASED* và *an INcrease in sales* nghe khác nhau rõ, và TOEIC Part 1 với Part 2 ra đúng chỗ này."], ["Từ có đuôi -tion như *information* nhấn vào đâu?", "Âm tiết ngay trước -tion", "Âm tiết đầu", "Chính đuôi -tion", "Đuôi **-tion / -sion / -cian** luôn kéo trọng âm về âm tiết **ngay trước** nó: inforMAtion, deCIsion, muSIcian. Không có ngoại lệ đáng kể — một quy tắc hiếm hoi dùng được gần như mọi lúc."], ["Từ ghép hai danh từ như *bus stop* nhấn vào đâu?", "Danh từ đầu: BUS stop", "Danh từ sau: bus STOP", "Đều nhau", "Từ ghép danh từ + danh từ nhấn vào **từ đầu**: BUS stop, POST office, BOOKshop. Khác hẳn cụm tính từ + danh từ, vốn nhấn vào danh từ: a big HOUSE."], ["Trong câu *I didn't say he stole it*, đổi trọng âm thì chuyện gì xảy ra?", "Nghĩa của cả câu đổi theo", "Không đổi gì", "Câu thành sai ngữ pháp", "Nhấn **I** là “người khác nói chứ không phải tôi”; nhấn **say** là “tôi không nói, tôi chỉ ám chỉ”; nhấn **he** là “có trộm, nhưng không phải anh ta”. Cùng một câu, sáu cách nhấn là sáu nghĩa — đây là **trọng âm câu**, thứ tiếng Việt thay bằng từ nhấn như *chính*, *mới*."]]},
+{id: "pa-noi-am", nhom: "Nối âm và nhịp", kieu: "cum", ten: "Nối âm — vì sao nghe người bản xứ thấy dính vào nhau", mo: "Người bản xứ không đọc rời từng từ. Nghe không ra thường **không phải vì họ nói nhanh**, mà vì họ nối — và mình đang đợi nghe từng từ tách bạch.", cum: [{t: "Phụ âm cuối nối sang nguyên âm đầu", d: "Từ kết thúc bằng phụ âm, từ sau bắt đầu bằng nguyên âm, thì phụ âm ấy **chạy sang** thành âm đầu của từ sau. Đây là luật nối hay gặp nhất.", vd: [["turn it off → tur-ni-toff", "nghe như ba từ hoàn toàn khác"], ["an apple → a-napple", "chữ n chạy sang quả táo"], ["pick it up → pi-ki-tup", "ba từ dính thành một khối"]]}, {t: "Hai phụ âm giống nhau thì chỉ đọc một lần", d: "Gặp nhau là **nhập làm một**, chỉ giữ hơi lâu hơn chút. Cố đọc rời cả hai nghe rất gượng.", vd: [["next time → nex-time", "chỉ một âm t"], ["big game → bi-game", "chỉ một âm g"], ["bus stop → bu-stop", "chỉ một âm s"]]}, {t: "Nguyên âm gặp nguyên âm thì chèn một âm trượt", d: "Giữa hai nguyên âm tự nảy ra một âm /w/ hoặc /j/ cho trôi miệng. Không ai dạy luật này nhưng ai cũng làm.", vd: [["go on → go-won", "nảy ra âm w"], ["I am → I-yam", "nảy ra âm y"], ["do it → do-wit", "nảy ra âm w"]]}, {t: "/t/ nằm giữa hai nguyên âm biến thành âm gõ nhẹ", d: "Trong tiếng Anh Mỹ, /t/ đứng giữa hai nguyên âm nghe gần như /d/ — gọi là âm gõ. Biết luật này thì nghe tiếng Anh Mỹ nhẹ hẳn.", vd: [["water → wa-der", "nghe như chữ d"], ["better → be-der", "nghe như chữ d"], ["a lot of → a-lo-dov", "cả cụm trôi thành một"]]}]},
+{id: "pa-am-yeu", nhom: "Nối âm và nhịp", kieu: "cum", ten: "Âm yếu /ə/ — âm hay gặp nhất mà ít người để ý", mo: "Âm **schwa** /ə/ là âm xuất hiện nhiều nhất trong tiếng Anh. Nó không có màu sắc gì cả, và chính chỗ ấy làm người Việt phát âm nghe nặng: ta đọc rõ từng nguyên âm trong khi tiếng Anh nuốt gần hết.", cum: [{t: "Âm tiết không mang trọng âm thường tụt về /ə/", d: "Dù chữ viết là a, e, o hay u, hễ **không mang trọng âm** là phần lớn tụt thành /ə/. Đọc rõ từng chữ cái là đang đọc sai, không phải đang đọc cẩn thận.", vd: [["banana /bəˈnɑːnə/", "chữ a đầu và a cuối đều thành /ə/"], ["computer /kəmˈpjuːtə/", "chữ o thành /ə/"], ["about /əˈbaʊt/", "chữ a đầu thành /ə/"]]}, {t: "Từ chức năng trong câu cũng tụt xuống /ə/", d: "*to, of, for, from, at, and, can, was* đứng trong câu đều đọc **nhẹ và nhanh**, không đọc dạng đầy đủ. Đây là lý do nghe một câu dài mà bắt được mỗi vài từ: mấy từ kia có được đọc rõ đâu.", vd: [["a cup of tea → a cup-ə tea", "chữ of gần như biến mất"], ["I can do it → I kən do it", "can đọc nhẹ, không phải /kæn/"], ["fish and chips → fish-ən chips", "and chỉ còn một tiếng ən"]]}, {t: "Nhưng đứng một mình thì đọc dạng đầy đủ", d: "Cũng từ ấy, khi **đứng cuối câu hoặc được nhấn**, lại quay về dạng mạnh. Hai dạng tồn tại song song.", vd: [["Yes, I CAN. /kæn/", "đứng cuối câu nên đọc đầy đủ"], ["Who are you waiting FOR? /fɔː/", "đứng cuối câu nên nặng"], ["I can /kən/ come tomorrow.", "nằm giữa câu nên nhẹ"]]}]},
+{id: "pa-nhip", nhom: "Nối âm và nhịp", kieu: "cum", ten: "Nhịp câu — tiếng Anh đi theo nhịp, không đếm từ", mo: "Tiếng Việt mỗi tiếng một nhịp, đều nhau. Tiếng Anh thì **các từ mang nghĩa rơi đúng nhịp**, còn mọi thứ kẹp giữa bị nén lại cho vừa. Nắm điều này là nghe và nói đổi hẳn.", cum: [{t: "Từ mang nghĩa được nhấn, từ chức năng bị nén", d: "**Nhấn:** danh từ, động từ chính, tính từ, trạng từ, từ để hỏi. **Nén:** mạo từ, giới từ, trợ động từ, đại từ, liên từ.", vd: [["The BOOK on the TAble is MINE.", "ba chỗ nhấn, phần còn lại lướt qua"], ["I'd LIKE a CUP of COffee.", "ba chỗ nhấn, of gần như mất"]]}, {t: "Thêm từ không làm câu dài thêm bao nhiêu", d: "Ba câu dưới đây **mất gần bằng nhau** để nói, dù số từ khác hẳn — vì số chỗ nhấn vẫn là hai. Đây là chỗ khác nhau lớn nhất giữa nhịp tiếng Anh và nhịp tiếng Việt.", vd: [["CATS eat FISH.", "ba từ, hai nhịp"], ["The CATS eat the FISH.", "năm từ, vẫn hai nhịp"], ["The CATS will have eaten the FISH.", "bảy từ, vẫn hai nhịp"]]}, {t: "Lên giọng hay xuống giọng", d: "Câu hỏi có/không thì **lên giọng** ở cuối. Câu hỏi Wh- và câu kể thì **xuống giọng**. Lên giọng ở câu kể nghe như đang không chắc về điều mình nói.", vd: [["Are you ready? ↗", "câu hỏi có/không — lên giọng"], ["Where are you going? ↘", "câu hỏi Wh- — xuống giọng"], ["I finished the report. ↘", "câu kể — xuống giọng"], ["You finished it? ↗", "câu kể nhưng lên giọng để hỏi lại, tỏ ý ngạc nhiên"]]}]},
 ];
 const KYTHI_ANH=[
 {id: "toeic-p1-hinh", ky: "TOEIC", kieu: "hinh", ten: "Part 1 — Nhìn ảnh chọn câu mô tả", mo: "Ảnh thật, đúng loại cảnh Part 1 hay ra. Trong phòng thi bốn câu A–D chỉ ĐỌC LÊN chứ không in ra giấy, nên ở đây cũng vậy: bấm nghe, chọn xong mới hiện chữ.", cau: [{anh: "anh/p1-1.jpg", mo: "Ảnh chụp trong một phòng làm việc nhiều màn hình máy tính. Một phụ nữ đang ĐỨNG trước bàn, nhìn vào màn hình. Trên tường phía sau có một tấm bảng trắng.", d: ["A woman is standing in front of some computer monitors.", "A woman is seated at a desk.", "The office is completely empty.", "She is writing on a whiteboard."], dung: 0, giai: "Bẫy chính là **đứng hay ngồi** — Part 1 ra cặp *standing / seated* liên tục, và chỉ nghe lướt thì hai câu nghe gần như nhau. Câu D nhắc tới cái bảng trắng: bảng CÓ trong ảnh thật, nhưng không ai viết lên nó. Một vật có mặt trong ảnh không có nghĩa là việc đó đang xảy ra."}, {anh: "anh/p1-2.jpg", mo: "Ảnh chụp một hội trường với nhiều hàng ghế xếp dốc lên. Tất cả ghế đều trống, không có ai ngồi.", d: ["The seats are unoccupied.", "The audience is applauding.", "People are taking their seats.", "A speaker is standing on the stage."], dung: 0, giai: "Trong ảnh KHÔNG có người, nên mọi câu nhắc tới người đều loại được ngay. Từ phải thuộc là **unoccupied** (bỏ trống, không ai ngồi) — Part 1 dùng nó cùng nhóm với *empty* và *vacant* cho cảnh phòng trống."}, {anh: "anh/p1-3.jpg", mo: "Ảnh chụp hai người đàn ông mặc com lê đang bắt tay nhau, phía sau là mấy lá cờ và tường gỗ.", d: ["Two men are shaking hands.", "They are signing a document.", "The men are seated across from each other.", "One man is handing a folder to the other."], dung: 0, giai: "Hai người đang ĐỨNG và tay nắm tay. Câu B và D đều nói tới giấy tờ, tập hồ sơ — trong ảnh không có thứ nào. Nghe thấy một danh từ công sở quen tai rồi chọn là trúng đúng bẫy mà Part 1 giăng."}, {anh: "anh/p1-4.jpg", mo: "Ảnh chụp ở một nhà hàng ngoài trời bên bến cảng. Một người đàn ông đang bưng một đĩa thức ăn. Phía sau là các bàn đã bày ly, chai và có khách ngồi.", d: ["A man is carrying a plate of food.", "The tables have not been set.", "A waiter is pouring water into a glass.", "The restaurant is closed for the day."], dung: 0, giai: "Câu B dùng **bị động hoàn thành** (*have been set* — đã được bày biện), dạng Part 1 rất hay dùng cho đồ vật. Nhìn ảnh thì bàn ĐÃ bày ly và chai, nên câu phủ định ấy sai. Câu D sai vì quán đang có khách ngồi."}, {anh: "anh/p1-5.jpg", mo: "Ảnh chụp từ trên xuống một mặt bàn gỗ: máy tính xách tay đang mở, một cuốn sổ mở, một tách cà phê, điện thoại và một chậu cây nhỏ. Có hai bàn tay đặt trên bàn.", d: ["A laptop has been left open on a desk.", "The desk is completely bare.", "Someone is unplugging a computer.", "Books are being arranged on a shelf."], dung: 0, giai: "Ảnh chỉ có đồ vật thì câu đúng thường ở **bị động hoàn thành** (*has been left*, *have been placed*) — tả trạng thái hiện giờ chứ không tả ai đang làm gì. Câu B sai hẳn vì mặt bàn đầy đồ; **bare** nghĩa là trống trơn."}, {anh: "anh/p1-6.jpg", mo: "Ảnh chụp trong siêu thị. Một phụ nữ đeo ba lô đang đẩy xe đẩy hàng, đi ngang khu bày trái cây có dứa và măng cụt.", d: ["A woman is pushing a shopping cart.", "She is paying at the checkout counter.", "The produce section is empty.", "A customer is weighing some vegetables."], dung: 0, giai: "Hai tay cô ấy đặt trên tay đẩy của xe. Câu C sai vì khay trái cây đang đầy; **produce** ở đây là rau quả tươi chứ không phải “sản xuất”. Câu B và D đều là việc KHÔNG diễn ra trong ảnh, dù cả hai đều là việc người ta vẫn làm trong siêu thị."}]},{id:"toeic-p2-hoidap",ky:"TOEIC",kieu:"mcq",ngheHoi:true,ten:"Part 2 — Hỏi và đáp",
@@ -5471,7 +5508,7 @@ ten:"Bài hát ABC",
 mo:"26 chữ trên điệu “Twinkle twinkle” — đúng bài trẻ con nói tiếng Anh nào cũng thuộc.",
 dan:"26 chữ chia 5 dòng. Bài ABC và “Twinkle twinkle” vốn là cùng một điệu dân ca Pháp “Ah! vous dirai-je, maman”, nên hát theo là ra đúng bài gốc. Một bè ngân nguyên âm đi theo giai điệu, chữ nào tới lượt thì sáng lên ở dưới. Nhạc do chính app dựng ra, không lấy của ai.",
 cuoi:"Bấm một ô để mở trang chữ đó. W đọc là “double-u” — tên dài nhất bảng, hát tới đó phải nhanh miệng."},
-phienAm:"phiên âm IPA",nhom:NHOM_ANH,hieu:HIEU_ANH,kythi:KYTHI_ANH,noi:NOI_ANH,nap:napMonAnh},
+phienAm:"phiên âm IPA",nhom:NHOM_ANH,hieu:HIEU_ANH,kythi:KYTHI_ANH,phatam:PHATAM_ANH,noi:NOI_ANH,nap:napMonAnh},
 {ma:"zh",ten:"Tiếng Trung",ban:"中文",hh:"中",bcp:"zh-CN",enTen:"Chinese",
 mau:"#DC5A50",chu:"Chữ Hán + pinyin, 4 thanh",vd:"你好",giongOS:"中文 (Chinese, Simplified)",capTien:"进度",
 trongam:"thanh",trongamTen:"Thanh điệu",trongamDong:"Thanh của chữ này",
@@ -6527,7 +6564,7 @@ document.body.classList.remove("cover-on");
 var biaTuDong=canDangNhap();
 var bia=biaTuDong||view.n==="bia";
 if(biaTuDong)view={n:"home"};
-document.body.classList.toggle("hep",!bia&&["study","gram","hieu","hieuct","noi","noict","kythi","kythict","kythitu","quantri","set","browse","song","nhanh","anhnga","tiendo","doc"].indexOf(view.n)>=0);
+document.body.classList.toggle("hep",!bia&&["study","gram","hieu","hieuct","noi","noict","kythi","kythict","kythitu","phatam","phatamct","quantri","set","browse","song","nhanh","anhnga","tiendo","doc"].indexOf(view.n)>=0);
 document.body.classList.remove("rong");
 document.body.classList.remove("vua");
 syncHeader();
@@ -6548,6 +6585,8 @@ if(view.n==="noict"){renderNoiCt();sauKhiVe();return;}
 if(view.n==="hieu"){renderHieu();sauKhiVe();return;}
 if(view.n==="kythi"){renderKyThi();sauKhiVe();return;}
 if(view.n==="kythict"){renderKyThiCt();sauKhiVe();return;}
+if(view.n==="phatam"){renderPhatAm();sauKhiVe();return;}
+if(view.n==="phatamct"){renderPhatAmCt();sauKhiVe();return;}
 if(view.n==="kythitu"){renderKyThiTu();sauKhiVe();return;}
 if(view.n==="hieuct"){renderHieuCt();sauKhiVe();return;}
 if(view.n==="gram"){renderGram();sauKhiVe();return;}
@@ -6745,9 +6784,11 @@ var nn=document.getElementById("nav-noi");
 if(nn)nn.hidden=!monNay().noi;
 var nk=document.getElementById("nav-kythi");
 if(nk)nk.hidden=!monNay().kythi;
+var np=document.getElementById("nav-phatam");
+if(np)np.hidden=!monNay().phatam;
 var nq=document.getElementById("nav-quantri");
 if(nq)nq.hidden=!laChuApp();
-["song","gram","hieu","noi","kythi","quantri","browse","set","tiendo"].forEach(function(n){
+["song","gram","hieu","noi","kythi","phatam","quantri","browse","set","tiendo"].forEach(function(n){
 var x=document.getElementById("nav-"+(n==="tiendo"?"cap":n));
 if(x)x.setAttribute("aria-current",view.n===n?"true":"false");
 });
@@ -7264,6 +7305,17 @@ var hbtn=el('<button class="btn sm ghost">'+ic("choi",18)+'<span>Mở</span></bu
 hbtn.onclick=function(){go({n:"hieu"});};
 hrow.querySelector(".act").appendChild(hbtn);
 hangLuyen.appendChild(hrow);
+}
+if(mnHome.phatam){
+var soPa=0;
+mnHome.phatam.forEach(function(x){soPa+=(x.cap||x.cau||x.cum||[]).length;});
+var prow=el('<div class="set"><div class="l"><div class="n">Luyện phát âm</div>'+
+'<div class="d">'+soPa+' mục nhắm đúng chỗ người Việt hay sai: cặp âm trộn vào nhau, âm cuối bị nuốt, đuôi -s và -ed, trọng âm, nối âm. Phần cặp âm có micrô — máy nghe bạn nói rồi báo lại nó nghe ra chữ gì.</div></div>'+
+'<div class="act"></div></div>');
+var pbtn=el('<button class="btn sm ghost">'+ic("nhip",18)+'<span>Luyện</span></button>');
+pbtn.onclick=function(){go({n:"phatam"});};
+prow.querySelector(".act").appendChild(pbtn);
+hangLuyen.appendChild(prow);
 }
 if(mnHome.kythi){
 var soCau=0;
@@ -9946,6 +9998,135 @@ app.appendChild(s5);
 }
 }
 function boKyThi(){return monNay().kythi||null;}
+function boPhatAm(){return monNay().phatam||null;}
+function renderPhatAm(){
+var bo=boPhatAm();
+if(!bo){go({n:"home"});return;}
+var back=el('<button class="back">← Lộ trình</button>');back.onclick=function(){go({n:"home"});};
+app.appendChild(back);
+app.appendChild(el('<div class="eyebrow">PRONUNCIATION · PHÁT ÂM</div><h1 style="margin-bottom:6px">Luyện phát âm</h1>'));
+app.appendChild(el('<div class="note" style="margin-bottom:16px">Phần này nhắm vào đúng những chỗ người Việt hay sai, chứ không dạy lại cả 44 âm — bảng âm nằm ở lộ trình học. Mục nào có hình micrô thì <b>máy nghe bạn nói rồi báo lại nó nghe ra chữ gì</b>: đó là cái gương, không phải điểm số. Không tính vào lịch nhắc lại.</div>'));
+var nhoms=[];
+bo.forEach(function(x){if(nhoms.indexOf(x.nhom)<0)nhoms.push(x.nhom);});
+nhoms.forEach(function(nh){
+app.appendChild(el('<div class="sec-head"><h2>'+esc(nh)+'</h2><div class="ln"></div></div>'));
+var ds=el('<div class="kt-ds"></div>');
+bo.forEach(function(sec){
+if(sec.nhom!==nh)return;
+var dem=(sec.cap||sec.cau||sec.cum||[]).length;
+var don=sec.kieu==="cap"?"cặp từ":(sec.kieu==="mcq"?"câu hỏi":"mục");
+var o=el('<button class="kt-o"><div class="ten"></div><div class="mo"></div><div class="so"></div></button>');
+o.querySelector(".ten").textContent=sec.ten;
+o.querySelector(".mo").textContent=sec.mo||"";
+o.querySelector(".so").textContent=dem+" "+don;
+o.onclick=function(){go({n:"phatamct",s:sec.id});};
+ds.appendChild(o);
+});
+app.appendChild(ds);
+});
+}
+function renderPhatAmCt(){
+var bo=boPhatAm();
+if(!bo){go({n:"home"});return;}
+var sec=null,i;
+for(i=0;i<bo.length;i++)if(bo[i].id===view.s)sec=bo[i];
+if(!sec){go({n:"phatam"});return;}
+var back=el('<button class="back">← Luyện phát âm</button>');back.onclick=function(){go({n:"phatam"});};
+app.appendChild(back);
+app.appendChild(el('<div class="kt-ky">'+esc(sec.nhom)+'</div><h1 style="margin-bottom:6px">'+esc(sec.ten)+'</h1>'));
+if(sec.mo)app.appendChild(el('<div class="note" style="margin-bottom:14px">'+dam(sec.mo)+'</div>'));
+if(sec.kieu==="cap")return veCapAm(sec);
+if(sec.kieu==="mcq")return veMcq(sec);
+return veCum(sec);
+}
+function veCapAm(sec){
+var A=sec.a,B=sec.b;
+var k=el('<div class="pa-am"><div class="k a"><div class="ipa"></div><div class="ten"></div><div class="meo"></div></div>'+
+'<div class="k b"><div class="ipa"></div><div class="ten"></div><div class="meo"></div></div></div>');
+[["a",A],["b",B]].forEach(function(p){
+var o=k.querySelector("."+p[0]);
+o.querySelector(".ipa").textContent="/"+p[1].ipa+"/";
+o.querySelector(".ten").textContent=p[1].ten;
+o.querySelector(".meo").innerHTML=dam(p[1].meo||"");
+});
+app.appendChild(k);
+var ds=el('<div class="pa-cap"></div>');
+sec.cap.forEach(function(c){
+var h=el('<div class="pa-hang"></div>');
+[[c[0],c[2]],[c[1],c[3]]].forEach(function(t){
+var o=el('<div class="pa-o"><div><div class="w"></div><div class="n"></div></div>'+
+'<button class="spk" aria-label="Nghe">'+ic("loa",17)+'</button></div>');
+o.querySelector(".w").textContent=t[0];
+o.querySelector(".n").textContent=t[1]||"";
+o.querySelector(".spk").onclick=function(){speak(t[0]);};
+h.appendChild(o);
+});
+ds.appendChild(h);
+});
+app.appendChild(ds);
+var thu=el('<div class="pa-thu"><h4>Nghe rồi đoán</h4>'+
+'<div class="mo">Máy đọc một trong hai từ. Nghe xong chọn xem đó là từ nào. Nghe lại bao nhiêu lần cũng được.</div>'+
+'<div class="row" style="margin-top:11px"></div><div class="pa-chon"></div><div class="kq"></div></div>');
+var hangT=thu.querySelector(".row"),oChon=thu.querySelector(".pa-chon"),oKq=thu.querySelector(".kq");
+var dung=0,lam=0,cauNay=null;
+var bDoc=el('<button class="btn sm">'+ic("loa",17)+'<span>Đọc một từ</span></button>');
+var bLai=el('<button class="btn sm ghost">'+ic("nhip",17)+'<span>Nghe lại</span></button>');
+bLai.disabled=true;
+function raCau(){
+var c=sec.cap[Math.floor(Math.random()*sec.cap.length)];
+var ben=Math.random()<.5?0:1;
+cauNay={tu:c[ben],doi:[c[0],c[1]],ben:ben};
+bLai.disabled=false;
+oKq.innerHTML="";
+oChon.innerHTML="";
+cauNay.doi.forEach(function(w,idx){
+var b=el('<button></button>');b.textContent=w;
+b.onclick=function(){
+var ok=(idx===cauNay.ben);
+lam++;if(ok)dung++;
+Array.prototype.forEach.call(oChon.children,function(x,xi){
+x.disabled=true;
+if(xi===cauNay.ben)x.classList.add("dung");
+});
+if(!ok)b.classList.add("sai");else tingDung();
+oKq.innerHTML="";
+oKq.appendChild(el('<div class="fb '+(ok?"ok":"no")+'" style="margin-top:11px">'+
+(ok?"Đúng — đó là ":"Không phải. Máy đọc ")+'<b>'+esc(cauNay.tu)+'</b>. Đã đúng '+dung+'/'+lam+'.</div>'));
+};
+oChon.appendChild(b);
+});
+speak(cauNay.tu);
+}
+bDoc.onclick=raCau;
+bLai.onclick=function(){if(cauNay)speak(cauNay.tu);};
+hangT.appendChild(bDoc);hangT.appendChild(bLai);
+app.appendChild(thu);
+if(coNhanDang()){
+sec.cap.forEach(function(c,ci){
+if(ci>=4)return;
+var o=el('<div class="pa-thu"><h4></h4><div class="mo">Bấm micrô rồi đọc <b>một</b> trong hai từ. Máy sẽ báo nó nghe ra từ nào.</div><div class="nt-hang" style="margin-top:11px"></div><div class="kq"></div></div>');
+o.querySelector("h4").textContent="Tự nói: "+c[0]+" / "+c[1];
+var kq=o.querySelector(".kq");
+var mic=nutMic("",function(nghe,loi){
+kq.innerHTML="";
+if(loi){kq.appendChild(el('<div class="fb no" style="margin-top:11px">'+esc(loiMic(loi))+'</div>'));return;}
+var t=String(nghe||"").toLowerCase().replace(/[^a-z' ]/g,"").trim();
+var a=c[0].toLowerCase(),b=c[1].toLowerCase();
+var raA=t===a||t.indexOf(a)>=0,raB=t===b||t.indexOf(b)>=0;
+var lN,lop;
+if(raA&&!raB){lN="Máy nghe ra <b>"+esc(c[0])+"</b>.";lop="ok";}
+else if(raB&&!raA){lN="Máy nghe ra <b>"+esc(c[1])+"</b>.";lop="ok";}
+else{lN="Máy nghe thành “"+esc(nghe)+"” — không ra từ nào trong hai từ này.";lop="neutral";}
+kq.appendChild(el('<div class="fb '+lop+'" style="margin-top:11px">'+lN+
+'<div class="muted" style="font-size:13.5px;margin-top:5px">Nếu bạn định nói từ kia thì đó chính là chỗ cần sửa: '+esc(sec.sua||"")+'</div></div>'));
+});
+o.querySelector(".nt-hang").appendChild(mic);
+app.appendChild(o);
+});
+}else{
+app.appendChild(el('<div class="note" style="margin-top:14px">Máy này không có bộ nhận dạng giọng nói nên phần tự nói không chạy được. Phần nghe đoán ở trên vẫn dùng bình thường.</div>'));
+}
+}
 function renderKyThi(){
 var bo=boKyThi();
 if(!bo){go({n:"home"});return;}
@@ -10463,11 +10644,14 @@ dangNghe=true;b.classList.add("nghe");b.querySelector("b").textContent="Đang ng
 r.onresult=function(e){
 var ds=[],res=e.results[0],i;
 for(i=0;i<res.length;i++)ds.push(res[i].transcript);
-var tot=ds[0],d=-1;
+var tot=ds[0];
+if(mau){
+var d=-1;
 ds.forEach(function(x){
 var g=giongNhau(String(x).toLowerCase(),String(mau).toLowerCase());
 if(g>d){d=g;tot=x;}
 });
+}
 xong(tot,null);
 };
 r.onerror=function(e){xong(null,(e&&e.error)||"");};
@@ -11381,6 +11565,7 @@ document.getElementById("nav-gram").onclick=function(){go({n:"gram"});};
 document.getElementById("nav-hieu").onclick=function(){go({n:"hieu"});};
 document.getElementById("nav-noi").onclick=function(){go({n:"noi"});};
 document.getElementById("nav-kythi").onclick=function(){go({n:"kythi"});};
+document.getElementById("nav-phatam").onclick=function(){go({n:"phatam"});};
 document.getElementById("nav-quantri").onclick=function(){go({n:"quantri"});};
 document.getElementById("nav-browse").onclick=function(){go({n:"browse"});};
 document.getElementById("nav-set").onclick=function(){go({n:"set"});};
