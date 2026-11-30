@@ -2,7 +2,7 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://apis.google.com 'sha256-ahWu56gxNiBDTRXw1Tg4WnyBQTzWZNYRkiNQ/b7+zXA=' 'sha256-vgZbjmW3wQDp2XStwOzPZR48CxDchbX3l5MOje7bikU=' 'sha256-i3vryk2MylWxMDwvzd8BIJ/FYnXeYNLVh3u/22ZYzus=' 'sha256-Bq49RA4GDKmPUw2Nq+HYW//HHv2+jOT++R36qZVYB1I=' 'sha256-0DwxjqKHu+giatjcSBgh6I+o/H6UXGTfCpQ5+pu3fv4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.googleusercontent.com; font-src 'self' data:; connect-src 'self' https://*.googleapis.com https://www.gstatic.com; worker-src 'self'; manifest-src 'self'; media-src 'self' data: blob:; frame-src 'self' https://winspeak.web.app https://accounts.google.com https://apis.google.com; base-uri 'none'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://apis.google.com 'sha256-ahWu56gxNiBDTRXw1Tg4WnyBQTzWZNYRkiNQ/b7+zXA=' 'sha256-vgZbjmW3wQDp2XStwOzPZR48CxDchbX3l5MOje7bikU=' 'sha256-wIMpKktjFbOf5eMzwDtuaUa5NvD9gnmFlADZu4kcpsw=' 'sha256-Bq49RA4GDKmPUw2Nq+HYW//HHv2+jOT++R36qZVYB1I=' 'sha256-0DwxjqKHu+giatjcSBgh6I+o/H6UXGTfCpQ5+pu3fv4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.googleusercontent.com; font-src 'self' data:; connect-src 'self' https://*.googleapis.com https://www.gstatic.com; worker-src 'self'; manifest-src 'self'; media-src 'self' data: blob:; frame-src 'self' https://winspeak.web.app https://accounts.google.com https://apis.google.com; base-uri 'none'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#3D5CE0">
 <meta name="referrer" content="no-referrer">
@@ -1091,9 +1091,14 @@ radial-gradient(38% 34% at 14% 18%, var(--m1) 0%, transparent 56%),
 radial-gradient(34% 30% at 86% 12%, var(--m2) 0%, transparent 55%),
 radial-gradient(42% 36% at 78% 74%, var(--m3) 0%, transparent 57%),
 radial-gradient(36% 32% at 18% 82%, var(--m4) 0%, transparent 55%),
-radial-gradient(30% 26% at 54% 46%, var(--m5) 0%, transparent 52%);
+radial-gradient(30% 26% at 54% 46%, var(--m5) 0%, transparent 52%),
+radial-gradient(54% 26% at 20% 99%, var(--m4) 0%, transparent 64%),
+radial-gradient(58% 26% at 82% 99%, var(--m3) 0%, transparent 64%);
 filter:blur(12px);
 animation:mesh 46s ease-in-out infinite alternate;
+}
+@supports (height:100lvh){
+body::after{top:-12lvh;bottom:-16lvh}
 }
 @keyframes mesh{
 0%{transform:translate3d(0,0,0) scale(1)}
@@ -5937,7 +5942,7 @@ for(var k2=0;k2<t.cap.length;k2++)if(thuoc>=t.cap[k2].can)i=k2;
 return {hoc:hoc,thuoc:thuoc,tong:t.tong,capSo:i+1,cap:t.cap[i],tile:Math.max(0,Math.min(1,thuoc/t.tong))};
 }
 const LS_KEY="rus-az-v1";
-var BAN_APP="v264";
+var BAN_APP="v265";
 const INTERVALS=[0,1,2,4,8,16,32,64];
 const DAY=86400000;
 let prog={items:{},stats:{streak:0,last:"",hist:{}},settings:{unlockAll:false,translit:true,latinType:true,anh:true,soCau:12,nhe:"tu",giong:"",rate:.85,wspeed:"cham"},v:0};
