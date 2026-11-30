@@ -2,7 +2,7 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://apis.google.com 'sha256-ahWu56gxNiBDTRXw1Tg4WnyBQTzWZNYRkiNQ/b7+zXA=' 'sha256-vgZbjmW3wQDp2XStwOzPZR48CxDchbX3l5MOje7bikU=' 'sha256-30e5kJKihE/2LcAtGbvW7WJ3Vv4gOHZAZ12YolUnhn4=' 'sha256-Bq49RA4GDKmPUw2Nq+HYW//HHv2+jOT++R36qZVYB1I=' 'sha256-0DwxjqKHu+giatjcSBgh6I+o/H6UXGTfCpQ5+pu3fv4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.googleusercontent.com; font-src 'self' data:; connect-src 'self' https://*.googleapis.com https://www.gstatic.com; worker-src 'self'; manifest-src 'self'; media-src 'self' data: blob:; frame-src 'self' https://winspeak.web.app https://accounts.google.com https://apis.google.com; base-uri 'none'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://apis.google.com 'sha256-ahWu56gxNiBDTRXw1Tg4WnyBQTzWZNYRkiNQ/b7+zXA=' 'sha256-vgZbjmW3wQDp2XStwOzPZR48CxDchbX3l5MOje7bikU=' 'sha256-KSNLsOsDSstcsXKwsK7xZKlLmjkGiKG3CaHUW08bBtc=' 'sha256-BqnkQFweGU4VXVY8mBk/y7KB37oy5VFMcLXv3eRNUBw=' 'sha256-0DwxjqKHu+giatjcSBgh6I+o/H6UXGTfCpQ5+pu3fv4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.googleusercontent.com; font-src 'self' data:; connect-src 'self' https://*.googleapis.com https://www.gstatic.com; worker-src 'self'; manifest-src 'self'; media-src 'self' data: blob:; frame-src 'self' https://winspeak.web.app https://accounts.google.com https://apis.google.com; base-uri 'none'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#3D5CE0">
 <meta name="referrer" content="no-referrer">
@@ -731,6 +731,38 @@ color:var(--on-accent);cursor:pointer}
 .nt-duoi .d{display:flex;align-items:center;gap:10px;background:var(--surface-2);border-radius:var(--r-sm);padding:9px 12px}
 .nt-duoi .d .t{flex:1;font-size:17px;font-weight:600}
 .nt-meo{background:var(--warn-bg);border-radius:var(--r-sm);padding:14px 16px;font-size:15px;line-height:1.65;margin-top:16px}
+.qt-bo{display:flex;flex-direction:column;gap:14px}
+.qt-nav{display:flex;flex-wrap:nowrap;gap:7px;overflow-x:auto;scrollbar-width:none;
+margin-left:calc(-1 * max(16px,env(safe-area-inset-left,0px)));
+margin-right:calc(-1 * max(16px,env(safe-area-inset-right,0px)));
+padding:2px max(16px,env(safe-area-inset-right,0px)) 10px max(16px,env(safe-area-inset-left,0px));
+-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 10px,#000 calc(100% - 10px),transparent 100%);
+mask-image:linear-gradient(90deg,transparent 0,#000 10px,#000 calc(100% - 10px),transparent 100%)}
+.qt-nav::-webkit-scrollbar{display:none}
+.qt-nav button{flex:none;display:flex;align-items:center;gap:8px;padding:8px 13px;
+border-radius:var(--r-pill);background:var(--surface-2);color:var(--muted);
+box-shadow:inset 0 0 0 1px var(--line-soft);font-size:13.5px;font-weight:500;
+white-space:nowrap;transition:color .15s,background .15s,box-shadow .15s}
+.qt-nav button:hover{color:var(--ink);background:var(--surface)}
+.qt-nav button[aria-current="true"]{background:var(--accent-soft);color:var(--accent);
+font-weight:600;box-shadow:inset 0 0 0 1px var(--accent)}
+.qt-than{min-width:0}
+.qt-than>h2{font-family:var(--f-head);font-size:19px;margin:0 0 4px}
+.qt-than>.note{margin-top:0;margin-bottom:14px}
+@media(min-width:920px){
+.qt-bo{display:grid;grid-template-columns:210px minmax(0,1fr);gap:0 28px;align-items:start}
+.qt-nav{flex-direction:column;flex-wrap:nowrap;overflow-x:visible;gap:2px;
+margin:0;padding:0;-webkit-mask-image:none;mask-image:none;
+position:sticky;top:16px}
+.qt-nav button{width:100%;border-radius:var(--r-xs);background:none;box-shadow:none;
+min-height:38px;padding:0 11px;font-size:14.5px}
+.qt-nav button:hover{background:var(--surface-2)}
+.qt-nav button[aria-current="true"]{background:var(--accent-soft);color:var(--accent);
+box-shadow:inset 3px 0 0 var(--accent)}
+}
+.qt-them{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:16px}
+.qt-them .tin{flex:1 1 180px;min-width:0;text-align:left}
+.qt-them .btn{flex:none}
 .qt-so{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:20px}
 .qt-the-so{padding:13px 15px;border-radius:var(--r-sm);background:var(--surface);
 box-shadow:inset 0 0 0 1px var(--line)}
@@ -1590,6 +1622,10 @@ border-right:1px solid var(--line);box-shadow:none}
 padding:16px 10px 16px 16px}
 .navdoc .ds{flex:1 1 auto;min-height:0;overflow-y:auto;
 scrollbar-width:thin;padding-right:2px}
+.navdoc .dau{display:flex;align-items:center;gap:4px;flex:none}
+.navdoc .dau .logo{flex:1 1 auto;min-width:0}
+.navdoc .dau .o-chuong{flex:none;margin-left:0}
+body.navgon .navdoc .dau{flex-direction:column;gap:6px}
 .navdoc .logo{display:flex;align-items:center;gap:10px;width:100%;
 padding:4px 6px 12px;margin-bottom:10px;border-bottom:1px solid var(--line-soft);
 text-align:left}
@@ -6021,7 +6057,7 @@ for(var k2=0;k2<t.cap.length;k2++)if(thuoc>=t.cap[k2].can)i=k2;
 return {hoc:hoc,thuoc:thuoc,tong:t.tong,capSo:i+1,cap:t.cap[i],tile:Math.max(0,Math.min(1,thuoc/t.tong))};
 }
 const LS_KEY="rus-az-v1";
-var BAN_APP="v268";
+var BAN_APP="v269";
 const INTERVALS=[0,1,2,4,8,16,32,64];
 const DAY=86400000;
 let prog={items:{},stats:{streak:0,last:"",hist:{}},settings:{unlockAll:false,translit:true,latinType:true,anh:true,soCau:12,nhe:"tu",giong:"",rate:.85,wspeed:"cham"},v:0};
@@ -7030,7 +7066,9 @@ noi:'<path d="M10.3 13.7a3.7 3.7 0 0 0 5.5.4l2.4-2.4a3.7 3.7 0 0 0-5.2-5.2l-1.4 
 moc:'<path d="M5.2 19.6V13.4"/><path d="M12 19.6V8.2"/><path d="M18.8 19.6V4.6"/>',
 mic:'<rect x="9.2" y="2.9" width="5.6" height="10.4" rx="2.8"/><path d="M5.6 11.2a6.4 6.4 0 0 0 12.8 0"/><path d="M12 17.6v3.5"/>',
 dunglai:'<rect x="7" y="5.4" width="3.4" height="13.2" rx="1.2" fill="currentColor" stroke="none"/><rect x="13.6" y="5.4" width="3.4" height="13.2" rx="1.2" fill="currentColor" stroke="none"/>',
-chuong:'<path d="M18 8.6a6 6 0 1 0-12 0c0 5.2-2.1 6.7-2.1 6.7h16.2S18 13.8 18 8.6"/><path d="M13.7 19.2a2 2 0 0 1-3.4 0"/>'
+chuong:'<path d="M18 8.6a6 6 0 1 0-12 0c0 5.2-2.1 6.7-2.1 6.7h16.2S18 13.8 18 8.6"/><path d="M13.7 19.2a2 2 0 0 1-3.4 0"/>',
+nguoi:'<path d="M12 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8"/><path d="M4 21v-1a6 6 0 0 1 16 0v1"/>',
+nhomnguoi:'<path d="M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8"/><path d="M2 21v-1a6 6 0 0 1 14 0v1"/><path d="M17 4.6a4 4 0 0 1 0 7.8M22 21v-1a6 6 0 0 0-4-5.6"/>'
 };
 function ic(n,sz){
 return '<svg class="ic-svg" viewBox="0 0 24 24" width="'+(sz||20)+'" height="'+(sz||20)+'" fill="none" '+
@@ -7132,16 +7170,16 @@ var nhom=[
 ["Luyện thi","moc",function(){return !!mn.kythi;},{n:"kythi"},"kythi"]
 ]],
 ["Hệ thống",[
-["Thông báo","chuong",function(){return true;},function(nut){moChuong(nut);},"tb"],
 ["Tiến độ","moc",function(){return true;},{n:"tiendo"},"tiendo"],
 ["Cài đặt","caidat",function(){return true;},{n:"set"},"set"],
 ["Giới thiệu","sao",function(){return true;},{n:"bia"},"bia"],
-["Quản trị","khoa",laChuApp,{n:"quantri"},"quantri"]
+["Quản trị","khoa",laNguoiCuaApp,{n:"quantri"},"quantri"]
 ]]
 ];
 r.innerHTML="";
 var tr=el('<div class="trong"></div>');
 r.appendChild(tr);
+var dau=el('<div class="dau"></div>');
 var lg=el('<button class="logo" aria-label="Về Lộ trình">'+
 '<span class="tag"></span><span class="ten"><b></b><span></span></span></button>');
 lg.querySelector(".tag").textContent=mn.tag||"";
@@ -7150,7 +7188,9 @@ lg.querySelector(".ten span").textContent=mn.ban3||"";
 lg.title=D(mn.ten||"")+" — về Lộ trình";
 if(view&&view.n==="home")lg.setAttribute("aria-current","true");
 lg.onclick=function(){go({n:"home"});};
-tr.appendChild(lg);
+dau.appendChild(lg);
+dau.appendChild(el('<span class="o-chuong" id="o-chuong-ben"></span>'));
+tr.appendChild(dau);
 var nutGon=el('<button class="gon">'+ic("trai",16)+"<b></b></button>");
 function nhanGon(){
 var gon=document.body.classList.contains("navgon");
@@ -7183,10 +7223,6 @@ if(m[4]&&view&&view.n===m[4])b.setAttribute("aria-current","true");
 if(m[4]==="tiendo"){
 var ch=(prog.stats&&prog.stats.streak)||0;
 if(ch)b.appendChild(el('<b class="chuoi">'+ch+"</b>"));
-}
-if(m[4]==="tb"){
-var ctb=soTBChuaDoc();
-if(ctb)b.appendChild(el('<b class="chuoi">'+Math.min(ctb,99)+"</b>"));
 }
 b.onclick=(typeof m[3]==="function")?function(){m[3](b);}:function(){go(m[3]);};
 ds.appendChild(b);
@@ -7243,7 +7279,7 @@ nc.setAttribute("data-tip","Cấp "+cc.so+" · "+cc.cap.ten+(chuoi?" · chuỗi 
 nc.onclick=function(){go({n:"tiendo"});};
 }
 var nq=document.getElementById("nav-quantri");
-if(nq)nq.hidden=!laChuApp();
+if(nq)nq.hidden=!laNguoiCuaApp();
 ["quantri","browse","set","tiendo"].forEach(function(n){
 var x=document.getElementById("nav-"+(n==="tiendo"?"cap":n));
 if(x)x.setAttribute("aria-current",view.n===n?"true":"false");
@@ -11147,10 +11183,11 @@ document.addEventListener("keydown",function(e){if(e.key==="Escape")dongChuong()
 window.addEventListener("scroll",dongChuong,{passive:true});
 window.addEventListener("resize",dongChuong);
 function veChuong(){
-var o=document.getElementById("o-chuong");
+var n=soTBChuaDoc();
+["o-chuong","o-chuong-ben"].forEach(function(id){
+var o=document.getElementById(id);
 if(!o)return;
 o.innerHTML="";
-var n=soTBChuaDoc();
 var nut=el('<button class="icb nut-chuong" aria-expanded="false"></button>');
 nut.appendChild(el(ic("chuong",19)));
 nut.setAttribute("aria-label",n?(D("Thông báo")+", "+n+" "+D("tin chưa đọc")):D("Thông báo"));
@@ -11158,6 +11195,56 @@ nut.title=D("Thông báo");
 if(n)nut.appendChild(el('<span class="dau-chuong">'+Math.min(n,99)+"</span>"));
 nut.onclick=function(){moChuong(nut);};
 o.appendChild(nut);
+});
+}
+var QT_KHU=[
+["tong-quan","Tổng quan","moc"],
+["nguoi-hoc","Người học","nguoi"],
+["nhan-su","Nhân sự","nhomnguoi"],
+["gop-y","Góp ý","but"],
+["thong-bao","Thông báo","chuong"],
+["nhat-ky","Nhật ký","sach"],
+["huong-dan","Hướng dẫn","sao"]
+];
+var vaiTroWS=null;
+function napVaiTroWS(){
+var a=acctState();
+if(!a||!a.signed||!a.mail||!window.CLOUD||!window.CLOUD.chung){vaiTroWS="";return;}
+if(a.mail.toLowerCase()===THU_CHU_APP){
+if(vaiTroWS!=="quan_ly"){vaiTroWS="quan_ly";syncHeader();}
+return;
+}
+window.CLOUD.chung.doc("ws_nhan_su/"+a.mail.toLowerCase()).get().then(function(d){
+var moi=d.exists?((d.data()&&d.data().vai_tro)||"tho"):"";
+if(moi!==vaiTroWS){vaiTroWS=moi;syncHeader();}
+}).catch(function(){vaiTroWS="";});
+}
+function laNguoiCuaApp(){return vaiTroWS==="tho"||vaiTroWS==="quan_ly";}
+function laQuanLyApp(){return vaiTroWS==="quan_ly";}
+function ghiDanhThiep(){
+var a=acctState();
+if(!a||!a.signed||!window.CLOUD||!window.CLOUD.chung)return;
+var st=window.CLOUD.state();
+if(!st||!st.uid)return;
+window.CLOUD.chung.doc("ws_nguoidung/"+st.uid).set({
+ten:String(a.ten||"").slice(0,120),
+thu:String(a.mail||"").slice(0,160),
+anh:String(a.anh||"").slice(0,500),
+mon:String((monNay()||{}).ma||"").slice(0,20),
+ban:BAN_APP,
+lan_cuoi:Date.now()
+}).catch(function(){});
+}
+function ghiNhatKyWS(hanhDong,doiTuong,chiTiet){
+if(!window.CLOUD||!window.CLOUD.chung||!window.CLOUD.chung.datMoc)return;
+var a=acctState();
+var ma=String(Date.now())+"-"+Math.random().toString(36).slice(2,8);
+window.CLOUD.chung.datMoc("ws_nhat_ky/"+ma,{
+hanh_dong:String(hanhDong||"").slice(0,60),
+doi_tuong:String(doiTuong||"").slice(0,120),
+chi_tiet:String(chiTiet||"").slice(0,300),
+nguoi_lam:String((a&&a.mail)||"").slice(0,160)
+},["tao_luc"]).catch(function(){});
 }
 function hoiLai(tieuDe,mo,chuNut){
 var cu=document.getElementById("hop-hoi");
@@ -11181,16 +11268,82 @@ xong(dongY);
 },{once:true});
 });
 }
+function qtXuong(n){
+var o=el("<div></div>");
+for(var i=0;i<(n||2);i++)o.appendChild(el('<div class="xuong xuong-the"></div>'));
+return o;
+}
+function qtRong(dam,mo){
+var o=el('<div class="qt-rong"><b></b><span></span></div>');
+o.querySelector("b").textContent=dam;
+o.querySelector("span").textContent=mo||"";
+return o;
+}
+function qtLoi(e){
+var ma=String((e&&e.code)||e||"");
+if(ma.indexOf("permission-denied")>=0){
+return qtRong("Chưa bật được khu này",
+"Luật Firestore cho bảng này chưa được deploy, nên máy chủ từ chối lượt đọc. "+
+"Deploy firestore.rules rồi mở lại là có.");
+}
+return qtRong("Không đọc được","Firestore trả về: "+ma);
+}
+function qtBang(cot){
+var h="";
+cot.forEach(function(c){h+="<th>"+esc(D(c))+"</th>";});
+return el('<div class="qt-bang"><table><thead><tr>'+h+"</tr></thead><tbody></tbody></table></div>");
+}
+function qtDong(tb,o){
+var tr=document.createElement("tr");
+o.forEach(function(x){
+var td=document.createElement("td");
+if(x&&x.nodeType)td.appendChild(x);
+else if(x&&x.lop){td.className=x.lop;td.textContent=x.chu;}
+else td.textContent=(x==null?"—":String(x));
+tr.appendChild(td);
+});
+tb.appendChild(tr);
+return tr;
+}
+function qtLuc(v){
+if(!v)return "—";
+var d=v.toDate?v.toDate():(typeof v==="number"?new Date(v):null);
+if(!d||isNaN(d.getTime()))return "—";
+try{return d.toLocaleString("vi-VN");}catch(e){return "—";}
+}
 function renderQuanTri(){
 var back=el('<button class="back">← Lộ trình</button>');back.onclick=function(){go({n:"home"});};
 app.appendChild(back);
-app.appendChild(el('<div class="eyebrow">ADMIN · QUẢN TRỊ</div><h1 style="margin-bottom:14px">Trang quản trị</h1>'));
-if(!laChuApp()){
-app.appendChild(el('<div class="qt-rong"><b>Trang này chỉ dành cho chủ app</b>'+
-'Đăng nhập bằng đúng tài khoản Google của chủ rồi mở lại. Mở được màn này cũng không '+
-'đọc ghi được gì — luật Firestore mới là chỗ chặn.</div>'));
+app.appendChild(el('<div class="eyebrow">ADMIN · QUẢN TRỊ</div><h1 style="margin-bottom:14px">Bàn quản trị</h1>'));
+if(!laNguoiCuaApp()){
+app.appendChild(qtRong("Trang này chỉ dành cho người của app",
+vaiTroWS===null
+? "Đang hỏi máy chủ xem bạn có trong bảng nhân sự không…"
+: "Đăng nhập bằng tài khoản Google có trong bảng nhân sự rồi mở lại. Mở được màn này cũng không đọc ghi được gì — luật Firestore mới là chỗ chặn."));
 return;
 }
+var khu=(view&&view.khu)||"tong-quan";
+if(!QT_KHU.some(function(k){return k[0]===khu;}))khu="tong-quan";
+var bo=el('<div class="qt-bo"></div>');
+var nav=el('<nav class="qt-nav" aria-label="Các khu quản trị"></nav>');
+QT_KHU.forEach(function(k){
+var b=el("<button></button>");
+b.appendChild(el(ic(k[2],18)));
+b.appendChild(el("<span>"+esc(D(k[1]))+"</span>"));
+b.title=D(k[1]);
+if(k[0]===khu)b.setAttribute("aria-current","true");
+b.onclick=function(){go({n:"quantri",khu:k[0]});};
+nav.appendChild(b);
+});
+var than=el('<div class="qt-than"></div>');
+bo.appendChild(nav);bo.appendChild(than);
+app.appendChild(bo);
+({"tong-quan":khuTongQuan,"nguoi-hoc":khuNguoiHoc,"nhan-su":khuNhanSu,
+"gop-y":khuGopY,"thong-bao":khuThongBao,"nhat-ky":khuNhatKy,
+"huong-dan":khuHuongDan}[khu])(than);
+}
+function khuTongQuan(o){
+o.appendChild(el('<h2>Tổng quan</h2><div class="note">Mấy con số liếc một cái là thấy. Số người học và số góp ý đều đọc có TRẦN, nên con số kèm chữ "+" nghĩa là còn nữa ở dưới.</div>'));
 function theSo(nhan,tri,phu){
 var t=el('<div class="qt-the-so"><div class="nhan"></div><div class="tri"></div><div class="phu"></div></div>');
 t.querySelector(".nhan").textContent=nhan;
@@ -11199,125 +11352,239 @@ t.querySelector(".phu").textContent=phu;
 return t;
 }
 var so=el('<div class="qt-so"></div>');
-var theGY=theSo("Góp ý","—","đang đọc…");
-so.appendChild(theGY);
-so.appendChild(theSo("Thông báo",
-thongBaoChung&&thongBaoChung.noi?"Đang đăng":"Không có",
-thongBaoChung&&thongBaoChung.tieu?thongBaoChung.tieu:"chưa đăng gì"));
-so.appendChild(theSo("Bản đang chạy",BAN_APP,"góp ý mang số này"));
-app.appendChild(so);
-var o1=el('<div class="qt-muc"><h2>Thông báo gửi tất cả người học</h2>'+
-'<div class="note">Hiện thành một dải ở đầu trang chủ VÀ một tin trong chuông thông báo, '+
-'ai cũng thấy kể cả người chưa đăng nhập. Tắt dải hay bấm đọc trong chuông đều tính là đã đọc — '+
-'chung một sổ. Đăng nội dung mới thì nó hiện lại.</div></div>');
+var tNH=theSo(D("Người học"),"…",D("đang đọc"));
+var tGY=theSo(D("Góp ý"),"…",D("đang đọc"));
+var tNS=theSo(D("Nhân sự"),"…",D("đang đọc"));
+so.appendChild(tNH);so.appendChild(tGY);so.appendChild(tNS);
+so.appendChild(theSo(D("Bản đang chạy"),BAN_APP,D("góp ý mang số này")));
+o.appendChild(so);
+if(!window.CLOUD||!window.CLOUD.chung)return;
+function dem(the,coll,truong,tran){
+window.CLOUD.chung.liet(coll,tran,truong).then(function(ds){
+the.querySelector(".tri").textContent=ds.length>=tran?(tran+"+"):String(ds.length);
+the.querySelector(".phu").textContent=ds.length>=tran?(D("chỉ đọc")+" "+tran+" "+D("mới nhất")):D("đã có");
+}).catch(function(e){
+the.querySelector(".tri").textContent="—";
+the.querySelector(".phu").textContent=String((e&&e.code)||e).indexOf("permission-denied")>=0?D("luật chưa bật"):D("không đọc được");
+});
+}
+dem(tNH,"ws_nguoidung","lan_cuoi",200);
+dem(tGY,"ws_phanhoi","luc",50);
+dem(tNS,"ws_nhan_su","them_luc",50);
+}
+function khuNguoiHoc(o){
+o.appendChild(el('<h2>Người học</h2><div class="note">Tấm danh thiếp do chính người học ghi lúc đăng nhập: tên, thư, môn đang học, bản đang chạy. '+
+'KHÔNG có một chữ nào về nội dung học — ai thuộc bao nhiêu từ vẫn nằm riêng trong tài khoản người ấy và chỉ người ấy đọc được. '+
+'Người chưa đăng nhập thì không có mặt ở đây.</div>'));
+var oTim=el('<input class="tin" placeholder="Tìm theo tên hoặc thư…" style="margin-bottom:12px">');
+var oDs=el("<div></div>");
+o.appendChild(oTim);o.appendChild(oDs);
+oDs.appendChild(qtXuong(3));
+if(!window.CLOUD||!window.CLOUD.chung)return;
+window.CLOUD.chung.liet("ws_nguoidung",200,"lan_cuoi").then(function(ds){
+function ve(){
+var q=oTim.value.trim().toLowerCase();
+var loc=q?ds.filter(function(x){
+return String(x.ten||"").toLowerCase().indexOf(q)>=0||String(x.thu||"").toLowerCase().indexOf(q)>=0;
+}):ds;
+oDs.innerHTML="";
+if(!ds.length){
+oDs.appendChild(qtRong("Chưa có ai đăng nhập",
+"Người học dùng app mà không đăng nhập thì không ghi danh thiếp — phần lớn người học đi đường đó."));
+return;
+}
+if(!loc.length){oDs.appendChild(qtRong("Không có ai khớp","Thử bớt chữ trong ô tìm.")); return;}
+var b=qtBang(["Tên","Thư","Môn","Bản","Lần cuối vào"]);
+var tb=b.querySelector("tbody");
+loc.forEach(function(x){
+qtDong(tb,[{lop:"dai",chu:x.ten||"—"},x.thu||"—",x.mon||"—",x.ban||"—",qtLuc(x.lan_cuoi)]);
+});
+oDs.appendChild(b);
+}
+ve();
+oTim.oninput=ve;
+}).catch(function(e){oDs.innerHTML="";oDs.appendChild(qtLoi(e));});
+}
+function khuNhanSu(o){
+o.appendChild(el('<h2>Nhân sự</h2><div class="note"><b>Thêm một địa chỉ thư vào đây KHÔNG tạo tài khoản:</b> người ấy tự đăng nhập bằng Google với chính địa chỉ đó. '+
+'Mật khẩu không ai ở đây chạm vào. Thợ xem được mọi khu; quản lý thì thêm bớt được người và xoá được góp ý.</div>'));
+var oDs=el("<div></div>");
+if(laQuanLyApp()){
+var f=el('<div class="qt-them"></div>');
+var iThu=el('<input class="tin" placeholder="thu@gmail.com" inputmode="email">');
+var iTen=el('<input class="tin" placeholder="Tên gọi">');
+var iVai=el('<select class="tin"><option value="tho">Thợ — chỉ xem</option><option value="quan_ly">Quản lý — thêm bớt được</option></select>');
+var bThem=el('<button class="btn sm">Thêm người</button>');
+bThem.onclick=function(){
+var thu=iThu.value.trim().toLowerCase(),ten=iTen.value.trim();
+if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(thu)){flash("Địa chỉ thư chưa đúng dạng.");return;}
+if(!ten){flash("Chưa điền tên gọi.");return;}
+bThem.disabled=true;
+var a=acctState();
+window.CLOUD.chung.datMoc("ws_nhan_su/"+thu,
+{ten:ten,vai_tro:iVai.value,ghi_chu:"",nguoi_them:(a&&a.mail)||""},["them_luc"])
+.then(function(){
+ghiNhatKyWS("them-nhan-su",thu,"vai trò "+iVai.value);
+flash("Đã thêm "+thu+".");
+go({n:"quantri",khu:"nhan-su"});
+})
+.catch(function(e){flash("Không thêm được: "+((e&&e.code)||e));})
+.then(function(){bThem.disabled=false;});
+};
+f.appendChild(iThu);f.appendChild(iTen);f.appendChild(iVai);f.appendChild(bThem);
+o.appendChild(f);
+}
+o.appendChild(oDs);
+oDs.appendChild(qtXuong(2));
+if(!window.CLOUD||!window.CLOUD.chung)return;
+window.CLOUD.chung.liet("ws_nhan_su",50,"them_luc").then(function(ds){
+oDs.innerHTML="";
+if(!ds.length){
+oDs.appendChild(qtRong("Bảng nhân sự còn trống",
+"Chủ app vẫn vào được vì địa chỉ thư của chủ chốt cứng trong luật — đó là đường vào cuối cùng, không ai xoá mất được."));
+return;
+}
+var b=qtBang(["Thư","Tên","Vai trò","Người thêm","Lúc thêm",""]);
+var tb=b.querySelector("tbody");
+ds.forEach(function(x){
+var oNut=null;
+if(laQuanLyApp()&&String(x.id||"").toLowerCase()!==THU_CHU_APP){
+oNut=el('<button class="btn sm nguy">Bớt</button>');
+oNut.onclick=function(){
+hoiLai("Bớt người này?","Người ấy mất quyền vào bàn quản trị NGAY. Tài khoản Google của họ không bị đụng tới.","Bớt")
+.then(function(dongY){
+if(!dongY)return;
+window.CLOUD.chung.doc("ws_nhan_su/"+x.id).del()
+.then(function(){
+ghiNhatKyWS("bot-nhan-su",x.id,"");
+go({n:"quantri",khu:"nhan-su"});
+})
+.catch(function(e){flash("Không bớt được: "+((e&&e.code)||e));});
+});
+};
+}
+qtDong(tb,[x.id||"—",x.ten||"—",x.vai_tro==="quan_ly"?D("Quản lý"):D("Thợ"),
+x.nguoi_them||"—",qtLuc(x.them_luc),oNut]);
+});
+oDs.appendChild(b);
+}).catch(function(e){oDs.innerHTML="";oDs.appendChild(qtLoi(e));});
+}
+function khuGopY(o){
+o.appendChild(el('<h2>Góp ý của người học</h2><div class="note">Luật Firestore cho người đã đăng nhập GỬI, nhưng không cho ai đọc hay sửa ngoài người của app — kể cả chính người gửi. Chỉ quản lý xoá được.</div>'));
+var oDs=el("<div></div>");
+o.appendChild(oDs);
+oDs.appendChild(qtXuong(2));
+if(!window.CLOUD||!window.CLOUD.chung)return;
+window.CLOUD.chung.liet("ws_phanhoi",50).then(function(ds){
+oDs.innerHTML="";
+if(!ds.length){
+oDs.appendChild(qtRong("Chưa có góp ý nào",
+"Hộp góp ý nằm trong màn Cài đặt và chỉ hiện với người đã đăng nhập thật — tài khoản khách không gửi được."));
+return;
+}
+var b=qtBang(["Nội dung","Môn","Bản","Lúc","Tài khoản",""]);
+var tb=b.querySelector("tbody");
+ds.forEach(function(g){
+var oNut=null;
+if(laQuanLyApp()){
+oNut=el('<button class="btn sm nguy">Xoá</button>');
+oNut.onclick=function(){
+hoiLai("Xoá góp ý này?","Xoá hẳn, không lấy lại được. Lời người học viết thì không dựng lại được.","Xoá")
+.then(function(dongY){
+if(!dongY)return;
+window.CLOUD.chung.doc("ws_phanhoi/"+g.id).del()
+.then(function(){
+ghiNhatKyWS("xoa-gop-y",g.id,String(g.noi||"").slice(0,120));
+go({n:"quantri",khu:"gop-y"});
+})
+.catch(function(e){flash("Không xoá được: "+((e&&e.code)||e));});
+});
+};
+}
+qtDong(tb,[{lop:"dai",chu:g.noi||"(trống)"},g.mon||"—",g.ban||"—",
+qtLuc(g.luc),String(g.uid||"—").slice(0,8),oNut]);
+});
+oDs.appendChild(b);
+}).catch(function(e){oDs.innerHTML="";oDs.appendChild(qtLoi(e));});
+}
+function khuThongBao(o){
+o.appendChild(el('<h2>Thông báo gửi tất cả người học</h2><div class="note">Hiện thành một dải ở đầu trang chủ VÀ một tin trong chuông, ai cũng thấy kể cả người chưa đăng nhập. '+
+'Tắt dải hay bấm đọc trong chuông đều tính là đã đọc — chung một sổ. Đăng nội dung mới thì nó hiện lại.</div>'));
+if(!laQuanLyApp()){
+o.appendChild(qtRong("Chỉ quản lý đăng được thông báo",
+"Tin này hiện ra trước mặt mọi người học, nên nó nằm ở bậc quản lý."));
+return;
+}
 var iTieu=el('<input class="tin" placeholder="Tiêu đề, ví dụ: Bản mới có phần luyện thi" maxlength="120">');
 var iNoi=el('<textarea class="tin" style="min-height:84px;margin-top:9px" placeholder="Nội dung thông báo…" maxlength="1000"></textarea>');
 if(thongBaoChung){iTieu.value=thongBaoChung.tieu||"";iNoi.value=thongBaoChung.noi||"";}
-o1.appendChild(iTieu);o1.appendChild(iNoi);
-var h1=el('<div class="qt-hang"></div>');
+o.appendChild(iTieu);o.appendChild(iNoi);
+var h=el('<div class="qt-hang"></div>');
 var bDang=el('<button class="btn sm">Đăng</button>');
-var bXoa=el('<button class="btn sm nguy">Gỡ thông báo</button>');
+var bGo=el('<button class="btn sm nguy">Gỡ thông báo</button>');
 bDang.onclick=function(){
 if(!window.CLOUD||!window.CLOUD.chung)return;
 bDang.disabled=true;
 window.CLOUD.chung.doc("ws_thongbao/hien")
 .set({tieu:iTieu.value.trim(),noi:iNoi.value.trim(),luc:Date.now()})
 .then(function(){
-thongBaoChung={tieu:iTieu.value.trim(),noi:iNoi.value.trim()};
-flash("Đã đăng thông báo.");render();
+thongBaoChung={tieu:iTieu.value.trim(),noi:iNoi.value.trim(),luc:Date.now()};
+ghiNhatKyWS("dang-thong-bao","ws_thongbao/hien",iTieu.value.trim());
+flash("Đã đăng thông báo.");go({n:"quantri",khu:"thong-bao"});
 })
-.catch(function(e){flash("Không đăng được: "+(e&&e.code||e));})
+.catch(function(e){flash("Không đăng được: "+((e&&e.code)||e));})
 .then(function(){bDang.disabled=false;});
 };
-bXoa.onclick=function(){
+bGo.onclick=function(){
 if(!window.CLOUD||!window.CLOUD.chung)return;
 hoiLai("Gỡ thông báo?","Dải thông báo sẽ biến khỏi trang chủ của tất cả người học ngay lập tức.","Gỡ")
 .then(function(dongY){
 if(!dongY)return;
 window.CLOUD.chung.doc("ws_thongbao/hien").set({tieu:"",noi:"",luc:Date.now()})
-.then(function(){thongBaoChung=null;iTieu.value="";iNoi.value="";flash("Đã gỡ thông báo.");render();})
-.catch(function(e){flash("Không gỡ được: "+(e&&e.code||e));});
+.then(function(){
+thongBaoChung=null;
+ghiNhatKyWS("go-thong-bao","ws_thongbao/hien","");
+flash("Đã gỡ thông báo.");go({n:"quantri",khu:"thong-bao"});
+})
+.catch(function(e){flash("Không gỡ được: "+((e&&e.code)||e));});
 });
 };
-h1.appendChild(bDang);h1.appendChild(bXoa);o1.appendChild(h1);
-app.appendChild(o1);
-var o2=el('<div class="qt-muc"><h2>Góp ý của người học</h2>'+
-'<div class="note">Chỉ chủ app đọc được. Luật Firestore cho người đã đăng nhập GỬI, '+
-'nhưng không cho ai đọc, sửa hay xoá ngoài chủ — kể cả chính người gửi.</div></div>');
-var oGy=el('<div></div>');
-oGy.appendChild(el('<div class="xuong xuong-the"></div>'));
-oGy.appendChild(el('<div class="xuong xuong-the"></div>'));
-o2.appendChild(oGy);app.appendChild(o2);
-if(window.CLOUD&&window.CLOUD.chung){
-window.CLOUD.chung.liet("ws_phanhoi",50).then(function(ds){
-oGy.innerHTML="";
-theGY.querySelector(".tri").textContent=ds.length>=50?"50+":String(ds.length);
-theGY.querySelector(".phu").textContent=ds.length>=50?"chỉ đọc 50 mới nhất":"đã nhận";
+h.appendChild(bDang);h.appendChild(bGo);o.appendChild(h);
+}
+function khuNhatKy(o){
+o.appendChild(el('<h2>Nhật ký thao tác</h2><div class="note">Ai làm gì trong bàn này. Ghi được nhưng KHÔNG ai sửa được — một cuốn nhật ký sửa được thì nó không còn là nhật ký. Mốc giờ là giờ của MÁY CHỦ, không phải giờ máy người bấm.</div>'));
+var oDs=el("<div></div>");
+o.appendChild(oDs);
+oDs.appendChild(qtXuong(2));
+if(!window.CLOUD||!window.CLOUD.chung)return;
+window.CLOUD.chung.liet("ws_nhat_ky",100,"tao_luc").then(function(ds){
+oDs.innerHTML="";
 if(!ds.length){
-oGy.appendChild(el('<div class="qt-rong"><b>Chưa có góp ý nào</b>'+
-'Hộp góp ý nằm trong màn Cài đặt và chỉ hiện với người đã đăng nhập thật — '+
-'tài khoản khách không gửi được.</div>'));
+oDs.appendChild(qtRong("Nhật ký còn trống","Đăng một thông báo hay thêm một người là có dòng đầu tiên."));
 return;
 }
-var bang=el('<div class="qt-bang"><table><thead><tr>'+
-'<th>Nội dung</th><th>Môn</th><th>Bản</th><th>Lúc</th><th>Tài khoản</th><th></th>'+
-'</tr></thead><tbody></tbody></table></div>');
-var tb=bang.querySelector("tbody");
-ds.forEach(function(g){
-var tr=document.createElement("tr");
-function o(chu,lop){
-var td=document.createElement("td");
-if(lop)td.className=lop;
-td.textContent=chu;
-tr.appendChild(td);
-return td;
+var b=qtBang(["Lúc","Người làm","Việc","Đối tượng","Chi tiết"]);
+var tb=b.querySelector("tbody");
+ds.forEach(function(x){
+qtDong(tb,[qtLuc(x.tao_luc),x.nguoi_lam||"—",x.hanh_dong||"—",x.doi_tuong||"—",
+{lop:"dai",chu:x.chi_tiet||"—"}]);
+});
+oDs.appendChild(b);
+}).catch(function(e){oDs.innerHTML="";oDs.appendChild(qtLoi(e));});
 }
-o(g.noi||"(trống)","dai");
-o(g.mon||"—");
-o(g.ban||"—");
-var luc=g.luc&&g.luc.toDate?g.luc.toDate():null;
-o(luc?luc.toLocaleString("vi-VN"):"—");
-o(String(g.uid||"—").slice(0,8));
-var tdN=document.createElement("td");
-var nx=el('<button class="btn sm nguy">Xoá</button>');
-nx.onclick=function(){
-hoiLai("Xoá góp ý này?","Xoá hẳn, không lấy lại được. Lời người học viết thì không dựng lại được.","Xoá")
-.then(function(dongY){
-if(!dongY)return;
-window.CLOUD.chung.doc("ws_phanhoi/"+g.id).del()
-.then(function(){
-tr.remove();
-if(!tb.children.length)render();
-})
-.catch(function(e){flash("Không xoá được: "+(e&&e.code||e));});
-});
-};
-tdN.appendChild(nx);tr.appendChild(tdN);
-tb.appendChild(tr);
-});
-oGy.appendChild(bang);
-}).catch(function(e){
-oGy.innerHTML="";
-theGY.querySelector(".tri").textContent="—";
-theGY.querySelector(".phu").textContent="không đọc được";
-var r=el('<div class="qt-rong"><b>Không đọc được hộp góp ý</b><span></span></div>');
-r.querySelector("span").textContent="Firestore trả về: "+String(e&&e.code||e);
-oGy.appendChild(r);
-});
-}
-var o3=el('<div class="qt-muc"><h2>Hướng dẫn</h2><ul class="qt-hd">'+
-'<li><b>Thông báo</b> tối đa 120 ký tự tiêu đề và 1000 ký tự nội dung. Luật máy chủ chặn, '+
-'gõ dài hơn là không đăng được chứ không phải bị cắt bớt. Người học thấy nó ở hai chỗ: '+
-'dải đầu trang chủ và chuông thông báo, dùng chung một sổ đã-đọc.</li>'+
-'<li><b>Góp ý</b> chỉ người đã đăng nhập bằng thư đã xác minh mới gửi được; tài khoản khách thì không. '+
-'Gửi rồi thì không ai sửa được, kể cả chủ app — chỉ xoá được.</li>'+
-'<li><b>Chỉ đọc 50 góp ý mới nhất.</b> Con số trên thẻ hiện “50+” là còn nữa ở dưới.</li>'+
-'<li><b>Xoá là xoá hẳn</b>, không có thùng rác và không lùi được.</li>'+
-'<li><b>Màn này chỉ là cái điều khiển.</b> Thứ thật sự chặn người lạ là <b>firestore.rules</b> — '+
-'địa chỉ thư của chủ chốt cứng ở đó. Ai sửa mã trong trình duyệt thì mở được màn này, '+
-'nhưng đọc ghi vẫn bị Firestore chặn.</li>'+
-'</ul></div>');
-app.appendChild(o3);
+function khuHuongDan(o){
+o.appendChild(el('<h2>Hướng dẫn</h2>'+
+'<div class="note">Để NGAY TRONG bàn làm việc chứ không phải một tệp ghi chú ở đâu đó: tệp rời thì lạc, mà lạc rồi không ai biết bản nào mới. Sửa chức năng nào thì sửa luôn mục này.</div>'+
+'<ul class="qt-hd">'+
+'<li><b>Nhân sự.</b> Thêm một địa chỉ thư vào đây KHÔNG tạo tài khoản: người ấy tự đăng nhập bằng Google với chính địa chỉ đó. Mật khẩu không ai ở đây chạm vào. '+
+'<b>Thợ</b> xem được mọi khu; <b>quản lý</b> thêm bớt được người, đăng được thông báo, xoá được góp ý.</li>'+
+'<li><b>Địa chỉ thư của chủ app chốt cứng trong luật</b> và không bớt được từ trong đây. Đó là đường vào cuối cùng: lỡ bảng nhân sự bị xoá sạch thì vẫn còn một người vào được.</li>'+
+'<li><b>Người học</b> chỉ có tên và thư, do chính người ấy ghi lúc đăng nhập. Tiến độ học KHÔNG nằm ở đây và bàn này không đọc được — nó nằm riêng trong tài khoản từng người.</li>'+
+'<li><b>Thông báo</b> tối đa 120 ký tự tiêu đề và 1000 ký tự nội dung. Luật máy chủ chặn, gõ dài hơn là không đăng được chứ không phải bị cắt bớt.</li>'+
+'<li><b>Góp ý</b> chỉ người đã đăng nhập bằng thư đã xác minh mới gửi được. Gửi rồi thì không ai sửa được, kể cả chủ app — chỉ xoá được. Chỉ đọc 50 cái mới nhất.</li>'+
+'<li><b>Xoá là xoá hẳn</b>, không có thùng rác và không lùi được. Mọi lần xoá đều để lại một dòng trong Nhật ký.</li>'+
+'<li><b>Màn này chỉ là cái điều khiển.</b> Thứ thật sự chặn người lạ là <b>firestore.rules</b>. Ai sửa mã trong trình duyệt thì mở được màn này, nhưng đọc ghi vẫn bị Firestore chặn.</li>'+
+'</ul>'));
 }
 function boNoi(){return monNay().noi||null;}
 function mocNoi(id){
@@ -12532,6 +12799,9 @@ syncHeader();
 initCloud();render();
 var a=acctState();
 if(a&&a.signed)veDangNhapXong();
+vaiTroWS=null;
+napVaiTroWS();
+ghiDanhThiep();
 };
 window.CLOUD_FLASH=function(m){flash(String(m||""));};
 window.CLOUD_LOI=function(m){
@@ -12696,8 +12966,14 @@ luc: serverTimestamp()
 });
 return ref.id;
 },
-async liet(coll, n) {
-const q = query(collection(fs, coll), orderBy("luc", "desc"), limit(n || 50));
+async datMoc(path, value, cacMoc) {
+const parts = String(path).split("/").filter(Boolean);
+const obj = JSON.parse(JSON.stringify(value));
+(cacMoc || []).forEach(k => { obj[k] = serverTimestamp(); });
+await setDoc(doc(fs, ...parts), obj);
+},
+async liet(coll, n, truong) {
+const q = query(collection(fs, coll), orderBy(truong || "luc", "desc"), limit(n || 50));
 const snap = await getDocs(q);
 const ra = [];
 snap.forEach(d => ra.push({ id: d.id, ...d.data() }));
