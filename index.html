@@ -2,7 +2,7 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://apis.google.com 'sha256-ahWu56gxNiBDTRXw1Tg4WnyBQTzWZNYRkiNQ/b7+zXA=' 'sha256-vgZbjmW3wQDp2XStwOzPZR48CxDchbX3l5MOje7bikU=' 'sha256-k9Er7wyb7Bru7stv9kng/yPwC944u4DYZnQnJaFveMQ=' 'sha256-Bq49RA4GDKmPUw2Nq+HYW//HHv2+jOT++R36qZVYB1I=' 'sha256-0DwxjqKHu+giatjcSBgh6I+o/H6UXGTfCpQ5+pu3fv4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.googleusercontent.com; font-src 'self' data:; connect-src 'self' https://*.googleapis.com https://www.gstatic.com; worker-src 'self'; manifest-src 'self'; media-src 'self' data: blob:; frame-src 'self' https://winspeak.web.app https://accounts.google.com https://apis.google.com; base-uri 'none'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://apis.google.com 'sha256-ahWu56gxNiBDTRXw1Tg4WnyBQTzWZNYRkiNQ/b7+zXA=' 'sha256-vgZbjmW3wQDp2XStwOzPZR48CxDchbX3l5MOje7bikU=' 'sha256-0S2NgedddP8l9UkgNlc1GzPoyaYJWZrt16LIBZZf4/Y=' 'sha256-Bq49RA4GDKmPUw2Nq+HYW//HHv2+jOT++R36qZVYB1I=' 'sha256-0DwxjqKHu+giatjcSBgh6I+o/H6UXGTfCpQ5+pu3fv4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.googleusercontent.com; font-src 'self' data:; connect-src 'self' https://*.googleapis.com https://www.gstatic.com; worker-src 'self'; manifest-src 'self'; media-src 'self' data: blob:; frame-src 'self' https://winspeak.web.app https://accounts.google.com https://apis.google.com; base-uri 'none'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#3D5CE0">
 <meta name="referrer" content="no-referrer">
@@ -368,11 +368,23 @@ line-height:1.3;display:flex;align-items:center;gap:9px;flex-wrap:wrap}
 .gr-card .d{font-size:15px;line-height:1.65;margin-top:7px}
 .gr-sao{flex:none;font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
 padding:4px 9px;border-radius:var(--r-pill);background:var(--accent-soft);color:var(--accent)}
-.gr-ct{margin-top:11px;padding:11px 13px;border-radius:var(--r-sm);background:var(--sunken);
-border-left:3px solid var(--deep);display:grid;gap:6px}
+.gr-ct{margin-top:11px;padding:9px 13px 10px;border-radius:var(--r-sm);background:var(--surface);
+box-shadow:inset 0 0 0 1px var(--line-soft);border-left:3px solid var(--deep);display:grid;gap:0}
 .ct s,.gr-bay s,.note s{text-decoration-thickness:2px;color:var(--bad);opacity:.85}
-.gr-ct .ct{font-family:var(--f-mono);font-size:14px;line-height:1.5;color:var(--ink);overflow-wrap:anywhere;white-space:pre-wrap}
-.gr-ct .ct b{color:var(--deep);font-weight:700}
+.gr-ct .ct{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 9px;
+align-items:baseline;padding:5px 0;border-top:1px solid var(--line-soft)}
+.gr-ct .ct:first-of-type{border-top:0}
+.gr-ct .ct .k{grid-row:span 2;display:grid;place-items:center;width:21px;height:21px;
+border-radius:6px;font-family:var(--f-ui);font-size:12px;font-weight:700;line-height:1;
+background:var(--sunken);color:var(--muted)}
+.gr-ct .ct .k.co{background:var(--ok-bg);color:var(--ok)}
+.gr-ct .ct .k.khong{background:var(--bad-bg);color:var(--bad)}
+.gr-ct .ct .k.hoi{background:var(--accent-soft);color:var(--accent)}
+.gr-ct .ct .f{font-family:var(--f-mono);font-size:14px;line-height:1.55;color:var(--ink);
+white-space:pre;overflow-x:auto;scrollbar-width:thin;padding-bottom:1px}
+.gr-ct .ct .g{grid-column:2;font-size:13px;line-height:1.5;color:var(--muted)}
+.gr-ct .ct .f b{color:var(--deep);font-weight:700}
+.gr-ct .ct .g b{color:var(--ink);font-weight:600}
 .gr-ct .ct i,.gr-bay i,.kt-giai i{font-style:italic;opacity:.9}
 .gr-ct .nhan{font-size:10.5px;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:var(--muted)}
 .gr-bay{margin-top:10px;padding:10px 12px;border-radius:var(--r-sm);background:var(--bad-bg);
@@ -11197,8 +11209,25 @@ var oCt=c.querySelector(".gr-ct");
 if(oCt){
 oCt.appendChild(el('<div class="nhan">Công thức</div>'));
 m.ct.forEach(function(d){
+var dau="",than=String(d);
+var md=than.match(/^\((\+|\u2212|-|\?)\)\s*/);
+if(md){dau=md[1];than=than.slice(md[0].length);}
+var ghi="";
+var ig=than.indexOf("\u2014");
+if(ig>0){ghi=than.slice(ig+1).trim();than=than.slice(0,ig);}
 var r=el('<div class="ct"></div>');
-r.innerHTML=dam(d);
+if(dau){
+var lop=dau==="+"?"co":(dau==="?"?"hoi":"khong");
+r.appendChild(el('<span class="k '+lop+'">'+esc(dau)+"</span>"));
+}
+var f=el('<span class="f"></span>');
+f.innerHTML=dam(than.replace(/\s+$/,""));
+r.appendChild(f);
+if(ghi){
+var g=el('<span class="g"></span>');
+g.innerHTML=dam(ghi);
+r.appendChild(g);
+}
 oCt.appendChild(r);
 });
 }
