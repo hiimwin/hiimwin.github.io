@@ -2,7 +2,7 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://apis.google.com 'sha256-ahWu56gxNiBDTRXw1Tg4WnyBQTzWZNYRkiNQ/b7+zXA=' 'sha256-vgZbjmW3wQDp2XStwOzPZR48CxDchbX3l5MOje7bikU=' 'sha256-BamcSLsdwLVuby6Mfm8gxImJdd81EMT9yQhwkGBAtv4=' 'sha256-Bq49RA4GDKmPUw2Nq+HYW//HHv2+jOT++R36qZVYB1I=' 'sha256-0DwxjqKHu+giatjcSBgh6I+o/H6UXGTfCpQ5+pu3fv4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.googleusercontent.com; font-src 'self' data:; connect-src 'self' https://*.googleapis.com https://www.gstatic.com; worker-src 'self'; manifest-src 'self'; media-src 'self' data: blob:; frame-src 'self' https://winspeak.web.app https://accounts.google.com https://apis.google.com; base-uri 'none'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://apis.google.com 'sha256-ahWu56gxNiBDTRXw1Tg4WnyBQTzWZNYRkiNQ/b7+zXA=' 'sha256-vgZbjmW3wQDp2XStwOzPZR48CxDchbX3l5MOje7bikU=' 'sha256-cC0KHJseGfwc333p5hLspqcRu0TndjKe10kpPbsw6mE=' 'sha256-Bq49RA4GDKmPUw2Nq+HYW//HHv2+jOT++R36qZVYB1I=' 'sha256-0DwxjqKHu+giatjcSBgh6I+o/H6UXGTfCpQ5+pu3fv4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.googleusercontent.com; font-src 'self' data:; connect-src 'self' https://*.googleapis.com https://www.gstatic.com; worker-src 'self'; manifest-src 'self'; media-src 'self' data: blob:; frame-src 'self' https://winspeak.web.app https://accounts.google.com https://apis.google.com; base-uri 'none'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#3D5CE0">
 <meta name="referrer" content="no-referrer">
@@ -701,13 +701,50 @@ color:var(--on-accent);cursor:pointer}
 .nt-duoi .d{display:flex;align-items:center;gap:10px;background:var(--surface-2);border-radius:var(--r-sm);padding:9px 12px}
 .nt-duoi .d .t{flex:1;font-size:17px;font-weight:600}
 .nt-meo{background:var(--warn-bg);border-radius:var(--r-sm);padding:14px 16px;font-size:15px;line-height:1.65;margin-top:16px}
-.qt-canh{background:var(--warn-bg);border-radius:var(--r-sm);padding:12px 14px;font-size:13.5px;line-height:1.6;margin-bottom:14px}
-.qt-o{background:var(--surface);border-radius:var(--r);padding:15px 16px;margin-bottom:12px}
-.qt-o h3{font-family:var(--f-head);font-size:16px;margin:0 0 8px}
-.qt-gy{display:flex;flex-direction:column;gap:9px}
-.qt-gy .r{background:var(--surface-2);border-radius:var(--r-sm);padding:11px 13px}
-.qt-gy .r .m{font-size:14.5px;line-height:1.55;white-space:pre-wrap;word-break:break-word}
-.qt-gy .r .n{font-size:12px;color:var(--muted);margin-top:6px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.qt-so{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:20px}
+.qt-the-so{padding:13px 15px;border-radius:var(--r-sm);background:var(--surface);
+box-shadow:inset 0 0 0 1px var(--line)}
+.qt-the-so .nhan{color:var(--muted);font-size:12.5px;font-weight:600}
+.qt-the-so .tri{font-family:var(--f-head);font-size:25px;font-weight:700;
+letter-spacing:-.02em;line-height:1.25;margin-top:1px}
+.qt-the-so .phu{color:var(--muted);font-size:12px;margin-top:2px;
+overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.qt-muc{margin-bottom:26px}
+.qt-muc>h2{font-family:var(--f-head);font-size:18px;margin:0 0 4px}
+.qt-muc>.note{margin-top:0;margin-bottom:12px}
+.qt-hang{display:flex;gap:10px;flex-wrap:wrap;margin-top:11px}
+.qt-muc .tin{text-align:left}
+.qt-bang{width:100%;overflow-x:auto;border-radius:var(--r-sm);background:var(--surface);
+box-shadow:inset 0 0 0 1px var(--line)}
+.qt-bang table{width:100%;border-collapse:collapse;font-size:14px}
+.qt-bang th,.qt-bang td{padding:10px 13px;text-align:left;vertical-align:top;
+border-bottom:1px solid var(--line-soft);white-space:nowrap}
+.qt-bang th{font-size:11px;text-transform:uppercase;letter-spacing:.07em;
+color:var(--muted);font-weight:700;background:var(--surface-2)}
+.qt-bang tbody tr:last-child td{border-bottom:0}
+.qt-bang td.dai{white-space:pre-wrap;word-break:break-word;min-width:210px;max-width:460px;
+line-height:1.5}
+.xuong{border-radius:var(--r-sm);background:var(--line);opacity:.5;
+animation:xuongTho 1.4s ease-in-out infinite}
+.xuong+.xuong{margin-top:10px}
+.xuong-the{height:76px}
+@keyframes xuongTho{0%,100%{opacity:.3}50%{opacity:.62}}
+@media(prefers-reduced-motion:reduce){.xuong{animation:none}}
+.qt-rong{padding:28px 22px;border:1px dashed var(--line);border-radius:var(--r-sm);
+text-align:center;color:var(--muted);font-size:14px;line-height:1.6}
+.qt-rong b{display:block;color:var(--ink);font-size:15.5px;margin-bottom:5px}
+.qt-hd{margin:0;padding-left:19px;color:var(--muted);font-size:14px;line-height:1.65}
+.qt-hd li{margin-bottom:7px}
+.qt-hd b{color:var(--ink)}
+.btn.nguy{background:var(--bad-bg);color:var(--bad);box-shadow:inset 0 0 0 1px var(--bad)}
+.btn.nguy:hover:not(:disabled){box-shadow:inset 0 0 0 1px var(--bad),var(--sh-lift)}
+.hoi{border:0;padding:0;background:none;max-width:min(420px,92vw);color:var(--ink)}
+.hoi::backdrop{background:rgba(6,10,22,.52)}
+.hoi-trong{background:var(--paper);border-radius:var(--r);padding:20px 20px 18px;
+box-shadow:inset 0 0 0 1px var(--line),var(--sh-lift)}
+.hoi h3{font-family:var(--f-head);font-size:17px;margin:0 0 8px}
+.hoi p{margin:0 0 18px;color:var(--muted);font-size:14.5px;line-height:1.6}
+.hoi .hang{display:flex;gap:10px;justify-content:flex-end}
 .tb-dai{background:linear-gradient(135deg,var(--f1),var(--f2));color:var(--on-accent);
 border-radius:var(--r);padding:13px 16px;margin-bottom:14px;font-size:14.5px;line-height:1.6}
 .tb-dai b{display:block;font-family:var(--f-head);font-size:15px;margin-bottom:3px}
@@ -5953,7 +5990,7 @@ for(var k2=0;k2<t.cap.length;k2++)if(thuoc>=t.cap[k2].can)i=k2;
 return {hoc:hoc,thuoc:thuoc,tong:t.tong,capSo:i+1,cap:t.cap[i],tile:Math.max(0,Math.min(1,thuoc/t.tong))};
 }
 const LS_KEY="rus-az-v1";
-var BAN_APP="v266";
+var BAN_APP="v267";
 const INTERVALS=[0,1,2,4,8,16,32,64];
 const DAY=86400000;
 let prog={items:{},stats:{streak:0,last:"",hist:{}},settings:{unlockAll:false,translit:true,latinType:true,anh:true,soCau:12,nhe:"tu",giong:"",rate:.85,wspeed:"cham"},v:0};
@@ -10932,24 +10969,63 @@ d.remove();
 };
 app.appendChild(d);
 }
+function hoiLai(tieuDe,mo,chuNut){
+var cu=document.getElementById("hop-hoi");
+if(cu){try{cu.close();}catch(e){}cu.remove();}
+var d=el('<dialog class="hoi" id="hop-hoi"><form method="dialog" class="hoi-trong">'+
+'<h3></h3><p></p><div class="hang">'+
+'<button class="btn sm ghost" value="thoi">Thôi</button>'+
+'<button class="btn sm nguy" value="dong-y">Đồng ý</button>'+
+'</div></form></dialog>');
+d.querySelector("h3").textContent=tieuDe;
+d.querySelector("p").textContent=mo;
+d.querySelector('[value="dong-y"]').textContent=chuNut||"Đồng ý";
+document.body.appendChild(d);
+if(typeof d.showModal!=="function"){d.remove();return Promise.resolve(true);}
+d.showModal();
+return new Promise(function(xong){
+d.addEventListener("close",function(){
+var dongY=d.returnValue==="dong-y";
+d.remove();
+xong(dongY);
+},{once:true});
+});
+}
 function renderQuanTri(){
 var back=el('<button class="back">← Lộ trình</button>');back.onclick=function(){go({n:"home"});};
 app.appendChild(back);
-app.appendChild(el('<div class="eyebrow">ADMIN · QUẢN TRỊ</div><h1 style="margin-bottom:6px">Trang quản trị</h1>'));
+app.appendChild(el('<div class="eyebrow">ADMIN · QUẢN TRỊ</div><h1 style="margin-bottom:14px">Trang quản trị</h1>'));
 if(!laChuApp()){
-app.appendChild(el('<div class="qt-canh">Trang này chỉ dành cho chủ app. Đăng nhập bằng đúng tài khoản Google của chủ rồi mở lại.</div>'));
+app.appendChild(el('<div class="qt-rong"><b>Trang này chỉ dành cho chủ app</b>'+
+'Đăng nhập bằng đúng tài khoản Google của chủ rồi mở lại. Mở được màn này cũng không '+
+'đọc ghi được gì — luật Firestore mới là chỗ chặn.</div>'));
 return;
 }
-app.appendChild(el('<div class="qt-canh"><b>Nhớ:</b> màn hình này chỉ là cái điều khiển. Thứ thật sự chặn người lạ là <b>firestore.rules</b> — địa chỉ thư của chủ chốt cứng ở đó. Ai sửa mã trong trình duyệt thì mở được màn này, nhưng đọc ghi vẫn bị Firestore chặn.</div>'));
-var o1=el('<div class="qt-o"><h3>Thông báo gửi tất cả người học</h3>'+
-'<div class="note" style="margin-bottom:9px">Hiện thành một dải ở đầu trang chủ. Mỗi người tắt được dải ấy, nhưng đăng nội dung mới thì nó hiện lại.</div></div>');
-var iTieu=el('<input class="tin" placeholder="Tiêu đề, ví dụ: Bản mới có phần luyện thi">');
-var iNoi=el('<textarea class="tin" style="min-height:84px;margin-top:9px" placeholder="Nội dung thông báo…"></textarea>');
+function theSo(nhan,tri,phu){
+var t=el('<div class="qt-the-so"><div class="nhan"></div><div class="tri"></div><div class="phu"></div></div>');
+t.querySelector(".nhan").textContent=nhan;
+t.querySelector(".tri").textContent=tri;
+t.querySelector(".phu").textContent=phu;
+return t;
+}
+var so=el('<div class="qt-so"></div>');
+var theGY=theSo("Góp ý","—","đang đọc…");
+so.appendChild(theGY);
+so.appendChild(theSo("Thông báo",
+thongBaoChung&&thongBaoChung.noi?"Đang đăng":"Không có",
+thongBaoChung&&thongBaoChung.tieu?thongBaoChung.tieu:"chưa đăng gì"));
+so.appendChild(theSo("Bản đang chạy",BAN_APP,"góp ý mang số này"));
+app.appendChild(so);
+var o1=el('<div class="qt-muc"><h2>Thông báo gửi tất cả người học</h2>'+
+'<div class="note">Hiện thành một dải ở đầu trang chủ, ai cũng thấy kể cả người chưa đăng nhập. '+
+'Mỗi người tắt được dải ấy, nhưng đăng nội dung mới thì nó hiện lại.</div></div>');
+var iTieu=el('<input class="tin" placeholder="Tiêu đề, ví dụ: Bản mới có phần luyện thi" maxlength="120">');
+var iNoi=el('<textarea class="tin" style="min-height:84px;margin-top:9px" placeholder="Nội dung thông báo…" maxlength="1000"></textarea>');
 if(thongBaoChung){iTieu.value=thongBaoChung.tieu||"";iNoi.value=thongBaoChung.noi||"";}
 o1.appendChild(iTieu);o1.appendChild(iNoi);
-var h1=el('<div class="row" style="margin-top:11px"></div>');
-var bDang=el('<button class="btn">Đăng</button>');
-var bXoa=el('<button class="btn sm ghost">Gỡ thông báo</button>');
+var h1=el('<div class="qt-hang"></div>');
+var bDang=el('<button class="btn sm">Đăng</button>');
+var bXoa=el('<button class="btn sm nguy">Gỡ thông báo</button>');
 bDang.onclick=function(){
 if(!window.CLOUD||!window.CLOUD.chung)return;
 bDang.disabled=true;
@@ -10957,45 +11033,99 @@ window.CLOUD.chung.doc("ws_thongbao/hien")
 .set({tieu:iTieu.value.trim(),noi:iNoi.value.trim(),luc:Date.now()})
 .then(function(){
 thongBaoChung={tieu:iTieu.value.trim(),noi:iNoi.value.trim()};
-flash("Đã đăng thông báo.");
+flash("Đã đăng thông báo.");render();
 })
 .catch(function(e){flash("Không đăng được: "+(e&&e.code||e));})
 .then(function(){bDang.disabled=false;});
 };
 bXoa.onclick=function(){
 if(!window.CLOUD||!window.CLOUD.chung)return;
+hoiLai("Gỡ thông báo?","Dải thông báo sẽ biến khỏi trang chủ của tất cả người học ngay lập tức.","Gỡ")
+.then(function(dongY){
+if(!dongY)return;
 window.CLOUD.chung.doc("ws_thongbao/hien").set({tieu:"",noi:"",luc:Date.now()})
-.then(function(){thongBaoChung=null;iTieu.value="";iNoi.value="";flash("Đã gỡ thông báo.");})
+.then(function(){thongBaoChung=null;iTieu.value="";iNoi.value="";flash("Đã gỡ thông báo.");render();})
 .catch(function(e){flash("Không gỡ được: "+(e&&e.code||e));});
+});
 };
 h1.appendChild(bDang);h1.appendChild(bXoa);o1.appendChild(h1);
 app.appendChild(o1);
-var o2=el('<div class="qt-o"><h3>Góp ý của người học</h3>'+
-'<div class="note" style="margin-bottom:9px">Chỉ chủ app đọc được. Luật Firestore cho người đã đăng nhập GỬI, nhưng không cho ai đọc hay xoá ngoài chủ.</div></div>');
-var dsGy=el('<div class="qt-gy"><div class="note">Đang tải…</div></div>');
-o2.appendChild(dsGy);app.appendChild(o2);
+var o2=el('<div class="qt-muc"><h2>Góp ý của người học</h2>'+
+'<div class="note">Chỉ chủ app đọc được. Luật Firestore cho người đã đăng nhập GỬI, '+
+'nhưng không cho ai đọc, sửa hay xoá ngoài chủ — kể cả chính người gửi.</div></div>');
+var oGy=el('<div></div>');
+oGy.appendChild(el('<div class="xuong xuong-the"></div>'));
+oGy.appendChild(el('<div class="xuong xuong-the"></div>'));
+o2.appendChild(oGy);app.appendChild(o2);
 if(window.CLOUD&&window.CLOUD.chung){
 window.CLOUD.chung.liet("ws_phanhoi",50).then(function(ds){
-dsGy.innerHTML="";
-if(!ds.length){dsGy.appendChild(el('<div class="note">Chưa có góp ý nào.</div>'));return;}
+oGy.innerHTML="";
+theGY.querySelector(".tri").textContent=ds.length>=50?"50+":String(ds.length);
+theGY.querySelector(".phu").textContent=ds.length>=50?"chỉ đọc 50 mới nhất":"đã nhận";
+if(!ds.length){
+oGy.appendChild(el('<div class="qt-rong"><b>Chưa có góp ý nào</b>'+
+'Hộp góp ý nằm trong màn Cài đặt và chỉ hiện với người đã đăng nhập thật — '+
+'tài khoản khách không gửi được.</div>'));
+return;
+}
+var bang=el('<div class="qt-bang"><table><thead><tr>'+
+'<th>Nội dung</th><th>Môn</th><th>Bản</th><th>Lúc</th><th>Tài khoản</th><th></th>'+
+'</tr></thead><tbody></tbody></table></div>');
+var tb=bang.querySelector("tbody");
 ds.forEach(function(g){
-var r=el('<div class="r"><div class="m"></div><div class="n"><span class="t"></span>'+
-'<button class="btn sm ghost">Xoá</button></div></div>');
-r.querySelector(".m").textContent=g.noi||"(trống)";
+var tr=document.createElement("tr");
+function o(chu,lop){
+var td=document.createElement("td");
+if(lop)td.className=lop;
+td.textContent=chu;
+tr.appendChild(td);
+return td;
+}
+o(g.noi||"(trống)","dai");
+o(g.mon||"—");
+o(g.ban||"—");
 var luc=g.luc&&g.luc.toDate?g.luc.toDate():null;
-r.querySelector(".t").textContent=(luc?luc.toLocaleString("vi-VN"):"—")+" · "+(g.mon||"?")+" · uid "+String(g.uid||"?").slice(0,8);
-r.querySelector("button").onclick=function(){
+o(luc?luc.toLocaleString("vi-VN"):"—");
+o(String(g.uid||"—").slice(0,8));
+var tdN=document.createElement("td");
+var nx=el('<button class="btn sm nguy">Xoá</button>');
+nx.onclick=function(){
+hoiLai("Xoá góp ý này?","Xoá hẳn, không lấy lại được. Lời người học viết thì không dựng lại được.","Xoá")
+.then(function(dongY){
+if(!dongY)return;
 window.CLOUD.chung.doc("ws_phanhoi/"+g.id).del()
-.then(function(){r.remove();})
+.then(function(){
+tr.remove();
+if(!tb.children.length)render();
+})
 .catch(function(e){flash("Không xoá được: "+(e&&e.code||e));});
-};
-dsGy.appendChild(r);
 });
+};
+tdN.appendChild(nx);tr.appendChild(tdN);
+tb.appendChild(tr);
+});
+oGy.appendChild(bang);
 }).catch(function(e){
-dsGy.innerHTML="";
-dsGy.appendChild(el('<div class="note">Không đọc được: '+esc(String(e&&e.code||e))+'</div>'));
+oGy.innerHTML="";
+theGY.querySelector(".tri").textContent="—";
+theGY.querySelector(".phu").textContent="không đọc được";
+var r=el('<div class="qt-rong"><b>Không đọc được hộp góp ý</b><span></span></div>');
+r.querySelector("span").textContent="Firestore trả về: "+String(e&&e.code||e);
+oGy.appendChild(r);
 });
 }
+var o3=el('<div class="qt-muc"><h2>Hướng dẫn</h2><ul class="qt-hd">'+
+'<li><b>Thông báo</b> tối đa 120 ký tự tiêu đề và 1000 ký tự nội dung. Luật máy chủ chặn, '+
+'gõ dài hơn là không đăng được chứ không phải bị cắt bớt.</li>'+
+'<li><b>Góp ý</b> chỉ người đã đăng nhập bằng thư đã xác minh mới gửi được; tài khoản khách thì không. '+
+'Gửi rồi thì không ai sửa được, kể cả chủ app — chỉ xoá được.</li>'+
+'<li><b>Chỉ đọc 50 góp ý mới nhất.</b> Con số trên thẻ hiện “50+” là còn nữa ở dưới.</li>'+
+'<li><b>Xoá là xoá hẳn</b>, không có thùng rác và không lùi được.</li>'+
+'<li><b>Màn này chỉ là cái điều khiển.</b> Thứ thật sự chặn người lạ là <b>firestore.rules</b> — '+
+'địa chỉ thư của chủ chốt cứng ở đó. Ai sửa mã trong trình duyệt thì mở được màn này, '+
+'nhưng đọc ghi vẫn bị Firestore chặn.</li>'+
+'</ul></div>');
+app.appendChild(o3);
 }
 function boNoi(){return monNay().noi||null;}
 function mocNoi(id){
