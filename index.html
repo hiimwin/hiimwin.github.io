@@ -2,7 +2,7 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://apis.google.com 'sha256-ahWu56gxNiBDTRXw1Tg4WnyBQTzWZNYRkiNQ/b7+zXA=' 'sha256-vgZbjmW3wQDp2XStwOzPZR48CxDchbX3l5MOje7bikU=' 'sha256-tmCzyaw/sPd1y1tkIBhgWYy5WTdDP1P/5gOVcGxZtB8=' 'sha256-Bq49RA4GDKmPUw2Nq+HYW//HHv2+jOT++R36qZVYB1I=' 'sha256-0DwxjqKHu+giatjcSBgh6I+o/H6UXGTfCpQ5+pu3fv4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.googleusercontent.com; font-src 'self' data:; connect-src 'self' https://*.googleapis.com https://www.gstatic.com; worker-src 'self'; manifest-src 'self'; media-src 'self' data: blob:; frame-src 'self' https://winspeak.web.app https://accounts.google.com https://apis.google.com; base-uri 'none'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://apis.google.com 'sha256-ahWu56gxNiBDTRXw1Tg4WnyBQTzWZNYRkiNQ/b7+zXA=' 'sha256-vgZbjmW3wQDp2XStwOzPZR48CxDchbX3l5MOje7bikU=' 'sha256-i3vryk2MylWxMDwvzd8BIJ/FYnXeYNLVh3u/22ZYzus=' 'sha256-Bq49RA4GDKmPUw2Nq+HYW//HHv2+jOT++R36qZVYB1I=' 'sha256-0DwxjqKHu+giatjcSBgh6I+o/H6UXGTfCpQ5+pu3fv4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.googleusercontent.com; font-src 'self' data:; connect-src 'self' https://*.googleapis.com https://www.gstatic.com; worker-src 'self'; manifest-src 'self'; media-src 'self' data: blob:; frame-src 'self' https://winspeak.web.app https://accounts.google.com https://apis.google.com; base-uri 'none'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#3D5CE0">
 <meta name="referrer" content="no-referrer">
@@ -1562,6 +1562,17 @@ font-weight:600;box-shadow:inset 3px 0 0 var(--accent)}
 background:var(--sunken);border-radius:var(--r-pill);padding:1px 7px}
 .burger,.hbtn{display:none!important}
 body.menu-open .hbtn{display:none!important}
+}
+@media(min-width:820px) and (max-height:920px){
+.navdoc .trong{padding-top:13px;padding-bottom:13px}
+.navdoc .nhom{margin:12px 0 5px 10px}
+.navdoc button{min-height:35px}
+}
+@media(min-width:820px) and (max-height:760px){
+.navdoc .trong{padding-top:10px;padding-bottom:10px}
+.navdoc .nhom{margin:9px 0 4px 10px}
+.navdoc button{min-height:32px;font-size:14px}
+.navdoc .gon{min-height:34px}
 }
 body.cover-on .navdoc{display:none}
 @media(min-width:769px){
@@ -5926,6 +5937,7 @@ for(var k2=0;k2<t.cap.length;k2++)if(thuoc>=t.cap[k2].can)i=k2;
 return {hoc:hoc,thuoc:thuoc,tong:t.tong,capSo:i+1,cap:t.cap[i],tile:Math.max(0,Math.min(1,thuoc/t.tong))};
 }
 const LS_KEY="rus-az-v1";
+var BAN_APP="v264";
 const INTERVALS=[0,1,2,4,8,16,32,64];
 const DAY=86400000;
 let prog={items:{},stats:{streak:0,last:"",hist:{}},settings:{unlockAll:false,translit:true,latinType:true,anh:true,soCau:12,nhe:"tu",giong:"",rate:.85,wspeed:"cham"},v:0};
@@ -5961,6 +5973,8 @@ out.items[k]=!x?y:(!y?x:banTotHon(x,y));
 var ha=(a.stats&&a.stats.hist)||{},hb=(b.stats&&b.stats.hist)||{};
 ownKeys(ha).forEach(function(h){out.stats.hist[h]=ha[h];});
 ownKeys(hb).forEach(function(h){out.stats.hist[h]=Math.max(out.stats.hist[h]||0,hb[h]);});
+var kH=ownKeys(out.stats.hist);
+if(kH.length>120){kH.sort();kH.slice(0,kH.length-120).forEach(function(x){delete out.stats.hist[x];});}
 out.stats.last=(newer.stats&&newer.stats.last)||"";
 out.stats.streak=Math.max((a.stats&&a.stats.streak)||0,(b.stats&&b.stats.streak)||0);
 var noiA=(a.stats&&a.stats.noi)||{},noiB=(b.stats&&b.stats.noi)||{},coNoi=false;
@@ -11917,7 +11931,7 @@ app.appendChild(el('<div class="set"><div class="l"><div class="n">Đồng bộ<
 }
 if(window.CLOUD&&window.CLOUD.chung&&acctState()&&acctState().signed){
 var gy=el('<div class="set col"><div class="l" style="width:100%"><div class="n">Góp ý cho người làm app</div>'+
-'<div class="d">Thấy chỗ nào sai, thiếu, hay khó dùng thì viết vào đây. Chỉ chủ app đọc được. Gửi kèm mã tài khoản và môn đang học để còn lần ra chỗ hỏng, ngoài ra không gửi gì khác.</div></div></div>');
+'<div class="d">Thấy chỗ nào sai, thiếu, hay khó dùng thì viết vào đây. Chỉ chủ app đọc được. Gửi kèm mã tài khoản, môn đang học và số bản ('+esc(BAN_APP)+') để còn lần ra chỗ hỏng, ngoài ra không gửi gì khác.</div></div></div>');
 var oGy=el('<textarea class="tin" style="min-height:76px;margin-top:9px" placeholder="Viết góp ý ở đây…"></textarea>');
 var hGy=el('<div class="row" style="margin-top:9px"></div>');
 var bGy=el('<button class="btn sm">Gửi góp ý</button>');
@@ -11925,7 +11939,7 @@ bGy.onclick=function(){
 var noi=oGy.value.trim();
 if(!noi){flash("Chưa viết gì cả.");return;}
 bGy.disabled=true;
-window.CLOUD.chung.them("ws_phanhoi",{noi:noi,mon:monNay().ma,ban:"v170"})
+window.CLOUD.chung.them("ws_phanhoi",{noi:noi,mon:monNay().ma,ban:BAN_APP})
 .then(function(){oGy.value="";flash("Đã gửi. Cảm ơn bạn.");})
 .catch(function(e){flash("Không gửi được: "+(e&&e.code||e));})
 .then(function(){bGy.disabled=false;});
