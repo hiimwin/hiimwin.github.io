@@ -2,7 +2,7 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://apis.google.com 'sha256-ahWu56gxNiBDTRXw1Tg4WnyBQTzWZNYRkiNQ/b7+zXA=' 'sha256-vgZbjmW3wQDp2XStwOzPZR48CxDchbX3l5MOje7bikU=' 'sha256-uSzIQn3AmUR/RmoHUN9mGwjhlv1y4oIEVurhk795xg0=' 'sha256-Bq49RA4GDKmPUw2Nq+HYW//HHv2+jOT++R36qZVYB1I=' 'sha256-0DwxjqKHu+giatjcSBgh6I+o/H6UXGTfCpQ5+pu3fv4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.googleusercontent.com; font-src 'self' data:; connect-src 'self' https://*.googleapis.com https://www.gstatic.com; worker-src 'self'; manifest-src 'self'; media-src 'self' data: blob:; frame-src 'self' https://winspeak.web.app https://accounts.google.com https://apis.google.com; base-uri 'none'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://apis.google.com 'sha256-ahWu56gxNiBDTRXw1Tg4WnyBQTzWZNYRkiNQ/b7+zXA=' 'sha256-vgZbjmW3wQDp2XStwOzPZR48CxDchbX3l5MOje7bikU=' 'sha256-tmCzyaw/sPd1y1tkIBhgWYy5WTdDP1P/5gOVcGxZtB8=' 'sha256-Bq49RA4GDKmPUw2Nq+HYW//HHv2+jOT++R36qZVYB1I=' 'sha256-0DwxjqKHu+giatjcSBgh6I+o/H6UXGTfCpQ5+pu3fv4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.googleusercontent.com; font-src 'self' data:; connect-src 'self' https://*.googleapis.com https://www.gstatic.com; worker-src 'self'; manifest-src 'self'; media-src 'self' data: blob:; frame-src 'self' https://winspeak.web.app https://accounts.google.com https://apis.google.com; base-uri 'none'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#3D5CE0">
 <meta name="referrer" content="no-referrer">
@@ -1519,6 +1519,8 @@ font-weight:700;letter-spacing:-.01em;white-space:nowrap;text-overflow:ellipsis;
 .navdoc .logo .ten span{display:block;font-size:11.5px;color:var(--muted);
 white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
 .navdoc .logo:hover .ten b{color:var(--accent)}
+.navdoc .logo[aria-current="true"] .ten b{color:var(--accent)}
+.navdoc .logo[aria-current="true"] .tag{box-shadow:0 0 0 2px var(--accent-soft),0 0 0 3px var(--accent)}
 .navdoc .chan{flex:none;margin-top:6px;padding-top:6px;border-top:1px solid var(--line)}
 .navdoc .gon{display:flex;align-items:center;justify-content:flex-start;
 gap:10px;width:100%;min-height:38px;padding:0 11px;
@@ -6741,6 +6743,24 @@ function hasRu(){return !!ruV;}
 function hoiAnh(){return prog.settings.anh!==false&&monNay().coAnh!==false;}
 function coNham(){var mn=monNay();return !!(mn.nham||(mn.ma==="ru"&&CHU_GIONG_LATIN.length));}
 var view={n:"home"};
+var MAN_NHO=["home","bia","gram","hieu","hieuct","noi","noict","phatam",
+"phatamct","kythi","kythict","kythitu","browse","tiendo","set","song",
+"quantri","anhnga","mod"];
+var KHOA_MAN=LS_KEY+":man";
+function ghiManDangMo(v){
+try{
+if(v&&MAN_NHO.indexOf(v.n)>=0)sessionStorage.setItem(KHOA_MAN,JSON.stringify(v));
+else sessionStorage.removeItem(KHOA_MAN);
+}catch(e){}
+}
+function docManDangMo(){
+try{
+var t=sessionStorage.getItem(KHOA_MAN);
+if(!t)return null;
+var v=JSON.parse(t);
+return (v&&MAN_NHO.indexOf(v.n)>=0)?v:null;
+}catch(e){return null;}
+}
 var app=document.getElementById("app");
 var dangLui=false;
 function go(v){
@@ -6749,6 +6769,7 @@ dungChuoiNoi();dungChuoiNoi=null;
 try{if(window.speechSynthesis)speechSynthesis.cancel();}catch(e){}
 }
 view=v;
+ghiManDangMo(v);
 document.body.classList.remove("menu-open");
 var bg=document.getElementById("nav-burger");
 if(bg)bg.setAttribute("aria-expanded","false");
@@ -6995,9 +7016,6 @@ if(!r)return;
 doChanTrang();
 var mn=monNay();
 var nhom=[
-["",[
-["Lộ trình","moc",function(){return true;},{n:"home"},"home"]
-]],
 ["Luyện tập",[
 ["Luyện nhanh","nhip",function(){return true;},{n:"nhanh",kieu:"doc"},"nhanh"],
 ["Tập đọc","mic",coNhanDang,{n:"doc"},"doc"],
@@ -7030,6 +7048,7 @@ lg.querySelector(".tag").textContent=mn.tag||"";
 lg.querySelector(".ten b").textContent=D(mn.ten||"");
 lg.querySelector(".ten span").textContent=mn.ban3||"";
 lg.title=D(mn.ten||"")+" — về Lộ trình";
+if(view&&view.n==="home")lg.setAttribute("aria-current","true");
 lg.onclick=function(){go({n:"home"});};
 tr.appendChild(lg);
 var nutGon=el('<button class="gon">'+ic("trai",16)+"<b></b></button>");
@@ -7162,9 +7181,12 @@ return box;
 }
 function daTungDangNhap(){ try{return localStorage.getItem(LS_KEY+":signed")==="1";}catch(e){return false;} }
 function ghiDaDangNhap(v){ try{ if(v)localStorage.setItem(LS_KEY+":signed","1"); else localStorage.removeItem(LS_KEY+":signed"); }catch(e){} }
-var boQuaBiaPhien=false;
+var boQuaBiaPhien=(function(){
+try{return sessionStorage.getItem(LS_KEY+":boquabia")==="1";}catch(e){return false;}
+})();
 function daBoQuaBia(){ return boQuaBiaPhien; }
 function boQuaBia(){ boQuaBiaPhien=true;
+try{sessionStorage.setItem(LS_KEY+":boquabia","1");}catch(e){}
 try{localStorage.removeItem(LS_KEY+":skipcover");}catch(e){}
 }
 function canDangNhap(){
@@ -12141,6 +12163,13 @@ prog=normProg(loadLocal()||prog);
 dongBoMon();
 datNhanMon();
 nhanGoiTienDo();
+(function moLaiMan(){
+var v=docManDangMo();
+if(!v)return;
+if(v.n==="mod"&&!modById(v.mod))return;
+view=v;
+try{history.replaceState({v:view},"");}catch(e){}
+})();
 if(donNha()){}else{
 render();
 initCloud();
