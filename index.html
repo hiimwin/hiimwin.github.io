@@ -2,7 +2,7 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://apis.google.com 'sha256-ahWu56gxNiBDTRXw1Tg4WnyBQTzWZNYRkiNQ/b7+zXA=' 'sha256-vgZbjmW3wQDp2XStwOzPZR48CxDchbX3l5MOje7bikU=' 'sha256-8iLjh9yyMWQDFzSntDzsuEnUtVry5KIq0gQYFJbmn0M=' 'sha256-Bq49RA4GDKmPUw2Nq+HYW//HHv2+jOT++R36qZVYB1I=' 'sha256-0DwxjqKHu+giatjcSBgh6I+o/H6UXGTfCpQ5+pu3fv4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.googleusercontent.com; font-src 'self' data:; connect-src 'self' https://*.googleapis.com https://www.gstatic.com; worker-src 'self'; manifest-src 'self'; media-src 'self' data: blob:; frame-src 'self' https://winspeak.web.app https://accounts.google.com https://apis.google.com; base-uri 'none'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://apis.google.com 'sha256-ahWu56gxNiBDTRXw1Tg4WnyBQTzWZNYRkiNQ/b7+zXA=' 'sha256-vgZbjmW3wQDp2XStwOzPZR48CxDchbX3l5MOje7bikU=' 'sha256-kpwhUDDJnK/x60GSsFHKnumCZAmgqxpdqgd5F0XuXy4=' 'sha256-Bq49RA4GDKmPUw2Nq+HYW//HHv2+jOT++R36qZVYB1I=' 'sha256-0DwxjqKHu+giatjcSBgh6I+o/H6UXGTfCpQ5+pu3fv4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.googleusercontent.com; font-src 'self' data:; connect-src 'self' https://*.googleapis.com https://www.gstatic.com; worker-src 'self'; manifest-src 'self'; media-src 'self' data: blob:; frame-src 'self' https://winspeak.web.app https://accounts.google.com https://apis.google.com; base-uri 'none'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#3D5CE0">
 <meta name="referrer" content="no-referrer">
@@ -1443,12 +1443,12 @@ body.menu-open .hbtn{display:flex;animation:cvUp .22s ease both}
 .than{gap:0}
 body:not(.cover-on)>header{display:none}
 body:not(.cover-on) .than>main{padding-left:24px}
-.navdoc{display:block;flex:none;width:236px;position:sticky;top:0;
+.navdoc{display:flex;flex-direction:column;flex:none;width:236px;position:sticky;top:0;
 align-self:flex-start;height:100vh;max-height:100vh;
 padding:16px 10px 16px 16px;background:var(--surface);border-radius:0;
 -webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);
 border-right:1px solid var(--line);box-shadow:none}
-.navdoc .ds{overflow-y:auto;max-height:calc(100vh - 104px);
+.navdoc .ds{flex:1 1 auto;min-height:0;overflow-y:auto;
 scrollbar-width:thin;padding-right:2px}
 .navdoc .logo{display:flex;align-items:center;gap:10px;width:100%;
 padding:4px 6px 12px;margin-bottom:10px;border-bottom:1px solid var(--line-soft);
@@ -1462,11 +1462,12 @@ font-weight:700;letter-spacing:-.01em;white-space:nowrap;text-overflow:ellipsis;
 .navdoc .logo .ten span{display:block;font-size:11.5px;color:var(--muted);
 white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
 .navdoc .logo:hover .ten b{color:var(--accent)}
-.navdoc .gon{position:absolute;right:-13px;top:21px;z-index:3;
-display:flex;align-items:center;justify-content:center;width:26px;height:26px;
-border-radius:50%;background:var(--surface);
-box-shadow:var(--sh-lift),inset 0 0 0 1px var(--line);color:var(--muted)}
+.navdoc .gon{flex:none;display:flex;align-items:center;justify-content:flex-end;
+width:100%;height:38px;margin-top:6px;padding:0 8px;border-radius:0;
+border-top:1px solid var(--line-soft);background:none;box-shadow:none;
+color:var(--muted)}
 .navdoc .gon:hover{color:var(--ink);background:var(--surface-2)}
+body.navgon .navdoc .gon{justify-content:center;padding:0}
 .navdoc .gon svg{transition:transform .22s}
 body.navgon .navdoc{width:66px;padding-left:9px;padding-right:9px}
 body.navgon .than>main{padding-left:20px}
@@ -6901,7 +6902,6 @@ document.body.classList.toggle("navgon",gon);
 try{localStorage.setItem(LS_KEY+":navgon",gon?"1":"");}catch(e){}
 nutGon.setAttribute("aria-label",gon?"Mở rộng thanh bên":"Thu gọn thanh bên");
 };
-r.appendChild(nutGon);
 var ds=el('<div class="ds"></div>');
 r.appendChild(ds);
 nhom.forEach(function(g,gi){
@@ -6924,6 +6924,7 @@ b.onclick=function(){go(m[3]);};
 ds.appendChild(b);
 });
 });
+r.appendChild(nutGon);
 }
 function syncHeader(){
 veRail();
