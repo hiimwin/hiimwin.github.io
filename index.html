@@ -2,7 +2,7 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://apis.google.com 'sha256-ahWu56gxNiBDTRXw1Tg4WnyBQTzWZNYRkiNQ/b7+zXA=' 'sha256-vgZbjmW3wQDp2XStwOzPZR48CxDchbX3l5MOje7bikU=' 'sha256-aUdtrLlKDM+drTdZRwCxTpm4fc/GGofMr9HV1A1+ndI=' 'sha256-BqnkQFweGU4VXVY8mBk/y7KB37oy5VFMcLXv3eRNUBw=' 'sha256-0DwxjqKHu+giatjcSBgh6I+o/H6UXGTfCpQ5+pu3fv4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.googleusercontent.com; font-src 'self' data:; connect-src 'self' https://*.googleapis.com https://www.gstatic.com; worker-src 'self'; manifest-src 'self'; media-src 'self' data: blob:; frame-src 'self' https://winspeak.web.app https://accounts.google.com https://apis.google.com; base-uri 'none'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://apis.google.com 'sha256-ahWu56gxNiBDTRXw1Tg4WnyBQTzWZNYRkiNQ/b7+zXA=' 'sha256-vgZbjmW3wQDp2XStwOzPZR48CxDchbX3l5MOje7bikU=' 'sha256-Jd2BnwuLK+RJrc9HIs7M01nV52jimSGoxfAVJyhp8Xc=' 'sha256-BqnkQFweGU4VXVY8mBk/y7KB37oy5VFMcLXv3eRNUBw=' 'sha256-0DwxjqKHu+giatjcSBgh6I+o/H6UXGTfCpQ5+pu3fv4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.googleusercontent.com; font-src 'self' data:; connect-src 'self' https://*.googleapis.com https://www.gstatic.com; worker-src 'self'; manifest-src 'self'; media-src 'self' data: blob:; frame-src 'self' https://winspeak.web.app https://accounts.google.com https://apis.google.com; base-uri 'none'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#3D5CE0">
 <meta name="referrer" content="no-referrer">
@@ -1191,7 +1191,7 @@ background:linear-gradient(#E0A52E,#C9811C)}
 @media(max-width:420px){.glyph{font-size:56px}.q .big{font-size:37px}.q .big.hw{font-size:52px}.word{font-size:31px}
 h1{font-size:26px}.score{width:134px;height:134px}.score span{font-size:35px}.wink{font-size:54px}.pad .ghost{font-size:58px;gap:20px}}
 body{background-color:var(--nen-day);
-background-image:linear-gradient(to bottom,var(--paper) 0,var(--paper) 72%,var(--nen-day) 100%);
+background-image:linear-gradient(to bottom,var(--paper) 0,var(--paper) 78%,var(--nen-day) 92%);
 background-attachment:fixed;background-repeat:no-repeat}
 body::after{
 content:"";position:fixed;inset:-12%;z-index:-2;pointer-events:none;
@@ -1208,6 +1208,16 @@ animation:mesh 46s ease-in-out infinite alternate;
 }
 @supports (height:100lvh){
 body::after{top:-12lvh;bottom:-16lvh}
+}
+@media(max-width:899px){
+body::after{
+-webkit-mask-image:linear-gradient(to bottom,#000 0,#000 70%,transparent 81%);
+mask-image:linear-gradient(to bottom,#000 0,#000 70%,transparent 81%);
+}
+.floaty{
+-webkit-mask-image:linear-gradient(to bottom,#000 0,#000 78%,transparent 92%);
+mask-image:linear-gradient(to bottom,#000 0,#000 78%,transparent 92%);
+}
 }
 @keyframes mesh{
 0%{transform:translate3d(0,0,0) scale(1)}
@@ -6056,7 +6066,7 @@ for(var k2=0;k2<t.cap.length;k2++)if(thuoc>=t.cap[k2].can)i=k2;
 return {hoc:hoc,thuoc:thuoc,tong:t.tong,capSo:i+1,cap:t.cap[i],tile:Math.max(0,Math.min(1,thuoc/t.tong))};
 }
 const LS_KEY="rus-az-v1";
-var BAN_APP="v271";
+var BAN_APP="v272";
 const INTERVALS=[0,1,2,4,8,16,32,64];
 const DAY=86400000;
 let prog={items:{},stats:{streak:0,last:"",hist:{}},settings:{unlockAll:false,translit:true,latinType:true,anh:true,soCau:12,nhe:"tu",giong:"",rate:.85,wspeed:"cham"},v:0};
