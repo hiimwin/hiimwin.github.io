@@ -2,7 +2,7 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://apis.google.com 'sha256-ahWu56gxNiBDTRXw1Tg4WnyBQTzWZNYRkiNQ/b7+zXA=' 'sha256-vgZbjmW3wQDp2XStwOzPZR48CxDchbX3l5MOje7bikU=' 'sha256-GGUTtfLuF0bb7L8FIfrPz8oqEhRxLfQzozlOtTJQclc=' 'sha256-Bq49RA4GDKmPUw2Nq+HYW//HHv2+jOT++R36qZVYB1I=' 'sha256-0DwxjqKHu+giatjcSBgh6I+o/H6UXGTfCpQ5+pu3fv4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.googleusercontent.com; font-src 'self' data:; connect-src 'self' https://*.googleapis.com https://www.gstatic.com; worker-src 'self'; manifest-src 'self'; media-src 'self' data: blob:; frame-src 'self' https://winspeak.web.app https://accounts.google.com https://apis.google.com; base-uri 'none'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://apis.google.com 'sha256-ahWu56gxNiBDTRXw1Tg4WnyBQTzWZNYRkiNQ/b7+zXA=' 'sha256-vgZbjmW3wQDp2XStwOzPZR48CxDchbX3l5MOje7bikU=' 'sha256-jLT1BpQLF2wuSrlxy9y4B9Uu6ngkH1jPNSLS4/cJqfQ=' 'sha256-Bq49RA4GDKmPUw2Nq+HYW//HHv2+jOT++R36qZVYB1I=' 'sha256-0DwxjqKHu+giatjcSBgh6I+o/H6UXGTfCpQ5+pu3fv4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.googleusercontent.com; font-src 'self' data:; connect-src 'self' https://*.googleapis.com https://www.gstatic.com; worker-src 'self'; manifest-src 'self'; media-src 'self' data: blob:; frame-src 'self' https://winspeak.web.app https://accounts.google.com https://apis.google.com; base-uri 'none'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#3D5CE0">
 <meta name="referrer" content="no-referrer">
@@ -1530,17 +1530,10 @@ font-weight:600;font-size:14.5px;line-height:1.2;transition:transform .12s,box-s
       <button class="icb tip" id="nav-acct" data-tip="Tài khoản" aria-label="Tài khoản" hidden></button>
       <button class="icb tip" id="nav-out" data-tip="Đăng xuất" aria-label="Đăng xuất" hidden><i data-ic="ra"></i><b>Đăng xuất</b></button>
       <button class="icb tip napcap" id="nav-cap" data-tip="Tiến độ" aria-label="Tiến độ"></button>
-      <button class="icb tip" id="nav-song" data-tip="Bài hát bảng chữ cái" aria-label="Bài hát bảng chữ cái"><i data-ic="nhac"></i><b>Bài hát</b></button>
       <button class="icb tip" id="nav-bia" data-tip="Trang giới thiệu" aria-label="Trang giới thiệu"><i data-ic="sao"></i><b>Giới thiệu</b></button>
-      <button class="icb tip" id="nav-gram" data-tip="Ngữ pháp" aria-label="Ngữ pháp"><i data-ic="sach"></i><b>Ngữ pháp</b></button>
-      <button class="icb tip" id="nav-hieu" data-tip="Hiểu bản chất" aria-label="Hiểu bản chất"><i data-ic="choi"></i><b>Hiểu bản chất</b></button>
-      <button class="icb tip" id="nav-noi" data-tip="Luyện nói" aria-label="Luyện nói theo tình huống"><i data-ic="mic"></i><b>Luyện nói</b></button>
-      <button class="icb tip" id="nav-phatam" data-tip="Luyện phát âm" aria-label="Luyện phát âm"><i data-ic="nhip"></i><b>Phát âm</b></button>
-      <button class="icb tip" id="nav-kythi" data-tip="Luyện thi" aria-label="Luyện thi TOEIC và IELTS"><i data-ic="moc"></i><b>Luyện thi</b></button>
       <button class="icb tip" id="nav-quantri" data-tip="Quản trị" aria-label="Trang quản trị"><i data-ic="khoa"></i><b>Quản trị</b></button>
       <button class="icb tip" id="nav-browse" data-tip="Tra cứu" aria-label="Tra cứu"><i data-ic="tim"></i><b>Tra cứu</b></button>
       <button class="icb tip" id="nav-set" data-tip="Cài đặt" aria-label="Cài đặt"><i data-ic="caidat"></i><b>Cài đặt</b></button>
-      <button class="icb tip" id="nav-theme" data-tip="Đổi nền sáng / tối" aria-label="Đổi nền sáng tối"><i data-ic="sangtoi"></i><b>Sáng / tối</b></button>
     </div>
   </div>
 </header>
@@ -6819,17 +6812,9 @@ if(chuoi)nc.appendChild(el('<b class="chuoi">'+chuoi+'</b>'));
 nc.setAttribute("data-tip","Cấp "+cc.so+" · "+cc.cap.ten+(chuoi?" · chuỗi "+chuoi+" ngày":""));
 nc.onclick=function(){go({n:"tiendo"});};
 }
-var nh=document.getElementById("nav-hieu");
-if(nh)nh.hidden=!monNay().hieu;
-var nn=document.getElementById("nav-noi");
-if(nn)nn.hidden=!monNay().noi;
-var nk=document.getElementById("nav-kythi");
-if(nk)nk.hidden=!monNay().kythi;
-var np=document.getElementById("nav-phatam");
-if(np)np.hidden=!monNay().phatam;
 var nq=document.getElementById("nav-quantri");
 if(nq)nq.hidden=!laChuApp();
-["song","gram","hieu","noi","kythi","phatam","quantri","browse","set","tiendo"].forEach(function(n){
+["quantri","browse","set","tiendo"].forEach(function(n){
 var x=document.getElementById("nav-"+(n==="tiendo"?"cap":n));
 if(x)x.setAttribute("aria-current",view.n===n?"true":"false");
 });
@@ -7395,13 +7380,6 @@ gpbtn.onclick=function(){go({n:"gram"});};
 gprow.querySelector(".act").appendChild(gpbtn);
 hangHoc.appendChild(gprow);
 }
-var trow=el('<div class="set"><div class="l"><div class="n">Tra cứu</div>'+
-'<div class="d">Tìm trong cả kho từ của môn. Gõ kiểu gì cũng ra: chữ '+esc(tenmon())+', phiên âm không dấu, hay nghĩa tiếng Việt.</div></div>'+
-'<div class="act"></div></div>');
-var tbtn=el('<button class="btn sm ghost">'+ic("tim",18)+'<span>Tra</span></button>');
-tbtn.onclick=function(){go({n:"browse"});};
-trow.querySelector(".act").appendChild(tbtn);
-hangHoc.appendChild(trow);
 var soCho=tuChoKhong().length;
 if(soCho>=10){
 var arow=el('<div class="set"><div class="l"><div class="n">Từ cho không</div>'+
@@ -11649,19 +11627,10 @@ x.innerHTML=ic(x.getAttribute("data-ic"),19);
 });
 document.getElementById("nav-home").onclick=function(){go({n:"home"});};
 document.getElementById("nav-acct").onclick=function(){go({n:"set"});};
-document.getElementById("nav-song").onclick=function(){go({n:"song"});};
 document.getElementById("nav-bia").onclick=function(){go({n:"bia"});};
-document.getElementById("nav-gram").onclick=function(){go({n:"gram"});};
-document.getElementById("nav-hieu").onclick=function(){go({n:"hieu"});};
-document.getElementById("nav-noi").onclick=function(){go({n:"noi"});};
-document.getElementById("nav-kythi").onclick=function(){go({n:"kythi"});};
-document.getElementById("nav-phatam").onclick=function(){go({n:"phatam"});};
 document.getElementById("nav-quantri").onclick=function(){go({n:"quantri"});};
 document.getElementById("nav-browse").onclick=function(){go({n:"browse"});};
 document.getElementById("nav-set").onclick=function(){go({n:"set"});};
-document.getElementById("nav-theme").onclick=function(){
-datNen(laNenToi()?"light":"dark");
-};
 try{var th=localStorage.getItem(LS_KEY+":theme");if(th)document.documentElement.setAttribute("data-theme",th);}catch(e){}
 datMauMon();
 try{
