@@ -2,7 +2,7 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://apis.google.com 'sha256-ahWu56gxNiBDTRXw1Tg4WnyBQTzWZNYRkiNQ/b7+zXA=' 'sha256-vgZbjmW3wQDp2XStwOzPZR48CxDchbX3l5MOje7bikU=' 'sha256-I0iaXCQQVCHBFOtV/gP0fm523QaF1FvNk6ILGToiINY=' 'sha256-Bq49RA4GDKmPUw2Nq+HYW//HHv2+jOT++R36qZVYB1I=' 'sha256-0DwxjqKHu+giatjcSBgh6I+o/H6UXGTfCpQ5+pu3fv4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.googleusercontent.com; font-src 'self' data:; connect-src 'self' https://*.googleapis.com https://www.gstatic.com; worker-src 'self'; manifest-src 'self'; media-src 'self' data: blob:; frame-src 'self' https://winspeak.web.app https://accounts.google.com https://apis.google.com; base-uri 'none'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://apis.google.com 'sha256-ahWu56gxNiBDTRXw1Tg4WnyBQTzWZNYRkiNQ/b7+zXA=' 'sha256-vgZbjmW3wQDp2XStwOzPZR48CxDchbX3l5MOje7bikU=' 'sha256-5RbxnzcznCQG/WJorbnt+409QuPpRU/+O26ef7secYM=' 'sha256-Bq49RA4GDKmPUw2Nq+HYW//HHv2+jOT++R36qZVYB1I=' 'sha256-0DwxjqKHu+giatjcSBgh6I+o/H6UXGTfCpQ5+pu3fv4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.googleusercontent.com; font-src 'self' data:; connect-src 'self' https://*.googleapis.com https://www.gstatic.com; worker-src 'self'; manifest-src 'self'; media-src 'self' data: blob:; frame-src 'self' https://winspeak.web.app https://accounts.google.com https://apis.google.com; base-uri 'none'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#3D5CE0">
 <meta name="referrer" content="no-referrer">
@@ -1477,7 +1477,7 @@ align-self:flex-start;height:100vh;max-height:100vh;padding:0;
 background:var(--surface);border-radius:0;
 -webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);
 border-right:1px solid var(--line);box-shadow:none}
-.navdoc .trong{height:100%;display:flex;flex-direction:column;
+.navdoc .trong{height:calc(100vh - var(--ft,0px));display:flex;flex-direction:column;
 padding:16px 10px 16px 16px}
 .navdoc .ds{flex:1 1 auto;min-height:0;overflow-y:auto;
 scrollbar-width:thin;padding-right:2px}
@@ -6889,9 +6889,16 @@ for(var i=0;i<pd.length;i++)if(pd[i]&&pd[i].displayName)return pd[i].displayName
 var m=u.email||"";
 return m?m.split("@")[0]:"";
 }
+function doChanTrang(){
+var f=document.querySelector("footer");
+if(!f)return;
+var h=f.getBoundingClientRect().height||0;
+document.documentElement.style.setProperty("--ft",Math.round(h)+"px");
+}
 function veRail(){
 var r=document.getElementById("navdoc");
 if(!r)return;
+doChanTrang();
 var mn=monNay();
 var nhom=[
 ["",[
@@ -6970,6 +6977,7 @@ ds.appendChild(b);
 });
 tr.appendChild(nutGon);
 }
+window.addEventListener("resize",doChanTrang);
 function syncHeader(){
 veRail();
 var lg=document.getElementById("nav-login");
