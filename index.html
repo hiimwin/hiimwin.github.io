@@ -2,7 +2,7 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://apis.google.com 'sha256-ahWu56gxNiBDTRXw1Tg4WnyBQTzWZNYRkiNQ/b7+zXA=' 'sha256-vgZbjmW3wQDp2XStwOzPZR48CxDchbX3l5MOje7bikU=' 'sha256-5RbxnzcznCQG/WJorbnt+409QuPpRU/+O26ef7secYM=' 'sha256-Bq49RA4GDKmPUw2Nq+HYW//HHv2+jOT++R36qZVYB1I=' 'sha256-0DwxjqKHu+giatjcSBgh6I+o/H6UXGTfCpQ5+pu3fv4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.googleusercontent.com; font-src 'self' data:; connect-src 'self' https://*.googleapis.com https://www.gstatic.com; worker-src 'self'; manifest-src 'self'; media-src 'self' data: blob:; frame-src 'self' https://winspeak.web.app https://accounts.google.com https://apis.google.com; base-uri 'none'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://apis.google.com 'sha256-ahWu56gxNiBDTRXw1Tg4WnyBQTzWZNYRkiNQ/b7+zXA=' 'sha256-vgZbjmW3wQDp2XStwOzPZR48CxDchbX3l5MOje7bikU=' 'sha256-QhZ+F8+pdfrErKXfbdqTsxRzaz9Gn645ZtAMwGl55UM=' 'sha256-Bq49RA4GDKmPUw2Nq+HYW//HHv2+jOT++R36qZVYB1I=' 'sha256-0DwxjqKHu+giatjcSBgh6I+o/H6UXGTfCpQ5+pu3fv4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.googleusercontent.com; font-src 'self' data:; connect-src 'self' https://*.googleapis.com https://www.gstatic.com; worker-src 'self'; manifest-src 'self'; media-src 'self' data: blob:; frame-src 'self' https://winspeak.web.app https://accounts.google.com https://apis.google.com; base-uri 'none'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#3D5CE0">
 <meta name="referrer" content="no-referrer">
@@ -343,6 +343,8 @@ background:conic-gradient(var(--accent) calc(var(--p)*3.6deg),var(--sunken) 0);t
 .lst{background:var(--surface);border-radius:var(--r);box-shadow:var(--sh);margin-top:14px;overflow:hidden}
 .xem-them{margin-top:12px}
 .xem-them .note{text-align:center;margin-top:0}
+.gr-bo{display:flex;flex-direction:column}
+.gr-bo>.gr-toc{order:-1}
 .gr-toc{display:flex;flex-wrap:nowrap;gap:8px;overflow-x:auto;overflow-y:hidden;
 position:sticky;top:calc(env(safe-area-inset-top,0px) + 62px);z-index:6;
 padding:9px 14px 10px;margin-bottom:6px;
@@ -354,6 +356,7 @@ mask-image:linear-gradient(90deg,transparent 0,#000 18px,#000 calc(100% - 18px),
 .gr-toc.dangkeo{cursor:grabbing;scroll-behavior:auto}
 .gr-toc::-webkit-scrollbar{display:none}
 .gr-toc button{flex:none}
+.gr-toc .toc-nhan{display:none}
 .gr-toc button[aria-current="true"]{background:var(--accent-soft);color:var(--accent);
 font-weight:600;box-shadow:inset 0 0 0 1.5px var(--accent)}
 .gr-toc button[aria-current="true"] span{opacity:.75;color:inherit}
@@ -369,20 +372,28 @@ transition:color .15s,box-shadow .15s,transform .15s;text-align:left}
 .gr-toc button:hover{color:var(--ink);box-shadow:inset 0 0 0 1px var(--accent),var(--sh);transform:translateY(-1px)}
 .gr-toc button span{opacity:.65;font-weight:500}
 @media(min-width:1200px){
+.gr-bo>.gr-toc{order:0}
 .gr-bo{display:grid;grid-template-columns:minmax(0,1fr) 252px;
 gap:0 30px;align-items:start}
 .gr-toc{position:sticky;top:16px;flex-direction:column;flex-wrap:nowrap;
-align-items:stretch;gap:3px;overflow-x:visible;overflow-y:auto;
+align-items:stretch;gap:0;overflow-x:visible;overflow-y:auto;
 max-height:calc(100vh - 32px);padding:0;margin:0;background:none;
-box-shadow:none;cursor:default;-webkit-mask-image:none;mask-image:none}
-.gr-toc button{width:100%;justify-content:flex-start;text-align:left;
-border-radius:var(--r-xs);padding:8px 11px;background:none;box-shadow:none;
-white-space:normal;line-height:1.35}
-.gr-toc button:hover{background:var(--surface-2);transform:none;box-shadow:none}
+box-shadow:none;cursor:default;-webkit-mask-image:none;mask-image:none;
+border-left:1px solid var(--line)}
+.gr-toc .toc-nhan{display:block;font-size:10.5px;font-weight:700;letter-spacing:.11em;
+text-transform:uppercase;color:var(--muted);padding:0 0 9px 13px}
+.gr-toc button{display:flex;align-items:baseline;gap:8px;width:100%;
+justify-content:flex-start;text-align:left;border-radius:0;
+padding:7px 10px 7px 13px;margin-left:-1px;background:none;box-shadow:none;
+border-left:2px solid transparent;white-space:normal;line-height:1.4;
+font-size:13.5px;transition:color .15s,border-color .15s,background .15s}
+.gr-toc button>span{flex:none;margin-left:auto;font-size:11.5px;opacity:.55}
+.gr-toc button:hover{background:var(--surface-2);color:var(--ink);
+transform:none;box-shadow:none;border-left-color:var(--line)}
 .gr-toc button[aria-current="true"]{background:var(--accent-soft);
-box-shadow:inset 2.5px 0 0 var(--accent)}
+color:var(--accent);border-left-color:var(--accent);box-shadow:none}
 .gr-than{min-width:0}
-body:not(.cover-on) .sec-head{scroll-margin-top:18px}
+body:not(.cover-on) .sec-head{scroll-margin-top:32px}
 }
 .gr-ds{display:grid;gap:10px}
 .gr-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);
@@ -1171,8 +1182,14 @@ body.hep #app{max-width:780px;margin-inline:auto}
 @media(min-width:1500px){
 body.hep #app{max-width:1280px}
 }
+@media(min-width:1100px){
+body.navgon.hep #app{max-width:1216px}
+body.navgon .than>main>.wrap{max-width:1416px}
+}
+@media(min-width:1500px){body.navgon.hep #app{max-width:1456px}}
 @media(min-width:1800px){
 body.hep #app{max-width:1480px}
+body.navgon.hep #app{max-width:1656px}
 .gr-ds{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
 body.cover-on .burger{display:none}
@@ -1493,15 +1510,17 @@ font-weight:700;letter-spacing:-.01em;white-space:nowrap;text-overflow:ellipsis;
 .navdoc .logo .ten span{display:block;font-size:11.5px;color:var(--muted);
 white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
 .navdoc .logo:hover .ten b{color:var(--accent)}
-.navdoc .gon{flex:none;display:flex;align-items:center;justify-content:flex-start;
-gap:10px;width:100%;height:40px;margin-top:6px;padding:0 11px;border-radius:0;
-border-top:1px solid var(--line);background:none;box-shadow:none;
+.navdoc .chan{flex:none;margin-top:6px;padding-top:6px;border-top:1px solid var(--line)}
+.navdoc .gon{display:flex;align-items:center;justify-content:flex-start;
+gap:10px;width:100%;min-height:38px;padding:0 11px;
+border-radius:var(--r-xs);background:none;box-shadow:none;
 color:var(--muted);font-size:14px;font-weight:500}
 .navdoc .gon .ic-svg{flex:none}
 .navdoc .gon b{font-weight:500;white-space:nowrap}
 .navdoc .gon:hover{color:var(--ink);background:var(--surface-2)}
 body.navgon .navdoc .gon{justify-content:center;padding:0;gap:0}
 body.navgon .navdoc .gon b{display:none}
+body.navgon .navdoc .chan{padding-inline:2px}
 .navdoc .gon svg{transition:transform .22s}
 body.navgon .navdoc{width:66px}
 body.navgon .navdoc .trong{padding-left:9px;padding-right:9px}
@@ -4455,6 +4474,72 @@ vd:[["three books","ba quyển sách"],["two children","hai đứa trẻ (bất 
 d:"Tiếng Việt dùng đã / đang / sẽ và bỏ được. Tiếng Anh bắt buộc đổi hình động từ: go → went → will go. Nói “Yesterday I go” là sai, không phải là nói tắt.",
 vd:[["I go to school every day.","Tôi đi học hằng ngày."],["I went to school yesterday.","Hôm qua tôi đã đi học."],["I will go tomorrow.","Mai tôi sẽ đi."]]}
 ]},
+{id:"gtl",ten:"Từ loại — nhìn đuôi là đoán được",mo:"Không phân biệt được danh từ với tính từ thì mọi phần sau đều đọc như nhau, và Part 5 của TOEIC hỏi đúng chỗ này gần như mỗi đề. Tiếng Việt không đổi hình từ, nên đây là thói quen phải dựng từ đầu.",muc:[
+{loi:1,t:"Bốn từ loại và việc của từng cái",
+d:"Mỗi từ loại làm một việc trong câu. Biết nó làm việc gì thì biết nó được đứng ở đâu.",
+ct:["**danh từ**  — ai / cái gì        → làm chủ ngữ, tân ngữ",
+"**động từ**  — làm gì             → kể hành động, mang thì",
+"**tính từ**  — như thế nào        → bổ nghĩa cho DANH TỪ",
+"**trạng từ** — ra sao, đến mức nào → bổ nghĩa cho ĐỘNG TỪ, tính từ, cả câu"],
+bay:"Tiếng Việt dùng chung một hình: “nhanh” vừa là tính từ vừa là trạng từ. Tiếng Anh tách hẳn: *a **quick** meal* (tính từ) nhưng *eat **quickly*** (trạng từ).",
+vd:[["a careful driver","một người lái xe cẩn thận — tính từ bổ nghĩa cho driver"],
+["drive carefully","lái xe cẩn thận — trạng từ bổ nghĩa cho drive"],
+["His care is clear.","Sự cẩn thận của anh ấy thấy rõ — danh từ làm chủ ngữ"]]},
+{loi:1,t:"Đuôi báo DANH TỪ",
+d:"Phần lớn danh từ trừu tượng mang một trong mấy đuôi này. Thấy đuôi là gần như chắc chắn.",
+ct:["**-tion / -sion**  — informa**tion**, deci**sion**",
+"**-ment**          — pay**ment**, manage**ment**",
+"**-ness**          — happi**ness**, dark**ness**",
+"**-ity / -ty**     — abil**ity**, safe**ty**",
+"**-ance / -ence**  — perform**ance**, differ**ence**",
+"**-er / -or / -ist / -ee** — người: work**er**, direct**or**, employ**ee**"],
+vd:[["The decision was final.","Quyết định đó là cuối cùng."],
+["Safety comes first.","An toàn là trên hết."],
+["Ask the manager.","Hỏi người quản lý."]]},
+{loi:1,t:"Đuôi báo TÍNH TỪ",
+d:"Tính từ đứng trước danh từ, hoặc đứng sau be / seem / look / become.",
+ct:["**-ous**        — fam**ous**, danger**ous**",
+"**-ful / -less** — care**ful** ↔ care**less**",
+"**-able / -ible** — comfort**able**, poss**ible**",
+"**-ive**        — effect**ive**, creat**ive**",
+"**-al / -ic**   — nation**al**, econom**ic**",
+"**-ant / -ent** — import**ant**, differ**ent**"],
+vd:[["an effective method","một cách làm hiệu quả"],
+["The room is comfortable.","Căn phòng dễ chịu."],
+["It is possible.","Chuyện đó có thể được."]]},
+{loi:1,t:"Đuôi báo TRẠNG TỪ và ĐỘNG TỪ",
+d:"Trạng từ gần như chỉ có một đuôi, nên đây là từ loại dễ nhận nhất. Động từ thì có mấy đuôi riêng.",
+ct:["trạng từ: **-ly**  — quick**ly**, careful**ly**, easi**ly**",
+"động từ: **-ise / -ize** — modern**ize**, real**ize**",
+"động từ: **-ify**       — simpl**ify**, class**ify**",
+"động từ: **-en**        — short**en**, strength**en**",
+"động từ: **-ate**       — cre**ate**, oper**ate**"],
+bay:"Có **-ly** chưa chắc là trạng từ: ~~friendly, lovely, lonely, likely, costly~~ đều là TÍNH TỪ. Chúng là danh từ + -ly, không phải tính từ + -ly.",
+vd:[["She speaks clearly.","Cô ấy nói rõ ràng."],
+["a friendly colleague","một đồng nghiệp thân thiện — tính từ, dù có -ly"],
+["We must simplify the form.","Phải làm gọn cái biểu mẫu lại."]]},
+{loi:1,t:"Không có đuôi thì nhìn CHỖ ĐỨNG",
+d:"Rất nhiều từ chẳng mang đuôi nào. Lúc ấy vị trí trong câu nói hộ: chỗ nào chỉ nhận một từ loại thì từ đứng đó phải là từ loại ấy.",
+ct:["sau **a / an / the** + (tính từ) → **danh từ**",
+"sau **be / seem / look / become** → **tính từ**",
+"đứng cạnh một động từ, nói động từ ấy ra sao → **trạng từ**",
+"sau **giới từ** (in, on, of, for…) → **danh từ** hoặc **V-ing**",
+"sau **chủ ngữ** mà câu chưa có động từ → **động từ**"],
+vd:[["the final ___ → decision","sau the + tính từ phải là danh từ"],
+["She is ___ → careful","sau be phải là tính từ"],
+["He works ___ → carefully","nói về works nên phải là trạng từ"]]},
+{loi:2,t:"Bộ gia đình từ — học một lần được bốn",
+d:"Mỗi gốc nghĩa thường có đủ bốn từ loại. Học theo bộ thì vừa nhớ nhanh vừa làm được dạng bài điền chỗ trống.",
+ct:["succeed  → success   → successful  → successfully",
+"decide   → decision  → decisive    → decisively",
+"create   → creation  → creative    → creatively",
+"differ   → difference → different  → differently",
+"**động từ**  **danh từ**   **tính từ**   **trạng từ**"],
+bay:"Hai tính từ cùng gốc mà khác nghĩa là bẫy quen của Part 5: *economic* (thuộc kinh tế) ≠ *economical* (tiết kiệm); *hardly* nghĩa là “hầu như không”, KHÔNG phải dạng trạng từ của *hard*.",
+vd:[["Her success was clear.","Thành công của cô ấy thấy rõ."],
+["She succeeded.","Cô ấy đã thành công."],
+["a successful year","một năm thành công."]]}
+]},
 {id:"g2",ten:"Danh từ, mạo từ và số nhiều",mo:"Phần ngắn nhưng gặp ở mọi câu.",muc:[
 {loi:1,t:"a hay an — nghe ÂM chứ không nhìn chữ", ct: ["**an** + ÂM nguyên âm — an apple, an **h**our, an **M**BA", "**a**  + ÂM phụ âm    — a book, a **u**niversity, a **o**ne-way ticket"], bay: "Nghe ÂM ĐẦU chứ không nhìn CHỮ đầu. *hour* bắt đầu bằng chữ h nhưng đọc /aʊə/, còn *university* bắt đầu bằng chữ u nhưng đọc /juː/.",
 d:"an đứng trước ÂM nguyên âm, không phải trước chữ nguyên âm. “an hour” vì h câm, “a university” vì đọc là /juː/.",
@@ -6975,7 +7060,9 @@ b.onclick=function(){go(m[3]);};
 ds.appendChild(b);
 });
 });
-tr.appendChild(nutGon);
+var chan=el('<div class="chan"></div>');
+chan.appendChild(nutGon);
+tr.appendChild(chan);
 }
 window.addEventListener("resize",doChanTrang);
 function syncHeader(){
@@ -11246,11 +11333,18 @@ b.onclick=function(){
 var n=neo[sec.id];
 if(!n)return;
 var em=matchMedia&&matchMedia("(prefers-reduced-motion:reduce)").matches;
-try{n.scrollIntoView({behavior:em?"auto":"smooth",block:"start"});}catch(e){n.scrollIntoView();}
+var rtc=toc.getBoundingClientRect();
+var dinh=parseFloat(getComputedStyle(toc).top)||0;
+var tru=(rtc.width>rtc.height)?(dinh+rtc.height+14):32;
+var y=n.getBoundingClientRect().top+(window.pageYOffset||document.documentElement.scrollTop||0)-tru;
+try{window.scrollTo({top:Math.max(0,y),behavior:"auto"});}
+catch(e){window.scrollTo(0,Math.max(0,y));}
+soiCuon();
 };
 b.dataset.sec=sec.id;
 toc.appendChild(b);
 });
+toc.appendChild(el('<div class="toc-nhan">'+esc(D("Trong phần này"))+"</div>"));
 var bo=el('<div class="gr-bo"></div>');
 var than=el('<div class="gr-than"></div>');
 bo.appendChild(than);bo.appendChild(toc);
@@ -11295,7 +11389,7 @@ var dangCho=false;
 function soiCuon(){
 dangCho=false;
 var rt=toc.getBoundingClientRect();
-var ngang=(rt.width>rt.height)?rt.bottom+4:18;
+var ngang=(rt.width>rt.height)?rt.bottom+20:48;
 var ds=app.querySelectorAll(".sec-head[data-sec]");
 var ten=null;
 for(var i=0;i<ds.length;i++){
@@ -11311,14 +11405,31 @@ b.setAttribute("aria-current",la?"true":"false");
 if(doi){
 var cur=toc.querySelector('button[aria-current="true"]');
 var doc=rt.height>=rt.width;
-if(cur)try{cur.scrollIntoView(doc?{block:"nearest"}:{block:"nearest",inline:"center"});}catch(e){}
+if(cur){
+if(doc){
+var ct=cur.offsetTop-(toc.clientHeight-cur.offsetHeight)/2;
+toc.scrollTop=Math.max(0,ct);
+}else{
+var cl=cur.offsetLeft-(toc.clientWidth-cur.offsetWidth)/2;
+toc.scrollLeft=Math.max(0,cl);
 }
 }
-function nhip(){ if(!dangCho){dangCho=true;requestAnimationFrame(soiCuon);} }
+}
+}
+var lanSoi=0;
+function nhip(){
+var t=Date.now();
+if(t-lanSoi<60)return;
+lanSoi=t;soiCuon();
+}
 window.addEventListener("scroll",nhip,{passive:true});
+document.addEventListener("scroll",nhip,{passive:true});
 window.addEventListener("resize",nhip);
+var dongHo=setInterval(soiCuon,250);
 donDepMan.push(function(){
+clearInterval(dongHo);
 window.removeEventListener("scroll",nhip);
+document.removeEventListener("scroll",nhip);
 window.removeEventListener("resize",nhip);
 });
 setTimeout(soiCuon,0);
