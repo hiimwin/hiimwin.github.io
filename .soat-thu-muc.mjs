@@ -37,7 +37,31 @@ const DUOC_PHEP = new Set([
      -> lần sau thấy log lạ -> chặn tiếp, dọn tay cũng không thoát vì nó mọc lại.
      Nên cho phép ở đây, và chặn nó lên web bằng danh sách ignore trong firebase.json. */
   "firebase-debug.log",
+  /* anh de bai TOEIC Part 1. Khai bao TUNG TEP dung nhu dong can dan ben duoi:
+     them "anh/" khong mo ca thu muc, va do la co y. */
+  "anh/p1-1.jpg", "anh/p1-2.jpg", "anh/p1-3.jpg",
+  "anh/p1-4.jpg", "anh/p1-5.jpg", "anh/p1-6.jpg",
 ]);
+
+/* Anh thi khong doc duoc bang utf8 nen khong di qua duoc PHAI_CO/TRON o duoi.
+   Nhung thieu anh KHONG phai chuyen nho: cau hoi Part 1 la NHIN ANH ma tra loi,
+   mat anh thi nguoi hoc ngoi truoc mot o trong va van bam duoc dap an — sai ma
+   khong hieu vi sao. Nen soat rieng: co mat, du to, va TRON (JPEG bat dau bang
+   FFD8, ket thuc bang FFD9 — tep tai dang do thi mat duoi). */
+const ANH = ["anh/p1-1.jpg", "anh/p1-2.jpg", "anh/p1-3.jpg",
+             "anh/p1-4.jpg", "anh/p1-5.jpg", "anh/p1-6.jpg"];
+function soatAnh(thuMuc) {
+  const hong = [];
+  for (const t of ANH) {
+    const duong = path.join(thuMuc, t);
+    let b;
+    try { b = fs.readFileSync(duong); } catch (e) { hong.push(t + " — KHONG CO"); continue; }
+    if (b.length < 5000) { hong.push(t + " — chi " + b.length + " byte"); continue; }
+    if (b[0] !== 0xFF || b[1] !== 0xD8) { hong.push(t + " — khong phai JPEG"); continue; }
+    if (b[b.length - 2] !== 0xFF || b[b.length - 1] !== 0xD9) hong.push(t + " — BI CAT: thieu duoi FFD9");
+  }
+  return hong;
+}
 
 /* Chốt này lúc đầu chỉ hỏi MỘT CHIỀU: "có gì thừa không". Đo thử thì thấy ngay
    chiều kia bỏ ngỏ hoàn toàn — xoá index.html đi, chốt vẫn nói "không có tệp lạ"
@@ -146,6 +170,7 @@ for (const [ten, coToiThieu] of Object.entries(PHAI_CO)) {
     if (ket !== true) thieu.push(ten + " — BI CAT: " + ket);
   }
 }
+thieu.push(...soatAnh(THU_MUC));
 if (thieu.length) {
   console.error("DUNG LAI: ban dung trong nga-dist bi THIEU hoac bi cut:");
   for (const t of thieu) console.error("  " + t);
@@ -174,7 +199,8 @@ if (la.length) {
 /* Dòng xanh phải nói ĐÚNG những gì vừa kiểm. Trước đây nó chỉ nói "không có tệp
    lạ" trong khi chốt còn soát cả chuyện đủ/thiếu — người đọc tưởng mình được
    bảo đảm ít hơn thực tế cũng là một kiểu nói sai. */
-console.log("nga-dist: du " + Object.keys(PHAI_CO).length + " tep bat buoc, khong co tep la.");
+console.log("nga-dist: du " + Object.keys(PHAI_CO).length + " tep bat buoc + "
+  + ANH.length + " anh de bai, khong co tep la.");
 }
 
 try {
