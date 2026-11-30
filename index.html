@@ -2,7 +2,7 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://apis.google.com 'sha256-ahWu56gxNiBDTRXw1Tg4WnyBQTzWZNYRkiNQ/b7+zXA=' 'sha256-vgZbjmW3wQDp2XStwOzPZR48CxDchbX3l5MOje7bikU=' 'sha256-QhZ+F8+pdfrErKXfbdqTsxRzaz9Gn645ZtAMwGl55UM=' 'sha256-Bq49RA4GDKmPUw2Nq+HYW//HHv2+jOT++R36qZVYB1I=' 'sha256-0DwxjqKHu+giatjcSBgh6I+o/H6UXGTfCpQ5+pu3fv4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.googleusercontent.com; font-src 'self' data:; connect-src 'self' https://*.googleapis.com https://www.gstatic.com; worker-src 'self'; manifest-src 'self'; media-src 'self' data: blob:; frame-src 'self' https://winspeak.web.app https://accounts.google.com https://apis.google.com; base-uri 'none'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://apis.google.com 'sha256-ahWu56gxNiBDTRXw1Tg4WnyBQTzWZNYRkiNQ/b7+zXA=' 'sha256-vgZbjmW3wQDp2XStwOzPZR48CxDchbX3l5MOje7bikU=' 'sha256-uSzIQn3AmUR/RmoHUN9mGwjhlv1y4oIEVurhk795xg0=' 'sha256-Bq49RA4GDKmPUw2Nq+HYW//HHv2+jOT++R36qZVYB1I=' 'sha256-0DwxjqKHu+giatjcSBgh6I+o/H6UXGTfCpQ5+pu3fv4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.googleusercontent.com; font-src 'self' data:; connect-src 'self' https://*.googleapis.com https://www.gstatic.com; worker-src 'self'; manifest-src 'self'; media-src 'self' data: blob:; frame-src 'self' https://winspeak.web.app https://accounts.google.com https://apis.google.com; base-uri 'none'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#3D5CE0">
 <meta name="referrer" content="no-referrer">
@@ -375,23 +375,29 @@ transition:color .15s,box-shadow .15s,transform .15s;text-align:left}
 .gr-bo>.gr-toc{order:0}
 .gr-bo{display:grid;grid-template-columns:minmax(0,1fr) 252px;
 gap:0 30px;align-items:start}
-.gr-toc{position:sticky;top:16px;flex-direction:column;flex-wrap:nowrap;
+body:not(.cover-on) .gr-toc{top:34px}
+.gr-toc{position:sticky;flex-direction:column;flex-wrap:nowrap;
 align-items:stretch;gap:0;overflow-x:visible;overflow-y:auto;
-max-height:calc(100vh - 32px);padding:0;margin:0;background:none;
+max-height:calc(100vh - 68px);padding:0;margin:0;background:none;
 box-shadow:none;cursor:default;-webkit-mask-image:none;mask-image:none;
 border-left:1px solid var(--line)}
 .gr-toc .toc-nhan{display:block;font-size:10.5px;font-weight:700;letter-spacing:.11em;
 text-transform:uppercase;color:var(--muted);padding:0 0 9px 13px}
-.gr-toc button{display:flex;align-items:baseline;gap:8px;width:100%;
-justify-content:flex-start;text-align:left;border-radius:0;
-padding:7px 10px 7px 13px;margin-left:-1px;background:none;box-shadow:none;
-border-left:2px solid transparent;white-space:normal;line-height:1.4;
-font-size:13.5px;transition:color .15s,border-color .15s,background .15s}
-.gr-toc button>span{flex:none;margin-left:auto;font-size:11.5px;opacity:.55}
+.gr-toc button{display:flex;align-items:baseline;gap:9px;width:100%;
+justify-content:flex-start;text-align:left;
+border-radius:0 var(--r-xs) var(--r-xs) 0;
+padding:8px 11px 8px 14px;margin-left:-1px;background:none;box-shadow:none;
+border-left:2px solid transparent;white-space:normal;line-height:1.45;
+font-size:13.5px;font-weight:500;
+transition:color .15s,border-color .15s,background .15s}
+.gr-toc button>span{flex:none;margin-left:auto;min-width:15px;text-align:right;
+font-size:11.5px;font-weight:500;opacity:.5}
 .gr-toc button:hover{background:var(--surface-2);color:var(--ink);
 transform:none;box-shadow:none;border-left-color:var(--line)}
 .gr-toc button[aria-current="true"]{background:var(--accent-soft);
-color:var(--accent);border-left-color:var(--accent);box-shadow:none}
+color:var(--accent);border-left-color:var(--accent);box-shadow:none;
+font-weight:600}
+.gr-toc button[aria-current="true"]>span{opacity:.7}
 .gr-than{min-width:0}
 body:not(.cover-on) .sec-head{scroll-margin-top:32px}
 }
@@ -1172,7 +1178,10 @@ position:sticky;bottom:0;z-index:9;-webkit-backdrop-filter:var(--blur);backdrop-
 @media(min-width:900px){
 .ft{flex-flow:row wrap;align-items:center;justify-content:space-between;
 padding-block:12px 14px;gap:4px 18px}
-.ft-brand{flex:none}
+.ft-brand{flex:1 1 auto;min-width:0}
+.ft-brand>div{flex:1 1 auto;width:100%;justify-content:space-between;
+flex-wrap:nowrap;gap:0 18px}
+.ft-brand>div>span{flex:none;text-align:right;white-space:nowrap}
 .ft-note{margin-left:auto;text-align:right;justify-content:flex-end}
 .ft-note{display:flex;font-size:12.5px;max-width:46em;flex:0 1 auto;min-width:0}
 }
@@ -11344,7 +11353,7 @@ soiCuon();
 b.dataset.sec=sec.id;
 toc.appendChild(b);
 });
-toc.appendChild(el('<div class="toc-nhan">'+esc(D("Trong phần này"))+"</div>"));
+toc.insertBefore(el('<div class="toc-nhan">'+esc(D("Trong phần này"))+"</div>"),toc.firstChild);
 var bo=el('<div class="gr-bo"></div>');
 var than=el('<div class="gr-than"></div>');
 bo.appendChild(than);bo.appendChild(toc);
