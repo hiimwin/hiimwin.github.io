@@ -2,7 +2,7 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://apis.google.com 'sha256-ahWu56gxNiBDTRXw1Tg4WnyBQTzWZNYRkiNQ/b7+zXA=' 'sha256-vgZbjmW3wQDp2XStwOzPZR48CxDchbX3l5MOje7bikU=' 'sha256-CSTBjOvvsSJ2Ela3pZvo206OUf6S3pLWSCBWfiko9NM=' 'sha256-Bq49RA4GDKmPUw2Nq+HYW//HHv2+jOT++R36qZVYB1I=' 'sha256-0DwxjqKHu+giatjcSBgh6I+o/H6UXGTfCpQ5+pu3fv4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.googleusercontent.com; font-src 'self' data:; connect-src 'self' https://*.googleapis.com https://www.gstatic.com; worker-src 'self'; manifest-src 'self'; media-src 'self' data: blob:; frame-src 'self' https://winspeak.web.app https://accounts.google.com https://apis.google.com; base-uri 'none'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://apis.google.com 'sha256-ahWu56gxNiBDTRXw1Tg4WnyBQTzWZNYRkiNQ/b7+zXA=' 'sha256-vgZbjmW3wQDp2XStwOzPZR48CxDchbX3l5MOje7bikU=' 'sha256-hADZxAYqaSy/YUTKQYPsqWGquOW3E/parN+JXP8zmAM=' 'sha256-Bq49RA4GDKmPUw2Nq+HYW//HHv2+jOT++R36qZVYB1I=' 'sha256-0DwxjqKHu+giatjcSBgh6I+o/H6UXGTfCpQ5+pu3fv4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.googleusercontent.com; font-src 'self' data:; connect-src 'self' https://*.googleapis.com https://www.gstatic.com; worker-src 'self'; manifest-src 'self'; media-src 'self' data: blob:; frame-src 'self' https://winspeak.web.app https://accounts.google.com https://apis.google.com; base-uri 'none'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#3D5CE0">
 <meta name="referrer" content="no-referrer">
@@ -585,6 +585,9 @@ color:var(--ink);display:grid;place-items:center;cursor:pointer}
 .nt-the{background:var(--surface);border-radius:var(--r);padding:16px 17px;margin-bottom:12px}
 .nt-the .en{font-size:22px;font-weight:700;line-height:1.35}
 .nt-the .vi{font-size:15px;color:var(--muted);margin-top:5px;line-height:1.5}
+.nt-the .y{font-size:15px;line-height:1.7;margin-top:11px;padding:11px 13px;border-radius:var(--r-sm);
+background:var(--sunken);color:var(--deep)}
+.nt-the .y b{font-weight:700}
 .nt-hang{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
 .nt-tu{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
 .nt-tu span{font-size:17px;font-weight:600;padding:4px 10px;border-radius:var(--r-xs);background:var(--sunken)}
@@ -2842,10 +2845,10 @@ vd:[["depend on / apply for / consist of","phụ thuộc vào / nộp đơn xin 
 const NOI_ANH=[
 {id:"chao",ten:"Chào hỏi và làm quen",noi:"Gặp người mới",
 boi:"Bạn gặp một người nước ngoài lần đầu — ở lớp, ở khu phố, hay trong chuyến đi. Đây là đoạn hội thoại dùng được ở mọi nơi.",
-cum:[["Nice to meet you.","Rất vui được gặp bạn."],
-["I'm from Vietnam.","Tôi đến từ Việt Nam."],
-["How about you?","Còn bạn thì sao?"],
-["See you later.","Hẹn gặp lại."]],
+cum:[["Nice to meet you.","Rất vui được gặp bạn.","","Nghĩa đen: “thật dễ chịu khi được gặp bạn”. **meet là gặp LẦN ĐẦU, see là gặp lại** — nên từ lần thứ hai trở đi phải đổi thành “Nice to see you”. Nói “meet” lần nữa nghe như đã quên mất từng gặp nhau."],
+["I'm from Vietnam.","Tôi đến từ Việt Nam.","","**from là nơi mình xuất phát ra** — quê gốc, không phải chỗ đang đứng. Đang sống ở đâu thì nói “I live in…”. Nói “I'm in Vietnam” chỉ có nghĩa lúc này tôi đang ở Việt Nam."],
+["How about you?","Còn bạn thì sao?","","Nghĩa đen: “còn về phía bạn thì sao?”. Cụm này **ném trả câu hỏi vừa bị hỏi** mà khỏi nhắc lại cả câu dài. Ai hỏi gì mình cũng đáp ngược lại được bằng đúng bốn chữ này."],
+["See you later.","Hẹn gặp lại.","","Nghĩa đen “gặp bạn sau”, nhưng **later ở đây không hứa hẹn giờ giấc nào cả** — nó chỉ là lời chào. Đừng hiểu thành một cái hẹn rồi ngồi đợi."]],
 luot:[
 {ai:"may",en:"Hello! I don't think we've met. I'm David.",vi:"Xin chào! Hình như mình chưa gặp nhau. Tôi là David."},
 {ai:"ban",en:"Hello David. I'm Nam. Nice to meet you.",vi:"Chào David. Tôi là Nam. Rất vui được gặp anh.",
@@ -2860,10 +2863,10 @@ thay:[["Vietnam","Việt Nam"],["Da Nang","Đà Nẵng"],["Hanoi","Hà Nội"]]}
 meo:"“Nice to meet you” người bản xứ đọc dính thành “nye-tə-MEET-yu”, trọng âm rơi vào MEET. Đọc rời từng chữ nghe rất giáo trình. Và chỉ dùng câu này cho lần ĐẦU gặp — lần sau phải là “Nice to see you”."},
 {id:"cafe",ten:"Gọi đồ ở quán cà phê",noi:"Ở quán",
 boi:"Bạn vào một quán cà phê. Nhân viên hỏi trước, bạn gọi đồ, trả tiền rồi đi. Đoạn này ngắn nhưng dùng gần như mỗi ngày.",
-cum:[["Can I have…, please?","Cho tôi…"],
-["For here or to go?","Uống ở đây hay mang đi?"],
-["Anything else?","Còn gì nữa không ạ?"],
-["Keep the change.","Khỏi thối lại."]],
+cum:[["Can I have…, please?","Cho tôi…","","**have ở đây không phải “có” mà là “nhận lấy”.** Cả câu nghĩa đen là “tôi nhận được … chứ?” — đi xin chứ không ra lệnh, nên lịch sự hơn hẳn “I want”. Đây là khuôn gọi đồ dùng được ở mọi quán, mọi nước nói tiếng Anh."],
+["For here or to go?","Uống ở đây hay mang đi?","","“Để ở đây” hay “để mang đi”. **Câu này nhân viên hỏi mình, không phải mình hỏi** — chỉ cần nghe hiểu rồi đáp gọn “For here” hoặc “To go”. Người Anh nói kiểu khác: “Eat in or take away?”."],
+["Anything else?","Còn gì nữa không ạ?","","**else = “khác nữa”.** Nghĩa đen “còn thứ gì khác nữa không”. Gọi xong rồi thì đáp “That's all, thanks.”"],
+["Keep the change.","Khỏi thối lại.","","Nghĩa đen “giữ lấy phần thừa”. **change ở đây là TIỀN THỐI, không phải “thay đổi”** — cùng một chữ, hai nghĩa cách nhau rất xa. Gặp chữ quen ở chỗ lạ thì phải ngờ nó có nghĩa khác."]],
 luot:[
 {ai:"may",en:"Hi there! What can I get for you?",vi:"Chào anh! Anh dùng gì ạ?"},
 {ai:"ban",en:"Can I have a coffee, please?",vi:"Cho tôi một ly cà phê.",
@@ -2878,10 +2881,10 @@ thay:[["To go","Mang đi"],["For here","Uống ở đây"]]},
 meo:"Thêm “please” vào cuối câu gọi đồ là chuyện bắt buộc trong tiếng Anh, không phải cho lịch sự thêm. “Give me a coffee” không sai ngữ pháp nhưng nghe như ra lệnh. Còn “Can I have…” thì dùng được ở mọi quán, mọi nước."},
 {id:"nhahang",ten:"Gọi món ở nhà hàng",noi:"Nhà hàng",
 boi:"Bạn ngồi vào bàn, xem thực đơn, gọi món, rồi xin tính tiền.",
-cum:[["I'd like…","Tôi muốn gọi…"],
-["What do you recommend?","Anh gợi ý món nào?"],
-["I'm allergic to…","Tôi bị dị ứng với…"],
-["Could we have the bill, please?","Cho chúng tôi tính tiền."]],
+cum:[["I'd like…","Tôi muốn gọi…","","Rút gọn của “I would like” — “tôi sẽ thích…”. **Nói vòng ở thể giả định nên nghe nhẹ đi**; còn “I want” trong tiếng Anh cộc như trẻ con đòi quà. Cùng một ý muốn, hai mức lịch sự khác hẳn."],
+["What do you recommend?","Anh gợi ý món nào?","","**recommend = giới thiệu cái đáng chọn.** Hỏi câu này là nhường quyền cho người biết hơn mình — vừa lịch sự vừa thoát cảnh nhìn thực đơn lạ hoắc mà không biết gọi gì."],
+["I'm allergic to…","Tôi bị dị ứng với…","","**allergic luôn đi liền với to**, không có giới từ nào khác. Nói ngay lúc gọi món, đừng đợi đồ bưng ra. Đây là câu đáng thuộc nhất trong cả đoạn."],
+["Could we have the bill, please?","Cho chúng tôi tính tiền.","","**Could là can lùi về quá khứ** — lùi một bước là nghe xa hơn, nhẹ hơn, lịch sự hơn. Người Mỹ gọi hoá đơn là “check”, người Anh gọi “bill”."]],
 luot:[
 {ai:"may",en:"Good evening. Are you ready to order?",vi:"Chào buổi tối. Anh chị gọi món chưa ạ?"},
 {ai:"ban",en:"Not quite. What do you recommend?",vi:"Chưa hẳn. Anh gợi ý món nào?"},
@@ -2895,10 +2898,10 @@ thay:[["the grilled fish","cá nướng"],["the chicken salad","salad gà"],["th
 meo:"Câu dị ứng phải nói rõ và nói sớm — đây là chỗ duy nhất trong cả đoạn mà nói sai có thể nguy hiểm thật. Nói chậm, tách rõ: “I'm al-LER-gic to PEA-nuts”, trọng âm ở LER và PEA."},
 {id:"hoiduong",ten:"Hỏi đường",noi:"Ngoài phố",
 boi:"Bạn lạc đường và hỏi một người đi bộ. Phần khó không phải ở chỗ hỏi, mà ở chỗ NGHE câu trả lời — nên đoạn này tập nghe mấy chữ chỉ hướng.",
-cum:[["Excuse me, how do I get to…?","Xin lỗi, tới… đi thế nào ạ?"],
-["Go straight on.","Đi thẳng."],
-["Turn left at the corner.","Tới góc thì rẽ trái."],
-["It's about ten minutes on foot.","Đi bộ chừng mười phút."]],
+cum:[["Excuse me, how do I get to…?","Xin lỗi, tới… đi thế nào ạ?","","**get to = “tới được”**, hỏi CÁCH đi. Dùng “go to” thành ra hỏi có đi hay không đi, trong khi mình chỉ cần biết đường."],
+["Go straight on.","Đi thẳng.","","straight là thẳng, còn **on thêm ý “cứ thế mà tiếp”**. Bỏ on đi vẫn đúng ngữ pháp nhưng mất mất ý đi tiếp nữa, chưa rẽ vội."],
+["Turn left at the corner.","Tới góc thì rẽ trái.","","**at dùng cho MỘT ĐIỂM** — góc phố là một điểm trên đường đi. Đây đúng chỗ ba giới từ hay lẫn: at một điểm, on một mặt (on the street), in bên trong (in the building)."],
+["It's about ten minutes on foot.","Đi bộ chừng mười phút.","","**on foot = “bằng chân”.** Người Anh coi cách di chuyển như đứng trên phương tiện: on foot, by bus, by train. Nghe được cụm này là biết khỏi phải bắt xe."]],
 luot:[
 {ai:"ban",en:"Excuse me, how do I get to the train station?",vi:"Xin lỗi, tới ga tàu đi thế nào ạ?",
 thay:[["the train station","ga tàu"],["the post office","bưu điện"],["the nearest bank","ngân hàng gần nhất"],["the market","chợ"]]},
@@ -2911,10 +2914,10 @@ thay:[["the train station","ga tàu"],["the post office","bưu điện"],["the n
 meo:"Câu quan trọng nhất đoạn này KHÔNG phải câu hỏi đường, mà là “Could you say that again more slowly?”. Nói được câu đó thì bạn không bao giờ kẹt, vì mọi người đều sẵn lòng nói lại — chỉ cần bạn dám hỏi."},
 {id:"taxi",ten:"Đi taxi",noi:"Trên xe",
 boi:"Bạn lên taxi, nói điểm đến, hỏi giá và trả tiền.",
-cum:[["Could you take me to…?","Cho tôi tới…"],
-["How long does it take?","Mất bao lâu ạ?"],
-["Could you stop here, please?","Dừng ở đây giúp tôi."],
-["Do you take card?","Có nhận thẻ không ạ?"]],
+cum:[["Could you take me to…?","Cho tôi tới…","","**take = mang mình đi** — người lái đưa mình tới. Mình tự đi mới là go. Nói “Could you go to…” hoá ra bảo tài xế đi một mình, còn mình ở lại."],
+["How long does it take?","Mất bao lâu ạ?","","**take ở đây lại là “tốn”** — tốn bao nhiêu lâu. Cùng chữ take vừa dùng ở câu trên mà nghĩa khác hẳn; nhớ theo cả cụm thì không bao giờ lẫn."],
+["Could you stop here, please?","Dừng ở đây giúp tôi.","","here là chỗ xe đang tới, không phải chỗ đã qua — **nói sớm hơn một chút**. please đặt cuối câu làm cả câu mềm hẳn xuống."],
+["Do you take card?","Có nhận thẻ không ạ?","","**take lần thứ ba, lần này là “nhận”.** Ba câu trong cùng một chuyến taxi, ba nghĩa take khác nhau — đây chính là lý do học theo cụm thay vì tra nghĩa từng chữ."]],
 luot:[
 {ai:"may",en:"Good morning. Where to?",vi:"Chào anh. Anh đi đâu ạ?"},
 {ai:"ban",en:"Could you take me to the airport, please?",vi:"Cho tôi ra sân bay nhé.",
@@ -2928,10 +2931,10 @@ thay:[["the airport","sân bay"],["this address","địa chỉ này"],["the Gran
 meo:"“Could you…?” nghe mềm hơn hẳn “Can you…?”, và với người lạ thì đó mới là mức lịch sự thường. Thêm một chữ “please” ở cuối nữa là đủ lịch sự ở mọi nơi nói tiếng Anh."},
 {id:"khachsan",ten:"Nhận phòng khách sạn",noi:"Khách sạn",
 boi:"Bạn tới khách sạn, nhận phòng, hỏi vài thứ cần biết.",
-cum:[["I have a reservation.","Tôi có đặt phòng."],
-["under the name…","dưới tên…"],
-["What time is breakfast?","Mấy giờ ăn sáng ạ?"],
-["Could I have a wake-up call?","Nhờ gọi báo thức giúp tôi."]],
+cum:[["I have a reservation.","Tôi có đặt phòng.","","**reservation = chỗ đã giữ trước** (người Anh hay nói booking). Nói đúng một câu này là lễ tân hiểu ngay, khỏi phải kể lể gì thêm."],
+["under the name…","dưới tên…","","**under = “nằm dưới”**, tức đặt dưới tên ai. Khách sạn tra sổ theo tên nên luôn nói dính liền: “I have a reservation under the name Nam.”"],
+["What time is breakfast?","Mấy giờ ăn sáng ạ?","","**What time hỏi GIỜ cụ thể, when hỏi chung chung** (hôm nào, lúc nào). Cần con số thì dùng What time."],
+["Could I have a wake-up call?","Nhờ gọi báo thức giúp tôi.","","Vẫn đúng cái khuôn “Could I have…” của quán cà phê, chỉ đổi thứ đi sau. **Thuộc một khuôn là đi được rất nhiều nơi** — đó là cách người lớn học nhanh nhất."]],
 luot:[
 {ai:"may",en:"Good afternoon. How can I help you?",vi:"Chào anh. Tôi giúp gì được ạ?"},
 {ai:"ban",en:"I have a reservation under the name Nguyen.",vi:"Tôi có đặt phòng dưới tên Nguyễn.",
@@ -2945,10 +2948,10 @@ thay:[["Nguyen","Nguyễn"],["Tran","Trần"],["Le","Lê"]]},
 meo:"Đánh vần tên cho người nước ngoài là việc gần như lần nào cũng phải làm. Tập sẵn: “N for November, G for Golf…”. Phần Bảng chữ cái A–Z trong app có đủ tên gọi từng chữ để tập chỗ này."},
 {id:"bacsi",ten:"Đi khám bệnh",noi:"Phòng khám",
 boi:"Bạn đi khám, tả chỗ đau, nghe dặn dò. Đây là tình huống mà nói sai thì phiền thật, nên câu nào cũng ngắn và rõ.",
-cum:[["I don't feel well.","Tôi thấy không khoẻ."],
-["It hurts here.","Chỗ này đau."],
-["for three days now","được ba hôm rồi"],
-["How often should I take it?","Uống mấy lần một ngày ạ?"]],
+cum:[["I don't feel well.","Tôi thấy không khoẻ.","","**feel là cảm thấy trong người, không phải sờ.** well ở đây là tính từ “khoẻ”. Nói “I'm not good” thành ra chê tư cách con người mình, không liên quan sức khoẻ."],
+["It hurts here.","Chỗ này đau.","","**hurt tự nó đã mang nghĩa “gây đau”**, không cần thêm chữ “bị”. Chỉ tay vào chỗ đau rồi nói đúng ba chữ — ngắn vậy mà bác sĩ hiểu ngay."],
+["for three days now","được ba hôm rồi","","**for đi với một khoảng kéo dài**, còn now ở cuối nghĩa là “tính đến giờ vẫn thế”. Bác sĩ cần biết đau bao lâu rồi hơn là đau cỡ nào."],
+["How often should I take it?","Uống mấy lần một ngày ạ?","","**how often = mấy lần trong một quãng.** Và thuốc thì “take”, không bao giờ “drink”. Hỏi xong câu này mới nên rời phòng khám."]],
 luot:[
 {ai:"may",en:"Hello. What seems to be the problem?",vi:"Chào bác. Bác thấy trong người thế nào?"},
 {ai:"ban",en:"I don't feel well. I have a headache.",vi:"Tôi thấy không khoẻ. Tôi bị đau đầu.",
@@ -2963,10 +2966,10 @@ thay:[["three days","ba ngày"],["a week","một tuần"],["two days","hai ngày
 meo:"Nhắc lại lời dặn của bác sĩ bằng chính lời mình — “Twice a day after meals” — là thói quen tốt nhất trong cả đoạn này. Vừa chắc mình nghe đúng, vừa để người ta sửa ngay nếu mình nghe nhầm."},
 {id:"muasam",ten:"Mua sắm và đổi hàng",noi:"Cửa hàng",
 boi:"Bạn mua một món đồ, hỏi cỡ khác, rồi hôm sau mang ra đổi.",
-cum:[["I'm just looking, thanks.","Tôi xem thôi, cảm ơn."],
-["Do you have this in a larger size?","Cái này có cỡ lớn hơn không?"],
-["Can I try it on?","Tôi mặc thử được không?"],
-["I'd like to return this.","Tôi muốn trả lại cái này."]],
+cum:[["I'm just looking, thanks.","Tôi xem thôi, cảm ơn.","","**just = “chỉ… thôi”.** Đây là câu chặn lịch sự khi nhân viên bám theo — không phải từ chối, chỉ là chưa cần ai giúp."],
+["Do you have this in a larger size?","Cái này có cỡ lớn hơn không?","","**in + cỡ, màu, kiểu**: người Anh hình dung món đồ nằm TRONG một phiên bản — in blue, in a larger size, in leather."],
+["Can I try it on?","Tôi mặc thử được không?","","**có on vì mặc LÊN người.** Bỏ on đi thì “try it” thành nếm thử, dùng thử — khác hẳn. Một chữ nhỏ đổi cả nghĩa."],
+["I'd like to return this.","Tôi muốn trả lại cái này.","","**return là trả về chỗ cũ (lấy tiền lại), exchange mới là đổi sang cái khác.** Nói đúng chữ thì nhân viên khỏi phải hỏi lại."]],
 luot:[
 {ai:"may",en:"Hi, can I help you find anything?",vi:"Chào anh, anh cần tìm gì không ạ?"},
 {ai:"ban",en:"I'm just looking, thanks.",vi:"Tôi xem thôi, cảm ơn."},
@@ -2980,10 +2983,10 @@ thay:[["a larger size","cỡ lớn hơn"],["a smaller size","cỡ nhỏ hơn"],[
 meo:"“I'm just looking” là câu cứu nguy khi nhân viên bám theo mà bạn chưa muốn mua. Nói kèm một nụ cười là đủ lịch sự, không cần giải thích thêm gì cả."},
 {id:"dienthoai",ten:"Gọi điện thoại và hẹn gặp",noi:"Qua điện thoại",
 boi:"Nói điện thoại khó hơn nói trực tiếp vì không nhìn được mặt người ta. Đoạn này có sẵn mấy câu để xin nói lại khi nghe không rõ.",
-cum:[["Hello, this is Nam speaking.","Alô, Nam đây ạ."],
-["Could I speak to…?","Cho tôi gặp… được không ạ?"],
-["Sorry, I didn't catch that.","Xin lỗi, tôi nghe không rõ."],
-["Would Tuesday work for you?","Thứ Ba anh có tiện không?"]],
+cum:[["Hello, this is Nam speaking.","Alô, Nam đây ạ.","","Trên điện thoại người Anh **không nói “I am” mà nói “this is”** — người kia chưa thấy mặt, mình đang giới thiệu “đây là”. Nói “I am Nam” nghe như đang gặp trực tiếp."],
+["Could I speak to…?","Cho tôi gặp… được không ạ?","","**speak to = nói chuyện VỚI ai.** Cả câu là xin phép được nối máy, nhẹ hơn hẳn kiểu sai khiến “Give me…”."],
+["Sorry, I didn't catch that.","Xin lỗi, tôi nghe không rõ.","","**catch = “bắt kịp” lời vừa rồi**, không phải tai mình kém. Câu này nhận phần khó về mình nên người kia vui vẻ nhắc lại; nói trống không “What?” nghe rất cộc."],
+["Would Tuesday work for you?","Thứ Ba anh có tiện không?","","**work for you = “có ổn với anh không”**, như hỏi cái hẹn ấy có chạy được không. Đây là câu chốt lịch gọn nhất, dùng cho cả công việc lẫn bạn bè."]],
 luot:[
 {ai:"may",en:"Good morning, Green Clinic. How can I help you?",vi:"Chào buổi sáng, phòng khám Green nghe ạ."},
 {ai:"ban",en:"Hello, this is Nam speaking. I'd like to make an appointment.",vi:"Alô, Nam đây ạ. Tôi muốn đặt lịch hẹn.",
@@ -2997,10 +3000,10 @@ thay:[["make an appointment","đặt lịch hẹn"],["change my appointment","đ
 meo:"Nhắc lại mốc hẹn bằng lời mình — “Tuesday at two” — là việc phải làm mỗi lần hẹn qua điện thoại. Nghe nhầm ngày giờ là lỗi tốn kém nhất, mà nhắc lại một câu là tránh được hẳn."},
 {id:"sanbay",ten:"Ở sân bay",noi:"Sân bay",
 boi:"Làm thủ tục, gửi hành lý, và trả lời mấy câu hỏi quen thuộc ở cửa nhập cảnh.",
-cum:[["I'd like to check in, please.","Tôi muốn làm thủ tục."],
-["an aisle seat / a window seat","ghế lối đi / ghế cạnh cửa sổ"],
-["I'm here on holiday.","Tôi tới đây du lịch."],
-["Where is the baggage claim?","Chỗ lấy hành lý ở đâu ạ?"]],
+cum:[["I'd like to check in, please.","Tôi muốn làm thủ tục.","","**check in = trình diện để nhận chỗ.** Ở sân bay là gửi hành lý lấy thẻ lên máy bay, ở khách sạn là nhận phòng — cùng một cụm, dùng được hai nơi."],
+["an aisle seat / a window seat","ghế lối đi / ghế cạnh cửa sổ","","**aisle đọc là “ai-l”, chữ s CÂM** — đây là chữ người học hay đọc sai nhất ở sân bay. Nó là lối đi giữa hai dãy ghế."],
+["I'm here on holiday.","Tôi tới đây du lịch.","","**on holiday = đang trong kỳ nghỉ** (người Mỹ nói on vacation). Hải quan hỏi mục đích chuyến đi, đáp đúng cụm này là xong chuyện."],
+["Where is the baggage claim?","Chỗ lấy hành lý ở đâu ạ?","","**claim = nhận lại thứ vốn là của mình.** Vậy nên chỗ băng chuyền trả hành lý mới gọi là baggage claim."]],
 luot:[
 {ai:"may",en:"Good morning. May I see your passport, please?",vi:"Chào anh. Cho tôi xem hộ chiếu ạ?"},
 {ai:"ban",en:"Here you are. I'd like to check in, please.",vi:"Của chị đây. Tôi muốn làm thủ tục."},
@@ -3015,10 +3018,10 @@ thay:[["An aisle seat","Ghế lối đi"],["A window seat","Ghế cạnh cửa s
 meo:"Ở cửa nhập cảnh, câu trả lời càng NGẮN càng tốt — “On holiday”, “Two weeks”, “At the Grand Hotel”. Giải thích dài không giúp gì cả, mà còn dễ nói sai. Người ta chỉ cần đúng ba thông tin ấy."},
 {id:"hangxom",ten:"Chuyện phiếm với hàng xóm",noi:"Ngoài ngõ",
 boi:"Gặp hàng xóm người nước ngoài. Chuyện phiếm tiếng Anh gần như luôn bắt đầu bằng thời tiết — đây không phải chuyện vô duyên, đó là cách mở lời có sẵn khuôn.",
-cum:[["Lovely day, isn't it?","Hôm nay đẹp trời nhỉ?"],
-["How's everything going?","Dạo này sao rồi?"],
-["Not too bad, thanks.","Cũng được, cảm ơn."],
-["Take care!","Giữ gìn sức khoẻ nhé!"]],
+cum:[["Lovely day, isn't it?","Hôm nay đẹp trời nhỉ?","","**Đuôi “isn't it?” không hỏi thật** — nó chỉ mời người kia nói tiếp. Người Anh mở chuyện bằng thời tiết vì đó là đề tài không ai mếch lòng được."],
+["How's everything going?","Dạo này sao rồi?","","**going = “đang trôi thế nào”.** Hỏi chung chung cho có chuyện, không hề đòi một câu trả lời thật — cứ đáp qua loa là đúng ý."],
+["Not too bad, thanks.","Cũng được, cảm ơn.","","Nghĩa đen “cũng không tệ lắm”. **Người Anh ít khi nói “rất tuyệt”** — đáp vừa phải nghe tự nhiên hơn nhiều so với “I'm very fine” trong sách giáo khoa."],
+["Take care!","Giữ gìn sức khoẻ nhé!","","Nghĩa đen “giữ gìn nhé”. **Ấm hơn goodbye**, dùng với người đã quen mặt, hợp nhất khi chia tay hàng xóm."]],
 luot:[
 {ai:"may",en:"Morning! Lovely day, isn't it?",vi:"Chào bác! Hôm nay đẹp trời nhỉ?"},
 {ai:"ban",en:"It is. Much better than yesterday.",vi:"Đúng thế. Đẹp hơn hôm qua nhiều."},
@@ -3032,10 +3035,10 @@ thay:[["Not too bad","Cũng được"],["Pretty good","Khá ổn"],["Can't compl
 meo:"“Lovely day, isn't it?” không phải câu hỏi thật — không ai chờ bạn bàn về thời tiết. Nó là lời chào. Trả lời ngắn rồi hỏi lại là đủ, đúng như đoạn trên."},
 {id:"hieuthuoc",ten:"Ở hiệu thuốc",noi:"Hiệu thuốc",
 boi:"Mua thuốc không cần đơn, tả triệu chứng, hỏi cách dùng.",
-cum:[["Do you have anything for…?","Có thuốc gì cho… không ạ?"],
-["Is it available without a prescription?","Thuốc này có cần đơn không ạ?"],
-["Are there any side effects?","Có tác dụng phụ gì không ạ?"],
-["Take one tablet every eight hours.","Uống một viên mỗi tám tiếng."]],
+cum:[["Do you have anything for…?","Có thuốc gì cho… không ạ?","","**anything for = “thứ gì đó chữa cho…”.** Cái hay là mình KHỎI CẦN biết tên thuốc, chỉ cần nói triệu chứng: for a headache, for a cough."],
+["Is it available without a prescription?","Thuốc này có cần đơn không ạ?","","**prescription là đơn bác sĩ**, without là không cần. Hỏi trước thì khỏi mất công xếp hàng rồi bị trả về."],
+["Are there any side effects?","Có tác dụng phụ gì không ạ?","","**side effect nghĩa đen là “tác động phía bên”** — thuốc chữa một đằng, gây thêm một nẻo. Hiểu nghĩa đen thì khỏi phải học thuộc."],
+["Take one tablet every eight hours.","Uống một viên mỗi tám tiếng.","","**every + khoảng = cách đều nhau.** Và thuốc lại là “take” như ở phòng khám, không phải drink. Câu này dược sĩ nói, mình chỉ cần nghe hiểu."]],
 luot:[
 {ai:"may",en:"Hello. How can I help?",vi:"Chào bác. Bác cần gì ạ?"},
 {ai:"ban",en:"Do you have anything for a cough?",vi:"Có thuốc gì trị ho không ạ?",
@@ -3049,10 +3052,10 @@ thay:[["a cough","ho"],["a headache","đau đầu"],["a cold","cảm lạnh"],["
 meo:"Hỏi “Are there any side effects?” là câu nên thành thói quen, nhất là khi còn đang uống thuốc khác. Dược sĩ nào cũng chờ câu ấy và trả lời rất rõ."},
 {id:"nganhang",ten:"Ngân hàng và đổi tiền",noi:"Ngân hàng",
 boi:"Đổi tiền, rút tiền, hỏi phí.",
-cum:[["I'd like to change some money.","Tôi muốn đổi tiền."],
-["What's the exchange rate today?","Hôm nay tỷ giá bao nhiêu ạ?"],
-["Is there a fee?","Có mất phí không ạ?"],
-["Could I have smaller notes?","Cho tôi tờ nhỏ hơn được không?"]],
+cum:[["I'd like to change some money.","Tôi muốn đổi tiền.","","**change money = đổi sang loại tiền khác.** some làm câu mềm đi, khỏi phải nói rõ bao nhiêu ngay từ đầu."],
+["What's the exchange rate today?","Hôm nay tỷ giá bao nhiêu ạ?","","**rate là tỷ lệ**, nên exchange rate là tỷ giá. Thêm today vì tỷ giá đổi từng ngày — hỏi trống không thì người ta cũng phải hỏi lại."],
+["Is there a fee?","Có mất phí không ạ?","","**fee là phí dịch vụ** — khác tax (thuế) và fine (tiền phạt). Ba chữ gần giống nhau, nhầm một chữ là hiểu sai cả câu chuyện tiền nong."],
+["Could I have smaller notes?","Cho tôi tờ nhỏ hơn được không?","","**note là tờ tiền giấy** (người Mỹ gọi bill). Xin tờ nhỏ để còn tiêu lẻ, đi xe, mua nước."]],
 luot:[
 {ai:"may",en:"Good afternoon. How can I help you today?",vi:"Chào bác. Hôm nay bác cần gì ạ?"},
 {ai:"ban",en:"I'd like to change some money, please.",vi:"Tôi muốn đổi ít tiền ạ."},
@@ -3066,10 +3069,10 @@ thay:[["Two hundred dollars","Hai trăm đô"],["One hundred euros","Một trăm
 meo:"Số tiền là chỗ nghe nhầm nhiều nhất, vì “thirteen” và “thirty” rất giống nhau. Mẹo của người bản xứ: thir-TEEN nhấn ở đuôi, THIR-ty nhấn ở đầu. Nghe không chắc thì cứ nhờ người ta viết ra."},
 {id:"veTau",ten:"Mua vé tàu xe",noi:"Nhà ga",
 boi:"Mua vé, hỏi giờ chạy, hỏi sân ga.",
-cum:[["A return ticket to…, please.","Cho tôi vé khứ hồi đi…"],
-["What time does the next train leave?","Chuyến sau mấy giờ chạy ạ?"],
-["Which platform is it?","Sân ga số mấy ạ?"],
-["Do I need to change trains?","Tôi có phải đổi tàu không ạ?"]],
+cum:[["A return ticket to…, please.","Cho tôi vé khứ hồi đi…","","**return = đi VÀ về** (người Mỹ nói round trip). Chỉ đi một chiều thì phải nói single hoặc one-way — nói nhầm là mất tiền oan."],
+["What time does the next train leave?","Chuyến sau mấy giờ chạy ạ?","","**leave = rời bến**, nói về tàu xe thì là “chạy”. the next là chuyến kế tiếp, không cần biết giờ trước."],
+["Which platform is it?","Sân ga số mấy ạ?","","**platform là sân ga, chỗ đứng đợi tàu.** Which hỏi chọn trong số đã có sẵn (ga nào trong mấy ga kia), khác what hỏi trống."],
+["Do I need to change trains?","Tôi có phải đổi tàu không ạ?","","**trains số NHIỀU** — vì đổi tàu thì phải có hai chiếc. Nói “change train” là sai, cũng như “change buses”, “change planes”."]],
 luot:[
 {ai:"ban",en:"A return ticket to Hue, please.",vi:"Cho tôi vé khứ hồi đi Huế.",
 thay:[["A return ticket","Vé khứ hồi"],["A single ticket","Vé một chiều"],["Two tickets","Hai vé"]]},
@@ -3083,10 +3086,10 @@ thay:[["A return ticket","Vé khứ hồi"],["A single ticket","Vé một chiề
 meo:"“Return” ở Anh là vé khứ hồi; ở Mỹ người ta nói “round trip”. Cả hai đều hiểu được ở cả hai nơi, nên cứ dùng cái nào bạn nhớ chắc hơn."},
 {id:"giadinh",ten:"Gọi video cho con cháu ở xa",noi:"Ở nhà",
 boi:"Con cháu sống ở nước ngoài, cháu nói tiếng Anh nhiều hơn tiếng Việt. Đoạn này là mấy câu dùng trong cuộc gọi video — ngắn, ấm, và dễ nhớ.",
-cum:[["Can you hear me?","Con nghe rõ không?"],
-["You've grown so much!","Lớn quá rồi!"],
-["How is school going?","Đi học thế nào rồi?"],
-["I miss you.","Ông bà nhớ con."]],
+cum:[["Can you hear me?","Con nghe rõ không?","","**hear là nghe thấy (tự lọt vào tai), listen là lắng tai nghe có chủ ý.** Gọi video hỏng tiếng thì hỏi “hear”, không hỏi “listen”."],
+["You've grown so much!","Lớn quá rồi!","","**have grown = đã lớn dần cho tới tận bây giờ** — đúng cái cảm giác lâu ngày mới gặp lại. Nói “you grew” là chuyện đã xong hẳn trong quá khứ, mất mất ý ấy."],
+["How is school going?","Đi học thế nào rồi?","","**going lại là “trôi thế nào”** như câu hỏi thăm hàng xóm. Hỏi việc học nói chung, không phải hỏi điểm."],
+["I miss you.","Ông bà nhớ con.","","**miss nghĩa gốc là “hụt, trượt”** — nhớ ai là thấy thiếu mất người đó. Hiểu vậy thì không bao giờ lẫn với remember (nhớ ra một việc)."]],
 luot:[
 {ai:"may",en:"Hi Grandpa! Can you see me?",vi:"Chào ông! Ông thấy con không?"},
 {ai:"ban",en:"Yes, I can see you. Can you hear me?",vi:"Có, ông thấy rồi. Con nghe rõ ông không?"},
@@ -3099,10 +3102,10 @@ luot:[
 meo:"Trẻ con nói nhanh và nuốt chữ hơn người lớn nhiều. Hai câu cứu nguy cho cả cuộc gọi: “Say that again, slowly?” và “What does that mean?” — hỏi hai câu ấy là bình thường, cháu nào cũng vui vẻ nói lại."},
 {id:"sucoVat",ten:"Khi gặp sự cố",noi:"Bất cứ đâu",
 boi:"Mất đồ, lạc đường, cần giúp. Đây là đoạn đáng học thuộc nhất, vì lúc cần tới nó thì người ta đang hoảng và không còn đầu óc ghép câu.",
-cum:[["Excuse me, can you help me?","Xin lỗi, giúp tôi được không?"],
-["I've lost my…","Tôi bị mất…"],
-["I don't speak much English.","Tôi nói tiếng Anh không nhiều."],
-["Could you call this number for me?","Gọi giúp tôi số này được không?"]],
+cum:[["Excuse me, can you help me?","Xin lỗi, giúp tôi được không?","","**Excuse me là xin phép TRƯỚC khi làm phiền**, còn Sorry là xin lỗi vì đã có lỗi. Mở lời nhờ vả thì luôn là Excuse me."],
+["I've lost my…","Tôi bị mất…","","**have lost = mất rồi và giờ vẫn chưa tìm lại được.** Nói “I lost” người ta vẫn hiểu, nhưng mất đi cái ý đang cần giúp ngay lúc này."],
+["I don't speak much English.","Tôi nói tiếng Anh không nhiều.","","**much là nhiều.** Nói thẳng ra như vậy thì người ta sẽ nói chậm lại và dùng chữ dễ hơn — câu này giúp mình nhiều hơn là cố giấu."],
+["Could you call this number for me?","Gọi giúp tôi số này được không?","","**for me = giúp tôi**, làm thay tôi. Vừa nói vừa chìa số đã viết sẵn ra thì chắc chắn hơn đọc số bằng miệng."]],
 luot:[
 {ai:"ban",en:"Excuse me, can you help me?",vi:"Xin lỗi, anh giúp tôi được không?"},
 {ai:"may",en:"Of course. What's wrong?",vi:"Được chứ ạ. Có chuyện gì vậy?"},
@@ -3118,10 +3121,10 @@ meo:"Câu “I don't speak much English” nói sớm là tốt, không phải x
 const NOI_NGA=[
 {id:"ru-chao",ten:"Chào hỏi và làm quen",noi:"Gặp người mới",
 boi:"Mấy câu đầu tiên khi gặp người Nga. Ngắn, và dùng được ở mọi nơi.",
-cum:[["Здра́вствуйте!","Xin chào! (trang trọng)","Zdrávstvuyte"],
-["Меня́ зову́т…","Tôi tên là…","Minyá zavút"],
-["О́чень прия́тно.","Rất hân hạnh.","Óchen' priyátna"],
-["До свида́ния!","Tạm biệt!","Da svidániya"]],
+cum:[["Здра́вствуйте!","Xin chào! (trang trọng)","Zdrávstvuyte","Gốc của nó là một lời chúc: **“mong anh khoẻ mạnh”** — vì thế mới trang trọng đến vậy. Thân mật thì nói Приве́т. Chữ в ở giữa người Nga nuốt mất, nghe thành “zdrás-tvuy-che”."],
+["Меня́ зову́т…","Tôi tên là…","Minyá zavút","Nghĩa đen: **“người ta gọi tôi là…”.** Tiếng Nga không nói “tôi là tên X” mà nói vòng ở thể bị động như vậy — nhớ được cái lý này thì khỏi phải học thuộc."],
+["О́чень прия́тно.","Rất hân hạnh.","Óchen' priyátna","Nghĩa đen “rất dễ chịu”. Nói ngay sau khi biết tên nhau, đúng chỗ của “Rất hân hạnh” trong tiếng Việt."],
+["До свида́ния!","Tạm biệt!","Da svidániya","**до = “cho tới”, свида́ние = “cuộc gặp”** — cả câu là “cho tới lúc gặp lại”. Giống hệt lối nghĩ của 再见 tiếng Trung."]],
 luot:[
 {ai:"may",en:"Здра́вствуйте! Меня́ зову́т Ива́н.",pa:"Zdrávstvuyte! Minyá zavút Iván.",vi:"Xin chào! Tôi tên là Ivan."},
 {ai:"ban",en:"Здра́вствуйте! Меня́ зову́т Нам.",pa:"Zdrávstvuyte! Minyá zavút Nam.",vi:"Xin chào! Tôi tên là Nam.",
@@ -3135,10 +3138,10 @@ thay:[["Нам","Nam"],["Лан","Lan"],["Минь","Minh"]]},
 meo:"Здра́вствуйте dài và khó, người mới hay né. Mẹo của lớp tiếng Nga: bỏ hẳn chữ в thứ nhất khi nói — người Nga cũng nuốt nó, nghe ra “zdrá-stvuy-tye”. Thân mật thì chỉ cần Приве́т."},
 {id:"ru-quan",ten:"Gọi đồ ở quán",noi:"Quán ăn",
 boi:"Gọi đồ, hỏi giá, trả tiền. Chú ý: tiếng Nga đổi đuôi danh từ khi làm tân ngữ, nên câu gọi đồ nghe hơi khác từ điển.",
-cum:[["Да́йте, пожа́луйста…","Cho tôi…","Dáyte, pazhálusta"],
-["Ско́лько сто́ит?","Bao nhiêu tiền?","Skól'ka stóit"],
-["Э́то всё.","Thế thôi ạ.","Éta vsyo"],
-["Спаси́бо!","Cảm ơn!","Spasíba"]],
+cum:[["Да́йте, пожа́луйста…","Cho tôi…","Dáyte, pazhálusta","Да́йте là **mệnh lệnh “hãy đưa”**. Tiếng Nga sai khiến thẳng không bị coi là thô — chính chữ пожа́луйста đi kèm mới làm câu lịch sự. Khác hẳn tiếng Anh phải nói vòng “Can I have…”."],
+["Ско́лько сто́ит?","Bao nhiêu tiền?","Skól'ka stóit","Nghĩa đen **“đáng giá bao nhiêu”.** Một món thì сто́ит, nhiều món thì сто́ят — đuôi đổi theo số lượng, đây là nếp của cả tiếng Nga."],
+["Э́то всё.","Thế thôi ạ.","Éta vsyo","“Thế là tất cả.” Nói câu này để chốt, khỏi bị hỏi thêm “còn gì nữa không”."],
+["Спаси́бо!","Cảm ơn!","Spasíba","Rút từ **“спаси Бог” — cầu Trời phù hộ (cho anh).** Biết gốc thì vừa nhớ mặt chữ vừa hiểu vì sao nó dài đến thế."]],
 luot:[
 {ai:"may",en:"Здра́вствуйте! Что вы хоти́те?",pa:"Zdrávstvuyte! Shto vy hatíte?",vi:"Chào anh! Anh dùng gì ạ?"},
 {ai:"ban",en:"Да́йте, пожа́луйста, ко́фе.",pa:"Dáyte, pazhálusta, kófe.",vi:"Cho tôi một cà phê.",
@@ -3150,10 +3153,10 @@ thay:[["ко́фе","cà phê"],["чай","trà"],["во́ду","nước"],["с�
 meo:"пожа́луйста là chữ vạn năng: vừa là “làm ơn”, vừa là “của anh đây”, vừa là “không có gì”. Nhét nó vào câu nào cũng lịch sự hẳn lên."},
 {id:"ru-duong",ten:"Hỏi đường",noi:"Ngoài phố",
 boi:"Hỏi đường và nghe chỉ dẫn. Phần khó là nghe, nên trong đoạn có sẵn câu xin nói chậm lại.",
-cum:[["Извини́те, где…?","Xin lỗi, … ở đâu ạ?","Izviníte, gdye"],
-["Иди́те пря́мо.","Anh đi thẳng.","Idíte pryáma"],
-["Напра́во / нале́во","Bên phải / bên trái","Napráva / naléva"],
-["Говори́те ме́дленнее, пожа́луйста.","Anh nói chậm hơn giúp tôi.","Gavaríte médlennee, pazhálusta"]],
+cum:[["Извини́те, где…?","Xin lỗi, … ở đâu ạ?","Izviníte, gdye","**где hỏi chỗ đứng yên (“ở đâu”), куда́ mới hỏi hướng đi tới (“đi đâu”).** Hỏi nhà ga nằm ở đâu thì dùng где."],
+["Иди́те пря́мо.","Anh đi thẳng.","Idíte pryáma","Иди́те là đi **bằng chân**; đi bằng xe cộ phải dùng е́хать. Tiếng Nga tách đôi hai kiểu đi mà tiếng Việt gộp làm một."],
+["Напра́во / нале́во","Bên phải / bên trái","Napráva / naléva","пра́во là phải, ле́во là trái, thêm **на = “về phía”.** Cùng một khuôn, đổi mỗi chữ gốc."],
+["Говори́те ме́дленнее, пожа́луйста.","Anh nói chậm hơn giúp tôi.","Gavaríte médlennee, pazhálusta","**ме́дленнее là dạng so sánh hơn: “chậm hơn”.** Đây là câu cứu mạng của người mới — thuộc sớm chừng nào đỡ chừng ấy."]],
 luot:[
 {ai:"ban",en:"Извини́те, где метро́?",pa:"Izviníte, gdye mitró?",vi:"Xin lỗi, ga tàu điện ngầm ở đâu ạ?",
 thay:[["метро́","tàu điện ngầm"],["вокза́л","nhà ga"],["апте́ка","hiệu thuốc"],["банк","ngân hàng"]]},
@@ -3164,10 +3167,10 @@ thay:[["метро́","tàu điện ngầm"],["вокза́л","nhà ga"],["ап
 meo:"Câu đáng thuộc nhất đoạn này là Говори́те ме́дленнее — nói được nó thì không bao giờ kẹt, vì ai cũng sẵn lòng nói lại chậm hơn."},
 {id:"ru-mua",ten:"Mua sắm",noi:"Cửa hàng",
 boi:"Hỏi giá, hỏi cỡ, trả tiền.",
-cum:[["Ско́лько э́то сто́ит?","Cái này bao nhiêu?","Skól'ka éta stóit"],
-["Мо́жно посмотре́ть?","Cho tôi xem được không?","Mózhna pasmatrét'"],
-["Э́то до́рого.","Đắt quá.","Éta dóraga"],
-["Я возьму́ э́то.","Tôi lấy cái này.","Ya vaz'mú éta"]],
+cum:[["Ско́лько э́то сто́ит?","Cái này bao nhiêu?","Skól'ka éta stóit","Vẫn khuôn ở trên, thêm э́то cho rõ “cái này” khi đang chỉ tay vào món hàng."],
+["Мо́жно посмотре́ть?","Cho tôi xem được không?","Mózhna pasmatrét'","**Мо́жно một chữ thay cả câu xin phép: “có được không”.** Ghép với động từ nào cũng ra một câu xin phép hoàn chỉnh."],
+["Э́то до́рого.","Đắt quá.","Éta dóraga","до́рого vừa nghĩa “đắt” vừa cùng gốc với “quý giá”. Nói câu này là **mở lời mặc cả**, chưa phải chê."],
+["Я возьму́ э́то.","Tôi lấy cái này.","Ya vaz'mú éta","возьму́ là **thì tương lai của взять (lấy)** — “tôi sẽ lấy cái này”. Câu chốt mua."]],
 luot:[
 {ai:"may",en:"Здра́вствуйте! Вам помо́чь?",pa:"Zdrávstvuyte! Vam pamóch'?",vi:"Chào anh! Anh cần giúp gì không?"},
 {ai:"ban",en:"Мо́жно посмотре́ть э́то?",pa:"Mózhna pasmatrét' éta?",vi:"Cho tôi xem cái này được không?"},
@@ -3178,10 +3181,10 @@ luot:[
 meo:"Коне́чно viết có ч nhưng đọc là “ka-NYÉSH-na” — một trong vài chữ tiếng Nga đọc lệch hẳn mặt chữ. Thuộc riêng chữ này, đừng suy từ chính tả."},
 {id:"ru-taxi",ten:"Đi taxi",noi:"Trên xe",
 boi:"Nói điểm đến, hỏi giá, xuống xe.",
-cum:[["В аэропо́рт, пожа́луйста.","Cho tôi ra sân bay.","V aerapórt, pazhálusta"],
-["Ско́лько бу́дет сто́ить?","Hết bao nhiêu ạ?","Skól'ka búdit stóit'"],
-["Останови́тесь здесь.","Dừng ở đây giúp tôi.","Astanavítis' zdyes'"],
-["Сда́чи не на́до.","Khỏi thối lại.","Sdáchi ni náda"]],
+cum:[["В аэропо́рт, пожа́луйста.","Cho tôi ra sân bay.","V aerapórt, pazhálusta","**в + nơi đến = “vào trong”.** Lên taxi chỉ cần nói nơi đến, không phải nói câu đủ chủ vị — người Nga cũng nói gọn vậy."],
+["Ско́лько бу́дет сто́ить?","Hết bao nhiêu ạ?","Skól'ka búdit stóit'","**бу́дет = “sẽ”.** Hỏi giá TRƯỚC khi xe lăn bánh, đó mới là chỗ dùng của thì tương lai ở đây."],
+["Останови́тесь здесь.","Dừng ở đây giúp tôi.","Astanavítis' zdyes'","Dạng mệnh lệnh lịch sự (đuôi -тесь, ngôi số nhiều) — **nói với người lạ thì luôn dùng dạng này**, dạng thân mật để dành cho người nhà."],
+["Сда́чи не на́до.","Khỏi thối lại.","Sdáchi ni náda","сда́ча là **tiền thối**; не на́до là “không cần”. Cả câu đúng bằng “khỏi thối lại” của mình."]],
 luot:[
 {ai:"may",en:"Здра́вствуйте! Куда́ е́дем?",pa:"Zdrávstvuyte! Kudá yédim?",vi:"Chào anh! Mình đi đâu ạ?"},
 {ai:"ban",en:"В аэропо́рт, пожа́луйста.",pa:"V aerapórt, pazhálusta.",vi:"Cho tôi ra sân bay.",
@@ -3193,10 +3196,10 @@ thay:[["аэропо́рт","sân bay"],["центр","trung tâm"],["вокза
 meo:"Tên nơi chốn sau в phải đổi đuôi: аэропо́рт thành в аэропо́рт thì giữ nguyên, nhưng Москва́ thành в Москву́ khi nói đi tới. Lúc chưa chắc, cứ nói tên trơ ra — tài xế vẫn hiểu."},
 {id:"ru-khachsan",ten:"Nhận phòng khách sạn",noi:"Khách sạn",
 boi:"Nhận phòng, hỏi giờ ăn sáng, hỏi wifi.",
-cum:[["У меня́ есть бронь.","Tôi có đặt phòng.","U minyá yest' bron'"],
-["Во ско́лько за́втрак?","Mấy giờ ăn sáng ạ?","Va skól'ka záftrak"],
-["Како́й паро́ль от ва́й-фа́я?","Mật khẩu wifi là gì ạ?","Kakóy paról' at váy-fáya"],
-["Спаси́бо большо́е!","Cảm ơn nhiều!","Spasíba bal'shóye"]],
+cum:[["У меня́ есть бронь.","Tôi có đặt phòng.","U minyá yest' bron'","**Tiếng Nga không có động từ “có”** — họ nói vòng: “ở chỗ tôi thì tồn tại…”. У меня́ есть là khuôn cốt lõi, muốn nói có gì cũng lắp vào đây."],
+["Во ско́лько за́втрак?","Mấy giờ ăn sáng ạ?","Va skól'ka záftrak","**во ско́лько = “vào lúc mấy giờ”** (khác ско́лько là “bao nhiêu”). Thêm во là đổi từ hỏi số lượng sang hỏi giờ."],
+["Како́й паро́ль от ва́й-фа́я?","Mật khẩu wifi là gì ạ?","Kakóy paról' at váy-fáya","**от = “của, lấy từ”** — mật khẩu thuộc về cái wifi. Người Nga mượn thẳng chữ wi-fi rồi đọc theo lối Nga."],
+["Спаси́бо большо́е!","Cảm ơn nhiều!","Spasíba bal'shóye","большо́е là “lớn” — **“cảm ơn lớn”**, tức cảm ơn nhiều. Tiếng Nga đo lòng biết ơn bằng kích thước."]],
 luot:[
 {ai:"may",en:"До́брый день! Чем могу́ помо́чь?",pa:"Dóbryy den'! Chem magú pamóch'?",vi:"Chào anh! Tôi giúp gì được ạ?"},
 {ai:"ban",en:"У меня́ есть бронь на фами́лию Нгуе́н.",pa:"U minyá yest' bron' na famíliyu Nguyén.",vi:"Tôi có đặt phòng dưới họ Nguyễn."},
@@ -3209,10 +3212,10 @@ meo:"Đánh vần họ tên cho người Nga là việc gần như lần nào c�
 const NOI_TRUNG=[
 {id:"zh-chao",ten:"Chào hỏi và làm quen",noi:"Gặp người mới",
 boi:"Mấy câu mở đầu với người Trung Quốc. Chú ý thanh điệu — sai thanh là ra chữ khác hẳn.",
-cum:[["你好！","Xin chào!","nǐ hǎo"],
-["我叫…","Tôi tên là…","wǒ jiào"],
-["很高兴认识你。","Rất vui được gặp bạn.","hěn gāoxìng rènshi nǐ"],
-["再见！","Tạm biệt!","zàijiàn"]],
+cum:[["你好！","Xin chào!","nǐ hǎo","你 (bạn) + 好 (tốt) = **“bạn vẫn tốt chứ”.** Trang trọng thì nói 您好 — chữ 您 chính là 你 có thêm 心 (tâm) ở dưới: thêm cái tâm vào là thành kính trọng."],
+["我叫…","Tôi tên là…","wǒ jiào","**叫 nghĩa gốc là “kêu, gọi”** — “tôi được gọi là…”. Lối nghĩ giống hệt tiếng Nga, khác hẳn tiếng Anh “I am…”."],
+["很高兴认识你。","Rất vui được gặp bạn.","hěn gāoxìng rènshi nǐ","高兴 là vui; **认识 là quen biết MẶT người, khác 知道 là biết một việc.** Gặp người thì luôn là 认识."],
+["再见！","Tạm biệt!","zàijiàn","**再 (lại) + 见 (gặp) = “gặp lại”.** Đúng y cách nghĩ của До свидания tiếng Nga — hai thứ tiếng xa nhau mà cùng một lối."]],
 luot:[
 {ai:"may",en:"你好！我叫李明。",pa:"Nǐ hǎo! Wǒ jiào Lǐ Míng.",vi:"Xin chào! Tôi tên là Lý Minh."},
 {ai:"ban",en:"你好！我叫阿南。",pa:"Nǐ hǎo! Wǒ jiào Ā Nán.",vi:"Xin chào! Tôi tên là A Nam.",
@@ -3226,10 +3229,10 @@ thay:[["阿南","A Nam"],["阿兰","A Lan"],["阿明","A Minh"]]},
 meo:"Được khen tiếng Trung giỏi thì đừng nói 谢谢 — người Trung Quốc đáp lại bằng 哪里哪里 (đâu có đâu). Khiêm tốn là phép lịch sự mặc định ở đây, nhận lời khen thẳng nghe hơi vô duyên."},
 {id:"zh-quan",ten:"Gọi món ở quán",noi:"Quán ăn",
 boi:"Gọi món, hỏi cay hay không, tính tiền.",
-cum:[["我要…","Tôi muốn…","wǒ yào"],
-["这个多少钱？","Cái này bao nhiêu tiền?","zhège duōshao qián"],
-["不要辣。","Đừng cay.","bú yào là"],
-["买单！","Tính tiền!","mǎidān"]],
+cum:[["我要…","Tôi muốn…","wǒ yào","**要 là “cần, muốn lấy”.** Gọi món chỉ cần 要 là đủ, thêm 请 (xin) vào đầu cho lịch sự hơn."],
+["这个多少钱？","Cái này bao nhiêu tiền?","zhège duōshao qián","**多少 là “nhiều ít” ghép lại thành “bao nhiêu”.** Tiếng Trung hay ghép hai chữ trái nghĩa để hỏi mức độ — 大小 (lớn nhỏ) là cỡ, 长短 (dài ngắn) là độ dài."],
+["不要辣。","Đừng cay.","bú yào là","不要 là “đừng”. **Phải nói TRƯỚC khi người ta nấu** — nói sau thì đồ đã ra rồi."],
+["买单！","Tính tiền!","mǎidān","**买 (mua) + 单 (cái đơn) = “mua cái hoá đơn”**, tức là trả tiền. Nghĩ ra được hình ảnh này thì không bao giờ quên."]],
 luot:[
 {ai:"may",en:"您好，要点什么？",pa:"Nín hǎo, yào diǎn shénme?",vi:"Chào anh, anh gọi gì ạ?"},
 {ai:"ban",en:"我要一碗牛肉面。",pa:"Wǒ yào yì wǎn niúròu miàn.",vi:"Cho tôi một bát mì bò.",
@@ -3241,10 +3244,10 @@ thay:[["牛肉面","mì bò"],["炒饭","cơm rang"],["饺子","sủi cảo"],["
 meo:"不 đọc là bù, nhưng đứng trước một chữ thanh bốn thì đổi thành bú — 不要 đọc “bú yào”. Đây là luật đổi thanh, không phải ngoại lệ lẻ; nói đúng chỗ này là nghe rất khác."},
 {id:"zh-duong",ten:"Hỏi đường",noi:"Ngoài phố",
 boi:"Hỏi đường và nghe chỉ dẫn.",
-cum:[["请问，…在哪里？","Xin hỏi, … ở đâu ạ?","qǐngwèn, … zài nǎlǐ"],
-["一直走。","Đi thẳng.","yìzhí zǒu"],
-["往右拐 / 往左拐","Rẽ phải / rẽ trái","wǎng yòu guǎi / wǎng zuǒ guǎi"],
-["请再说一遍。","Nói lại giúp tôi.","qǐng zài shuō yí biàn"]],
+cum:[["请问，…在哪里？","Xin hỏi, … ở đâu ạ?","qǐngwèn, … zài nǎlǐ","**请问 = “xin phép hỏi”**, câu mở lời gần như bắt buộc khi hỏi người lạ. 在 chỉ vị trí, 哪里 là chỗ nào."],
+["一直走。","Đi thẳng.","yìzhí zǒu","**一直 = “một mạch”, không ngắt quãng.** 走 là đi bộ — đi xe thì phải dùng chữ khác."],
+["往右拐 / 往左拐","Rẽ phải / rẽ trái","wǎng yòu guǎi / wǎng zuǒ guǎi","**往 = “về phía”, 拐 = ngoặt.** Vẫn một khuôn, đổi mỗi chữ trái phải ở giữa."],
+["请再说一遍。","Nói lại giúp tôi.","qǐng zài shuō yí biàn","请 (xin) + 再 (lại) + 说 (nói) + **一遍 (một lượt trọn vẹn).** 遍 là lượng từ đếm số lần làm hết một vòng — khác 次 chỉ đếm lần."]],
 luot:[
 {ai:"ban",en:"请问，地铁站在哪里？",pa:"Qǐngwèn, dìtiě zhàn zài nǎlǐ?",vi:"Xin hỏi, ga tàu điện ngầm ở đâu ạ?",
 thay:[["地铁站","ga tàu điện ngầm"],["医院","bệnh viện"],["银行","ngân hàng"],["厕所","nhà vệ sinh"]]},
@@ -3255,10 +3258,10 @@ thay:[["地铁站","ga tàu điện ngầm"],["医院","bệnh viện"],["银行
 meo:"请再说一遍 là câu đáng thuộc nhất. Thêm 慢一点 (chậm một chút) vào sau nữa thì gần như ai cũng nói lại chậm hẳn."},
 {id:"zh-mua",ten:"Mua sắm và mặc cả",noi:"Chợ",
 boi:"Hỏi giá và mặc cả — ở chợ Trung Quốc mặc cả là chuyện thường, không mặc cả mới lạ.",
-cum:[["多少钱？","Bao nhiêu tiền?","duōshao qián"],
-["太贵了！","Đắt quá!","tài guì le"],
-["便宜一点吧。","Bớt chút đi.","piányi yìdiǎn ba"],
-["我就要这个。","Tôi lấy cái này.","wǒ jiù yào zhège"]],
+cum:[["多少钱？","Bao nhiêu tiền?","duōshao qián","Bản rút gọn của câu trên, dùng khi tay đã chỉ vào món rồi nên khỏi cần 这个."],
+["太贵了！","Đắt quá!","tài guì le","**太…了 là một cái khuôn: “quá… mất rồi”.** Lắp chữ nào vào giữa cũng được — 太大了 (to quá), 太小了 (nhỏ quá), 太快了 (nhanh quá)."],
+["便宜一点吧。","Bớt chút đi.","piányi yìdiǎn ba","一点 là “một chút”; **chữ 吧 ở cuối biến câu từ ra lệnh thành lời đề nghị mềm.** Bỏ 吧 đi nghe như bắt người ta phải giảm."],
+["我就要这个。","Tôi lấy cái này.","wǒ jiù yào zhège","**就 nhấn ý “chính là”** — tôi lấy đúng cái này thôi, không cái nào khác. Một chữ nhỏ mà dứt khoát hẳn."]],
 luot:[
 {ai:"may",en:"欢迎！您看看。",pa:"Huānyíng! Nín kànkan.",vi:"Mời anh! Anh xem đi ạ."},
 {ai:"ban",en:"这个多少钱？",pa:"Zhège duōshao qián?",vi:"Cái này bao nhiêu tiền?"},
@@ -3269,10 +3272,10 @@ luot:[
 meo:"“Hai” là 二 khi đếm số, nhưng là 两 khi đi với lượng từ: 两百块, 两个人. Nói 二百块 thì người ta vẫn hiểu nhưng nghe ra ngay là người nước ngoài."},
 {id:"zh-taxi",ten:"Đi taxi",noi:"Trên xe",
 boi:"Nói điểm đến, hỏi thời gian, xuống xe.",
-cum:[["请去…","Cho tôi tới…","qǐng qù"],
-["要多长时间？","Mất bao lâu ạ?","yào duō cháng shíjiān"],
-["在这里停。","Dừng ở đây.","zài zhèlǐ tíng"],
-["可以刷卡吗？","Quẹt thẻ được không ạ?","kěyǐ shuākǎ ma"]],
+cum:[["请去…","Cho tôi tới…","qǐng qù","请 (xin) + 去 (đi tới). Lên taxi chỉ cần nói tên nơi đến là đủ, không cần câu đầy đủ."],
+["要多长时间？","Mất bao lâu ạ?","yào duō cháng shíjiān","**多长 = “dài bao nhiêu”**, 时间 là thời gian. Tiếng Trung coi thời gian là một đoạn có độ dài, nên mới hỏi bằng chữ “dài”."],
+["在这里停。","Dừng ở đây.","zài zhèlǐ tíng","在 chỉ chỗ, 这里 là chỗ này, 停 là dừng. **Nói sớm một chút** vì xe còn chạy tới."],
+["可以刷卡吗？","Quẹt thẻ được không ạ?","kěyǐ shuākǎ ma","**刷卡 nghĩa đen là “quẹt thẻ”** (刷 vốn là quét, chải). Chữ 吗 ở cuối biến bất kỳ câu kể nào thành câu hỏi — đây là chìa khoá đặt câu hỏi của cả tiếng Trung."]],
 luot:[
 {ai:"may",en:"您好，去哪儿？",pa:"Nín hǎo, qù nǎr?",vi:"Chào anh, anh đi đâu ạ?"},
 {ai:"ban",en:"请去机场。",pa:"Qǐng qù jīchǎng.",vi:"Cho tôi ra sân bay.",
@@ -3284,10 +3287,10 @@ thay:[["机场","sân bay"],["火车站","ga tàu"],["市中心","trung tâm th�
 meo:"请 đặt đầu câu là đủ lịch sự cho mọi lời nhờ vả — 请去机场, 请在这里停. Không cần thêm gì nữa, và thiếu nó thì nghe như ra lệnh."},
 {id:"zh-bacsi",ten:"Đi khám bệnh",noi:"Bệnh viện",
 boi:"Tả chỗ đau và nghe dặn uống thuốc.",
-cum:[["我不舒服。","Tôi thấy không khoẻ.","wǒ bù shūfu"],
-["这里疼。","Chỗ này đau.","zhèlǐ téng"],
-["发烧了。","Bị sốt rồi.","fāshāo le"],
-["一天吃几次？","Ngày uống mấy lần ạ?","yì tiān chī jǐ cì"]],
+cum:[["我不舒服。","Tôi thấy không khoẻ.","wǒ bù shūfu","**舒服 là “dễ chịu”** — không dễ chịu tức là mệt, là ốm. Người Trung nói trạng thái trong người chứ ít kể tên bệnh."],
+["这里疼。","Chỗ này đau.","zhèlǐ téng","疼 là đau nhức. Chỉ tay vào chỗ đau rồi nói hai chữ — **ngắn mà đủ cho bác sĩ.**"],
+["发烧了。","Bị sốt rồi.","fāshāo le","**发 (phát) + 烧 (đốt) = “phát nóng lên”.** Chữ 了 ở cuối báo một tình trạng MỚI xảy ra, trước đó chưa có."],
+["一天吃几次？","Ngày uống mấy lần ạ?","yì tiān chī jǐ cì","**Tiếng Trung nói “ĂN thuốc” (吃药), không nói “uống thuốc”.** 几 dùng để hỏi một con số nhỏ — hỏi số lớn phải dùng 多少."]],
 luot:[
 {ai:"may",en:"您哪里不舒服？",pa:"Nín nǎlǐ bù shūfu?",vi:"Bác thấy chỗ nào không khoẻ?"},
 {ai:"ban",en:"我头疼，还发烧了。",pa:"Wǒ tóu téng, hái fāshāo le.",vi:"Tôi đau đầu, lại còn sốt nữa.",
@@ -10061,7 +10064,7 @@ ds.appendChild(o);
 });
 app.appendChild(ds);
 }
-var TEN_BUOC=["1 · Nghe","2 · Cụm chính","3 · Nhắc lại","4 · Đổi từ","5 · Đóng vai"];
+var TEN_BUOC=["1 · Nghe","2 · Hiểu cụm","3 · Nhắc lại","4 · Đổi từ","5 · Đóng vai"];
 function renderNoiCt(){
 var bo=boNoi(),t=null,i;
 if(bo)for(i=0;i<bo.length;i++)if(bo[i].id===view.s)t=bo[i];
@@ -10143,12 +10146,14 @@ app.appendChild(hang);
 app.appendChild(khung);
 }
 function veB2(t){
-app.appendChild(el('<div class="note" style="margin-bottom:12px">Người bản xứ không ghép từng chữ rồi mới thành câu — họ bật ra nguyên cụm. Thuộc mấy cụm này thì nói trôi; học từng chữ rời thì nói nhát gừng. Nghe rồi nhắc lại từng cụm, bao nhiêu lần cũng được.</div>'));
+app.appendChild(el('<div class="note" style="margin-bottom:12px">Người bản xứ không ghép từng chữ rồi mới thành câu — họ bật ra nguyên cụm. Mỗi cụm dưới đây có kèm <b>vì sao người ta nói thế</b>: hiểu được cái lý bên trong thì nhớ lâu hơn học thuộc nhiều lần, và đem lắp sang câu khác được. Nghe rồi nhắc lại, bao nhiêu lần cũng được.</div>'));
 t.cum.forEach(function(c){
-var the=el('<div class="nt-the"><div class="en"></div><div class="pa"></div><div class="vi"></div><div class="nt-hang"></div><div class="kq"></div></div>');
+var the=el('<div class="nt-the"><div class="en"></div><div class="pa"></div><div class="vi"></div><div class="y"></div><div class="nt-hang"></div><div class="kq"></div></div>');
 the.querySelector(".en").textContent=c[0];
 if(c[2])the.querySelector(".pa").textContent=c[2];else the.querySelector(".pa").remove();
 the.querySelector(".vi").textContent=c[1];
+var oY=the.querySelector(".y");
+if(c[3])oY.innerHTML=esc(c[3]).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>");else oY.remove();
 var h=the.querySelector(".nt-hang"),kq=the.querySelector(".kq");
 var bN=el('<button class="btn sm ghost">'+ic("loa",17)+'<span>Nghe</span></button>');
 bN.onclick=function(){speak(c[0]);};
