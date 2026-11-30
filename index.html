@@ -2,7 +2,7 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://apis.google.com 'sha256-ahWu56gxNiBDTRXw1Tg4WnyBQTzWZNYRkiNQ/b7+zXA=' 'sha256-vgZbjmW3wQDp2XStwOzPZR48CxDchbX3l5MOje7bikU=' 'sha256-rF96IKT6mIiaKVagcvyYiedN+p1JkVaNLleP/mpYYEs=' 'sha256-Bq49RA4GDKmPUw2Nq+HYW//HHv2+jOT++R36qZVYB1I=' 'sha256-0DwxjqKHu+giatjcSBgh6I+o/H6UXGTfCpQ5+pu3fv4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.googleusercontent.com; font-src 'self' data:; connect-src 'self' https://*.googleapis.com https://www.gstatic.com; worker-src 'self'; manifest-src 'self'; media-src 'self' data: blob:; frame-src 'self' https://winspeak.web.app https://accounts.google.com https://apis.google.com; base-uri 'none'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://apis.google.com 'sha256-ahWu56gxNiBDTRXw1Tg4WnyBQTzWZNYRkiNQ/b7+zXA=' 'sha256-vgZbjmW3wQDp2XStwOzPZR48CxDchbX3l5MOje7bikU=' 'sha256-HudF+W/qv7Dz3DxbgKb+ZVAStyhrXrfpt1f00y1dC3s=' 'sha256-Bq49RA4GDKmPUw2Nq+HYW//HHv2+jOT++R36qZVYB1I=' 'sha256-0DwxjqKHu+giatjcSBgh6I+o/H6UXGTfCpQ5+pu3fv4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.googleusercontent.com; font-src 'self' data:; connect-src 'self' https://*.googleapis.com https://www.gstatic.com; worker-src 'self'; manifest-src 'self'; media-src 'self' data: blob:; frame-src 'self' https://winspeak.web.app https://accounts.google.com https://apis.google.com; base-uri 'none'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#3D5CE0">
 <meta name="referrer" content="no-referrer">
@@ -636,6 +636,17 @@ color:var(--ink);display:grid;place-items:center;cursor:pointer}
 .kt-diem{display:flex;gap:14px;align-items:baseline;background:var(--surface);border-radius:var(--r);
 padding:13px 16px;margin-bottom:12px;position:sticky;top:60px;z-index:3;box-shadow:var(--sh)}
 .kt-diem b{font-family:var(--f-head);font-size:22px}
+.kt-bai{background:var(--surface);border-radius:var(--r);padding:16px 18px;margin-bottom:16px;box-shadow:var(--sh)}
+.kt-bai .loai{font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--accent)}
+.kt-bai h3{font-family:var(--f-head);font-size:19px;margin:5px 0 10px}
+.kt-bai p{font-size:16.5px;line-height:1.75;margin:0 0 9px}
+.kt-bai p:last-child{margin-bottom:0}
+.kt-bai .che{font-size:15px;color:var(--muted);line-height:1.6}
+.kt-cue{background:var(--surface);border-radius:var(--r);padding:17px 18px;margin-bottom:14px;box-shadow:var(--sh)}
+.kt-cue h3{font-family:var(--f-head);font-size:19px;margin:0 0 10px}
+.kt-cue ul{margin:0 0 12px;padding-left:20px}
+.kt-cue li{font-size:16px;line-height:1.7}
+.kt-cue .khung{background:var(--sunken);border-radius:var(--r-sm);padding:12px 14px;font-size:15px;line-height:1.7;margin-bottom:10px}
 .kt-giai{font-size:13.5px;line-height:1.6;color:var(--muted);margin-top:9px;
 border-left:3px solid var(--accent);padding-left:11px}
 .hi-ds{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:11px;margin-bottom:8px}
@@ -2581,6 +2592,43 @@ luyen:[["How ___ money do you have?","much","many","a lot","few"],
 ]}
 ];
 const KYTHI_ANH=[
+{id:"toeic-p2-hoidap",ky:"TOEIC",kieu:"mcq",ngheHoi:true,ten:"Part 2 — Hỏi và đáp",
+mo:"Câu hỏi CHỈ có tiếng, không hiện chữ — đúng như phòng thi. Ba lựa chọn, và cái bẫy lớn nhất không phải nghe không ra, mà là đáp án đúng kiểu nhưng sai loại câu hỏi. Nghe lại bao nhiêu lần cũng được, ở đây không ai bấm giờ. Trả lời xong mới hiện chữ để đối chiếu.",
+cau:[
+["Where did you put the sales report?","On your desk.","At three o'clock.","Yes, I did.","Where hỏi CHỖ. “At three o'clock” trả lời đúng kiểu nhưng sai loại câu hỏi — nó trả lời When. Còn câu hỏi bắt đầu bằng Where, When, Who, Why, How thì KHÔNG BAO GIỜ trả lời bằng Yes/No."],
+["When is the training session?","Next Monday morning.","In the main hall.","By the HR manager.","When hỏi LÚC NÀO. Hai đáp án kia trả lời Where và Who — cùng một câu nhưng khác chữ hỏi."],
+["Who's handling the Nakamura account?","Linda is, I think.","In the top drawer.","It went very well.","Who hỏi NGƯỜI. “Linda is” là câu rút gọn của “Linda is handling it” — Part 2 đáp rất gọn, đừng chờ câu đầy đủ."],
+["Why was the meeting cancelled?","Because the client postponed.","In the conference room.","Yes, at nine.","Why hỏi LÝ DO, nên đáp án hay bắt đầu bằng Because hoặc To. Nhưng coi chừng: nhiều câu Why đúng lại không có chữ Because nào cả."],
+["How long will the repairs take?","About two weeks.","Down the hall.","By credit card.","How long hỏi BAO LÂU. “Down the hall” là trả lời Where, “By credit card” là trả lời How — chỉ khác một chữ sau How mà sang hẳn loại khác."],
+["Would you like me to send you the file?","That would be great, thanks.","It's a very large file.","No, I haven't been there.","Câu đề nghị giúp thì chỉ cần nhận hoặc từ chối. Bẫy ở đáp án nhắc lại chữ “file” — Part 2 rất hay gài chữ lặp để mình bám vào mà chọn."],
+["The printer isn't working again.","I'll call maintenance.","Yes, I printed it.","It's on the second floor.","Đây là câu KỂ, không phải câu hỏi — Part 2 có khá nhiều câu như vậy. Gặp câu kể thì đáp án đúng là một phản ứng hợp lý, không phải một câu trả lời."],
+["Should we take the train or drive?","The train is faster.","Yes, we should.","At the station.","Câu hỏi lựa chọn (A or B) KHÔNG trả lời bằng Yes/No. Đáp án đúng chọn một bên, hoặc nói “either” / “neither”."],
+["Haven't you finished the report yet?","Almost — I need one more hour.","No, I don't have one.","It's a good report.","Câu hỏi phủ định vẫn trả lời y như câu hỏi thường: chữ “Haven't” không đổi nghĩa gì cả, nó chỉ làm rối tai."],
+["Where can I find the supply room?","I'll show you.","Last Friday.","About twenty boxes.","Đáp án đúng KHÔNG nói ra địa điểm nào. Dạng đáp gián tiếp này chiếm phần lớn câu khó của Part 2 — cứ chờ nghe tên một cái phòng là trượt."],
+["How was your flight?","A little bumpy, but fine.","At gate twelve.","I fly every month.","How was… hỏi CẢM NHẬN về chuyện đã qua. “I fly every month” nói về thói quen, sai thì."],
+["Do you know when the store opens?","At nine, I believe.","Yes, I do.","It's a new store.","Nhìn thì tưởng câu Yes/No, thực chất là hỏi GIỜ. “Yes, I do” đúng ngữ pháp mà vô dụng — Part 2 gài đúng chỗ này, và đây là câu nhiều người sai nhất."]]},
+{id:"toeic-p3-hoithoai",ky:"TOEIC",kieu:"doc",ten:"Part 3 — Nghe hội thoại",
+mo:"Hai người nói chuyện, rồi ba câu hỏi. Kịch bản đang giấu đi: nghe trước đã, bí quá mới mở. Mẹo của phòng thi là ĐỌC CÂU HỎI TRƯỚC khi đoạn hội thoại bắt đầu — biết mình cần tìm gì thì nghe nhẹ hẳn.",
+bai:{loai:"HỘI THOẠI · VĂN PHÒNG",an:true,dong:[
+"Woman: Hi, I'm calling about the office chairs we ordered last week. They still haven't arrived.",
+"Man: I'm sorry about that. Let me check. It looks like the shipment was delayed at our warehouse.",
+"Woman: We really need them before Friday. We have four new staff starting on Monday.",
+"Man: I understand. I can have them delivered on Thursday morning, and I'll waive the delivery fee for the trouble."]},
+cau:[
+["Why is the woman calling?","To follow up on a late order.","To place a new order.","To cancel a delivery.","To ask for a refund.","Câu đầu của người gọi gần như luôn là lý do gọi. “They still haven't arrived” — hàng đặt rồi mà chưa tới, tức là hỏi cho ra lẽ chứ không phải đặt mới."],
+["What does the woman say will happen on Monday?","New employees will start.","A shipment will arrive.","The office will close.","A meeting will be held.","Bẫy nằm ở chỗ đoạn này có hai mốc thời gian: Friday (cần ghế) và Monday (nhân viên mới tới). Nghe lướt là lẫn hai mốc với nhau."],
+["What does the man offer to do?","Remove the delivery charge.","Send replacement chairs.","Give a full refund.","Extend the warranty.","“Waive the fee” nghĩa là bỏ không thu khoản phí đó. Đáp án đúng của TOEIC gần như không bao giờ dùng lại đúng chữ trong bài — nó nói lại bằng chữ khác."]]},
+{id:"toeic-p4-bainoi",ky:"TOEIC",kieu:"doc",ten:"Part 4 — Nghe bài nói ngắn",
+mo:"Một người nói liền mạch: thông báo, tin nhắn thoại, quảng cáo, hướng dẫn tham quan. Khó hơn Part 3 vì không có người thứ hai hỏi lại giúp mình. Câu hỏi bám theo ĐÚNG THỨ TỰ bài nói — câu 1 nằm ở đầu, câu cuối nằm ở cuối.",
+bai:{loai:"THÔNG BÁO · SÂN BAY",an:true,dong:[
+"Attention, passengers. Flight 702 to Singapore will now depart from Gate 14, instead of Gate 9.",
+"This change is due to maintenance work at the original gate.",
+"Boarding will begin in approximately twenty minutes.",
+"Passengers travelling with small children may board first. Thank you for your patience."]},
+cau:[
+["Where is this announcement being made?","At an airport.","At a train station.","On a bus.","At a hotel.","Không cần nghe hết: “Flight”, “depart”, “Gate”, “boarding” — bốn chữ ấy đủ chốt. Câu hỏi về NƠI CHỐN thường giải được bằng vài chữ rải rác chứ không nằm ở một câu nào."],
+["Why was the gate changed?","Because of maintenance work.","Because of bad weather.","Because the flight is delayed.","Because the plane is full.","“Due to” chính là “because of”. Ba đáp án kia đều là lý do RẤT HAY GẶP ngoài đời — đó là cách TOEIC gài: nghe quen tai hơn cái đúng."],
+["Who may board first?","Passengers with small children.","Business class passengers.","Members of the loyalty club.","Passengers without luggage.","Câu này nằm ở cuối bài, đúng như thứ tự câu hỏi. Nghe tới đây nhiều người đã buông vì tưởng hết bài."]]},
 {id:"toeic-p5-tuloai",ky:"TOEIC",kieu:"mcq",ten:"Part 5 — Chọn đúng từ loại",
 mo:"Dạng chiếm nhiều câu nhất Part 5. Bốn đáp án là bốn dạng của cùng một gốc từ (success / successful / successfully / succeed). Không cần hiểu cả câu: chỉ cần nhìn CHỖ TRỐNG nằm ở vị trí nào trong câu.",
 cau:[
@@ -2623,6 +2671,44 @@ cau:[
 ["The payment is due ___ the end of the month.","at","in","on","by","at the end of là cụm cố định."],
 ["He was promoted ___ his excellent performance.","due to","due","although","however","due to + danh từ, nghĩa là nhờ vào / do bởi."]
 ]},
+{id:"toeic-p6-doan",ky:"TOEIC",kieu:"doc",ten:"Part 6 — Điền vào đoạn văn",
+mo:"Giống Part 5 nhưng chỗ trống nằm trong một đoạn văn, nên có chỗ PHẢI đọc câu trước câu sau mới chọn được — nhất là chỗ điền từ nối. Đọc cả đoạn một lượt trước khi điền.",
+bai:{loai:"EMAIL NỘI BỘ",tieu:"To: All staff — Subject: Parking during building work",doc:true,dong:[
+"Dear all,",
+"Starting next Monday, the main car park will be closed for repairs. The work is expected to ___(1) about three weeks.",
+"During this period, staff may park in the lot behind the Grant Street entrance. ___(2), spaces there are limited, so we encourage carpooling where possible.",
+"If you usually arrive after nine o'clock, please ___(3) using public transport on those days.",
+"We apologise for the ___(4) and thank you for your cooperation.",
+"Facilities Team"]},
+cau:[
+["(1) The work is expected to ___ about three weeks.","take","spend","cost","pass","“take + khoảng thời gian” là khuôn cố định cho việc TỐN BAO LÂU. “spend” thì người mới là chủ ngữ (I spend two hours), còn “cost” là tốn TIỀN."],
+["(2) ___, spaces there are limited.","However","Therefore","For example","In addition","Câu trước đưa ra chỗ đỗ thay thế, câu sau nêu hạn chế — quan hệ TƯƠNG PHẢN. Đây là dạng riêng của Part 6: nhìn một mình câu đó thì đáp án nào cũng xuôi, phải đọc câu TRƯỚC mới chọn được."],
+["(3) Please ___ using public transport.","consider","consideration","considerate","considering","Sau “please” là động từ nguyên thể. Và “consider” đi với V-ing (consider using), không đi với to-V."],
+["(4) We apologise for the ___.","inconvenience","inconvenient","inconveniently","inconvenienced","Sau mạo từ “the” phải là DANH TỪ. “We apologise for the inconvenience” là câu gần như có sẵn trong mọi thư xin lỗi tiếng Anh — thuộc nguyên cụm."]]},
+{id:"toeic-p7-email",ky:"TOEIC",kieu:"doc",ten:"Part 7 — Đọc hiểu: thư điện tử",
+mo:"Đọc câu hỏi trước, rồi quét bài tìm chỗ chứa câu trả lời. Đừng dịch cả bài: Part 7 dài, dịch hết là hết giờ. Câu hỏi “mục đích của thư” thì đáp án gần như luôn nằm ở đoạn ĐẦU.",
+bai:{loai:"THƯ XÁC NHẬN",tieu:"From: registrations@globex-conf.com — Subject: Your registration",doc:true,dong:[
+"Dear Ms Tran,",
+"Thank you for registering for the Globex Annual Conference, which takes place from 12 to 14 March.",
+"Your badge will be available for collection at the main entrance from 8 a.m. on 12 March. Please bring photo identification.",
+"Please note that the workshop on data security on 13 March has been moved from Room B to Room D, as demand was higher than expected.",
+"If you require a letter to support a visa application, reply to this message before 20 February.",
+"We look forward to welcoming you."]},
+cau:[
+["What is the main purpose of the email?","To confirm a conference registration.","To invite someone to speak.","To ask for payment.","To cancel an event.","Mục đích nằm ở đoạn đầu: “Thank you for registering”. Ba đáp án kia đều là loại thư CÓ THẬT ngoài đời, chỉ là không phải thư này."],
+["What change does the email mention?","A workshop has moved to a different room.","The conference dates have changed.","A speaker has been replaced.","The entrance has been closed.","“Please note that…” gần như luôn là chỗ báo thay đổi — thấy cụm đó thì dừng lại đọc kỹ."],
+["What should Ms Tran do if she needs a visa letter?","Reply before 20 February.","Call the organisers.","Bring photo identification.","Collect her badge early.","Bẫy ở đáp án “Bring photo identification” — câu ấy CÓ trong bài, nhưng nó nói về chuyện lấy thẻ, không liên quan gì tới visa. Đúng chữ mà sai chỗ là lỗi phổ biến nhất của Part 7."]]},
+{id:"toeic-p7-thongbao",ky:"TOEIC",kieu:"doc",ten:"Part 7 — Đọc hiểu: thông báo",
+mo:"Thông báo ngắn nhưng dày thông tin: ngày tháng, cái gì đóng, cái gì vẫn mở, ai được bù. Câu hỏi hay nhắm đúng vào chỗ phân biệt — thứ ĐÓNG và thứ KHÔNG đóng.",
+bai:{loai:"THÔNG BÁO",tieu:"NOTICE — Riverside Community Centre",doc:true,dong:[
+"The swimming pool will be closed for its annual cleaning from 3 to 10 August.",
+"All other facilities, including the gym and the tennis courts, will remain open as usual.",
+"Members whose passes expire during this period will have them extended by one week at no charge.",
+"For any questions, please speak to the staff at the front desk."]},
+cau:[
+["What will be closed in August?","The swimming pool.","The gym.","The tennis courts.","The whole centre.","Câu thứ hai nói rõ phòng tập và sân tennis VẪN MỞ. Đây là dạng câu hỏi đo xem mình có đọc hết hay chỉ chộp lấy chữ “closed” rồi đoán."],
+["What happens to a pass that expires on 5 August?","It is extended free of charge.","It is refunded.","It is cancelled.","It must be renewed early.","“At no charge” nghĩa là không mất tiền. Ngày 5 tháng 8 nằm trong khoảng 3–10 nên thuộc diện được bù — câu hỏi bắt mình đối chiếu NGÀY chứ không chỉ đọc chữ."],
+["What should members with questions do?","Speak to staff at the front desk.","Send an email.","Visit the website.","Call after 10 August.","Câu cuối của thông báo gần như luôn là chỗ chỉ cách liên hệ."]]},
 {id:"toeic-tuvung",ky:"TOEIC",kieu:"tu",ten:"Từ vựng công sở hay ra đề",
 mo:"Những từ đi đi lại lại trong đề TOEIC: hợp đồng, báo giá, họp hành, giao hàng, nhân sự. Nhớ được bảng này là đọc Part 7 nhẹ hẳn.",
 tu:[
@@ -2721,6 +2807,36 @@ tu:[
 ["enhance","/ɪnˈhɑːns/","nâng cao","Exercise enhances concentration.","Vận động giúp tập trung tốt hơn."],
 ["undertake","/ˌʌndəˈteɪk/","tiến hành","The university undertook a large study.","Trường tiến hành một nghiên cứu lớn."]
 ]},
+{id:"ielts-reading-tfng",ky:"IELTS",kieu:"doc",ten:"Reading — TRUE / FALSE / NOT GIVEN",
+mo:"Dạng mất điểm nhiều nhất của IELTS Reading, và luôn vì cùng một lý do: lẫn FALSE với NOT GIVEN. FALSE là bài nói NGƯỢC lại. NOT GIVEN là bài KHÔNG NÓI tới. Thấy câu nghe hợp lý quá mà bài không hề nhắc — đó là NOT GIVEN, đừng lấy hiểu biết ngoài đời ra chấm.",
+bai:{loai:"BÀI ĐỌC",tieu:"Beekeeping in the city",doc:true,dong:[
+"Keeping bees on city rooftops has become increasingly popular over the past two decades. Supporters argue that urban hives help pollinate parks and gardens, and that city honey often contains a wider variety of pollen than honey produced in farmland, where a single crop may dominate.",
+"However, some researchers have raised concerns. A study in London found that the number of hives in certain districts had grown faster than the supply of flowering plants, leaving honeybees and wild bee species competing for the same limited forage.",
+"Honeybees are not endangered. They are a managed species, kept in hives by beekeepers much as cattle are kept by farmers. Wild bees, by contrast, include hundreds of species, many of which are in decline. Planting flowers that bloom at different times of the year is, most experts agree, more useful to wild bees than adding further hives.",
+"Several cities now ask beekeepers to register their hives, although registration is rarely compulsory."]},
+cau:[
+["Urban beekeeping has become more popular in recent decades.","TRUE","FALSE","NOT GIVEN","Câu đầu bài nói đúng điều này: “increasingly popular over the past two decades”. Khớp ý, khác chữ — IELTS gần như không bao giờ lặp lại nguyên văn."],
+["City honey always contains more types of pollen than farmland honey.","FALSE","TRUE","NOT GIVEN","Bài viết “often” (thường), câu hỏi viết “always” (luôn luôn). Một chữ chỉ mức độ là lật hẳn đáp án — gặp always, never, all, only thì phải dò lại bài."],
+["The London study looked at the number of hives in certain districts.","TRUE","FALSE","NOT GIVEN","Bài nói đúng vậy. Đừng vì câu nghe quá hiển nhiên mà ngờ là bẫy — TRUE vẫn chiếm phần ba số câu."],
+["Honeybees are an endangered species.","FALSE","TRUE","NOT GIVEN","Bài nói thẳng “Honeybees are not endangered”. Bài nói NGƯỢC thì là FALSE, không phải NOT GIVEN."],
+["Most experts think planting varied flowers helps wild bees more than new hives do.","TRUE","FALSE","NOT GIVEN","“most experts agree” khớp với “Most experts think”. Chỗ này nếu bài viết “some experts” mà câu hỏi viết “most” thì đã thành FALSE."],
+["Wild bee numbers in London have fallen by half since 2000.","NOT GIVEN","TRUE","FALSE","Bài có nói wild bees đang giảm, nhưng KHÔNG có con số nào, cũng không có năm 2000. Bài nói chung chung mà câu hỏi thêm con số cụ thể — đó là NOT GIVEN."],
+["Registering hives is compulsory in most cities.","FALSE","TRUE","NOT GIVEN","Bài viết “rarely compulsory” (hiếm khi bắt buộc), câu hỏi viết “most cities”. Ngược hẳn nên là FALSE."],
+["Rooftop hives produce more honey than hives at ground level.","NOT GIVEN","TRUE","FALSE","Cả bài không hề so sánh sản lượng mật giữa hai chỗ đặt tổ. Không nói tới thì là NOT GIVEN, dù mình có đoán được hay không."]]},
+{id:"ielts-listening-ghi",ky:"IELTS",kieu:"doc",ten:"Listening — Nghe lấy thông tin",
+mo:"Section 1 của IELTS Listening luôn là một cuộc trao đổi đời thường: đăng ký lớp, đặt chỗ, hỏi dịch vụ. Thông tin cần lấy là con số, ngày và tên. Bẫy quen thuộc: người nói đưa ra một số RỒI SỬA LẠI — số sau mới là số đúng.",
+bai:{loai:"HỘI THOẠI · TRUNG TÂM",an:true,dong:[
+"Woman: Good morning. I'd like to join the evening pottery course.",
+"Man: Of course. We run two groups — Tuesdays at six, and Thursdays at seven.",
+"Woman: Thursday suits me much better.",
+"Man: Right. It's ninety pounds for the ten weeks, though students pay sixty. Do you have a student card?",
+"Woman: I do, yes.",
+"Man: Then it's sixty. One more thing — please bring an apron. We provide the clay and the tools, but not aprons."]},
+cau:[
+["Which day does the woman choose?","Thursday","Tuesday","Monday","Saturday","Người nam nêu CẢ HAI ngày, người nữ mới chọn một. Nghe thấy ngày đầu tiên rồi khoanh luôn là sai — IELTS luôn nêu phương án bị loại trước."],
+["How much will the woman pay?","Sixty pounds","Ninety pounds","Seventy pounds","Thirty pounds","Số 90 được nói TRƯỚC, số 60 mới là số áp dụng cho cô ấy. Đây đúng là bẫy “nói rồi sửa” của Section 1."],
+["How long does the course last?","Ten weeks","Six weeks","Twelve weeks","Seven weeks","Con số 10 nằm lẫn giữa hai con số tiền (90 và 60) trong cùng một câu — chỗ dễ nghe sót nhất cả bài."],
+["What does the centre NOT provide?","Aprons","Clay","Tools","Materials","Câu hỏi có chữ NOT. Bài liệt kê thứ CÓ cung cấp (clay, tools) rồi mới tới thứ không — nghe tới chữ “but” là phải dỏng tai."]]},
 {id:"ielts-task1",ky:"IELTS",kieu:"cum",ten:"Writing Task 1 — cụm mô tả biểu đồ",
 mo:"Task 1 là bài tả số liệu, nên nó có một bộ cụm gần như cố định. Giám khảo đọc hàng nghìn bài: dùng đúng bộ cụm này, câu nào cũng rõ việc gì tăng, giảm, bao nhiêu, trong bao lâu.",
 cum:[
@@ -2816,6 +2932,29 @@ vd:[["I'd say that…","Tôi cho là…"],
 ["As far as I'm concerned,…","Theo tôi thấy,…"],
 ["It really depends on…","Cái đó còn tuỳ vào…"]]}
 ]},
+{id:"ielts-speaking-p2",ky:"IELTS",kieu:"cue",ten:"Speaking Part 2 — Thẻ đề bài",
+mo:"Part 2 là nói MỘT MÌNH trong hai phút, sau một phút chuẩn bị. Người trượt phần này hiếm khi vì thiếu từ — mà vì hết ý sau bốn mươi giây. Nên thứ cần nhất là dàn ý, không phải thêm từ vựng. Bốn gạch đầu dòng trên thẻ chính là dàn ý sẵn: cứ bám đúng bốn ý, mỗi ý hai câu, là vừa hai phút.",
+the:[
+{de:"Describe a person who taught you something important.",
+y:["who this person is","what they taught you","how they taught you","and explain why it was important to you"],
+dan:"Một phút chuẩn bị đừng viết câu — chỉ viết bốn từ khoá cho bốn gạch đầu dòng. Hai phút nói là khoảng 10–12 câu, tức mỗi gạch đầu dòng chừng ba câu. Gạch cuối (“explain why”) luôn là gạch đáng nói dài nhất, vì đó là chỗ giám khảo nghe xem mình có lập luận được không.",
+cum:"Mở: “I'd like to talk about…”. Nối: “What I remember most is…”, “The reason I say that is…”. Kết: “That's why…”. Hết ý mà chưa hết giờ thì thêm “Looking back now…” rồi nói cảm nghĩ bây giờ — không bao giờ dừng im.",
+mau:"I'd like to talk about my uncle, who taught me how to repair bicycles when I was about twelve. He had a small workshop behind his house, and I used to spend most of my school holidays there. What I remember most is that he never simply fixed things for me. He would take the wheel apart, put the pieces on the bench, and then walk away and let me struggle with it. At the time I found that quite annoying, to be honest. The reason I say it was important is that I learned something much bigger than bicycles. I learned that being stuck is a normal part of doing anything properly, not a sign that you are no good at it. Looking back now, I use that lesson almost every week at work."},
+{de:"Describe a place you often go to in order to relax.",
+y:["where it is","how often you go there","what you do there","and explain why it helps you relax"],
+dan:"Chỗ dễ hụt hơi là gạch thứ hai (“how often”) — nói xong ba chữ là hết. Nên gộp nó vào một câu rồi dồn thời gian cho gạch cuối. Tả CHI TIẾT CỤ THỂ (tiếng gì, mùi gì, có ai) luôn ăn điểm hơn tính từ chung chung như nice hay beautiful.",
+cum:"Tả nơi chốn: “It's tucked away behind…”, “There's always a smell of…”. Tần suất: “I'd say once or twice a week”. Giải thích: “What makes it relaxing for me is…”, “Unlike at home, …”.",
+mau:"The place I want to talk about is a small park about ten minutes from my flat. It's not a famous park at all — there's just a pond, a few benches and a row of very old trees. I'd say I go there two or three times a week, usually early in the morning before the streets get busy. I don't do anything special. I walk one slow lap around the pond, sit down for a while, and watch the people who come to feed the ducks. What makes it relaxing for me is the quiet. At home there's always something asking for my attention, but nothing in that park needs anything from me. Twenty minutes there and I go back feeling like my head has been tidied up."},
+{de:"Describe something you bought recently that you are happy with.",
+y:["what it is","where you bought it","why you chose it","and explain why you are happy with it"],
+dan:"Chọn một món NHỎ và cụ thể, đừng chọn điện thoại hay xe — món càng to càng khó nói chi tiết riêng. Gạch “why you chose it” nên có một câu so sánh với phương án mình đã bỏ qua: so sánh là chỗ dễ ghi điểm ngữ pháp nhất.",
+cum:"“I'd been meaning to buy one for ages.”, “I went for the cheaper one in the end, because…”, “It's turned out to be…”, “What I like most about it is…”.",
+mau:"The thing I'd like to talk about is a small electric kettle I bought about two months ago. I got it from an ordinary household shop near the market, not online, because I wanted to pick it up and feel how heavy it was. There were two models. One was a well-known brand and nearly twice the price, and I went for the cheaper one in the end, mainly because it had a wider opening and I knew it would be easier to clean. That turned out to be the right call. What I like most about it is how quiet it is. The old one sounded like a small aeroplane every morning, and my wife used to complain that it woke her up. It's a very ordinary object, but I notice it every single day, which is more than I can say for most things I've bought."},
+{de:"Describe a skill you would like to learn.",
+y:["what the skill is","why you want to learn it","how you would learn it","and explain how it would change things for you"],
+dan:"Đề này ở thì TƯƠNG LAI và GIẢ ĐỊNH, nên nó là cơ hội tự nhiên để dùng “would”, “if I could”, “I'm planning to”. Giám khảo chấm độ đa dạng ngữ pháp — đề nào mở sẵn cửa cho câu điều kiện thì đừng bỏ phí.",
+cum:"“It's something I've wanted to do for years.”, “If I could set aside an hour a day…”, “I'd probably start by…”, “It would mean that…”.",
+mau:"The skill I'd most like to learn is swimming. It's slightly embarrassing to admit at my age, but I never learned as a child — I grew up a long way from the sea, and there was no pool in our town. The main reason I want to learn now is health. My doctor keeps telling me to find exercise that doesn't hurt my knees, and swimming is the obvious answer. If I could, I'd join a beginners' class rather than teach myself, because I think the fear is the real problem, not the technique. I'd probably start with two lessons a week in the shallow pool. It would mean that holidays by the sea stop being something I sit and watch. That's the part I think about most, actually — not the exercise, but being in the water with my grandchildren instead of holding the towels."}]},
 {id:"collocation",ky:"Dùng chung",kieu:"cum",ten:"Collocation — những từ đi với nhau",
 mo:"Collocation là chỗ phân biệt người viết đúng ngữ pháp với người viết tự nhiên. Không có luật nào cả, chỉ là người bản xứ ghép như vậy: make a decision chứ không do a decision. Đây là nhóm người Việt dịch thẳng từ tiếng Việt nên sai rất đều.",
 cum:[
@@ -6235,8 +6374,8 @@ var view={n:"home"};
 var app=document.getElementById("app");
 var dangLui=false;
 function go(v){
-if(view&&view.n==="noict"&&(!v||v.n!=="noict"||v.s!==view.s)){
-if(dungChuoiNoi){dungChuoiNoi();dungChuoiNoi=null;}
+if(dungChuoiNoi&&(!v||!view||v.n!==view.n||v.s!==view.s)){
+dungChuoiNoi();dungChuoiNoi=null;
 try{if(window.speechSynthesis)speechSynthesis.cancel();}catch(e){}
 }
 view=v;
@@ -9734,8 +9873,9 @@ app.appendChild(el('<div class="sec-head"><h2>'+esc(ky)+'</h2><div class="ln"></
 var ds=el('<div class="kt-ds"></div>');
 bo.forEach(function(sec){
 if(sec.ky!==ky)return;
-var dem=(sec.cau||sec.tu||sec.cum||[]).length;
-var don=sec.kieu==="mcq"?"câu hỏi":(sec.kieu==="tu"?"từ":"cụm");
+var dem=(sec.cau||sec.tu||sec.cum||sec.the||[]).length;
+var don=(sec.kieu==="mcq"||sec.kieu==="doc")?"câu hỏi"
+:(sec.kieu==="tu"?"từ":(sec.kieu==="cue"?"đề bài":"cụm"));
 var o=el('<button class="kt-o"><div class="ten"></div><div class="mo"></div><div class="so"></div></button>');
 o.querySelector(".ten").textContent=sec.ten;
 o.querySelector(".mo").textContent=sec.mo||"";
@@ -9756,24 +9896,41 @@ var back=el('<button class="back">← Luyện thi</button>');back.onclick=functi
 app.appendChild(back);
 app.appendChild(el('<div class="kt-ky">'+esc(sec.ky)+'</div><h1 style="margin-bottom:6px">'+esc(sec.ten)+'</h1>'));
 if(sec.mo)app.appendChild(el('<div class="note" style="margin-bottom:14px">'+esc(sec.mo)+'</div>'));
-if(sec.kieu==="mcq")return veMcq(sec);
+if(sec.kieu==="mcq")return veMcq(sec,!!sec.ngheHoi);
+if(sec.kieu==="doc")return veDoc(sec);
+if(sec.kieu==="cue")return veCue(sec);
 if(sec.kieu==="tu")return veBangTu(sec);
 return veCum(sec);
 }
-function veMcq(sec){
-var dung=0,lam=0;
-var bang=el('<div class="kt-diem"><span>Đã làm <b class="lam">0</b>/'+sec.cau.length+'</span><span>Đúng <b class="dg">0</b></span><span class="muted" style="font-size:13px"></span></div>');
+function veMcq(sec,ngheHoi){
+var dsCau=sec.cau,dung=0,lam=0;
+var bang=el('<div class="kt-diem"><span>Đã làm <b class="lam">0</b>/'+dsCau.length+'</span><span>Đúng <b class="dg">0</b></span><span class="muted" style="font-size:13px"></span></div>');
 app.appendChild(bang);
 function capNhat(){
 bang.querySelector(".lam").textContent=lam;
 bang.querySelector(".dg").textContent=dung;
 bang.querySelector(".muted").textContent=lam?Math.round(dung/lam*100)+"%":"";
 }
-sec.cau.forEach(function(q,idx){
+dsCau.forEach(function(q,idx){
 var h=el('<div class="hi-hoi"><div class="cau"></div><div class="dap"></div></div>');
-h.querySelector(".cau").textContent=(idx+1)+". "+q[0];
-var o=h.querySelector(".dap"),dapDung=q[1],giai=q[5]||"";
-shuffle(q.slice(1,5)).forEach(function(t){
+var oCau=h.querySelector(".cau");
+if(ngheHoi){
+oCau.textContent=(idx+1)+". ";
+var bNghe=el('<button class="btn sm ghost">'+ic("loa",17)+'<span>Nghe câu hỏi</span></button>');
+bNghe.onclick=function(){speak(q[0]);};
+var bCham=el('<button class="btn sm ghost">'+ic("nhip",17)+'<span>Chậm</span></button>');
+bCham.onclick=function(){speak(q[0],.5);};
+oCau.appendChild(bNghe);oCau.appendChild(bCham);
+var oChu=el('<div class="kt-giai" style="display:none"></div>');
+oChu.textContent="Câu hỏi: "+q[0];
+h.appendChild(oChu);
+h.hienChu=function(){oChu.style.display="";};
+speak(q[0]);
+}else{
+oCau.textContent=(idx+1)+". "+q[0];
+}
+var o=h.querySelector(".dap"),dapDung=q[1],giai=q[q.length-1]||"";
+shuffle(q.slice(1,q.length-1)).forEach(function(t){
 var b=el('<button></button>');b.textContent=t;
 b.onclick=function(){
 var ok=(t===dapDung);
@@ -9783,8 +9940,9 @@ x.disabled=true;
 if(x.textContent===dapDung)x.classList.add("dung");
 });
 if(!ok)b.classList.add("sai");else tingDung();
-if(!h.querySelector(".kt-giai")){
-var g=el('<div class="kt-giai"></div>');
+if(h.hienChu)h.hienChu();
+if(!h.querySelector(".kt-giai.xong")){
+var g=el('<div class="kt-giai xong"></div>');
 g.textContent=(ok?"Đúng. ":"Đáp án đúng là “"+dapDung+"”. ")+giai;
 h.appendChild(g);
 }
@@ -9794,6 +9952,60 @@ o.appendChild(b);
 app.appendChild(h);
 });
 capNhat();
+}
+function veDoc(sec){
+var bai=sec.bai||{};
+var k=el('<div class="kt-bai"><div class="loai"></div><h3></h3><div class="than"></div></div>');
+k.querySelector(".loai").textContent=bai.loai||"";
+if(bai.tieu)k.querySelector("h3").textContent=bai.tieu;else k.querySelector("h3").remove();
+var than=k.querySelector(".than");
+function veThan(){
+than.innerHTML="";
+(bai.dong||[]).forEach(function(d){var p=el("<p></p>");p.textContent=d;than.appendChild(p);});
+}
+if(bai.an){
+than.appendChild(el('<div class="che">Đây là bài nghe — kịch bản đang giấu. Nghe trước đã, bí quá thì mở ra.</div>'));
+var hang=el('<div class="row" style="margin-top:11px"></div>');
+var loiBai=function(){return (bai.dong||[]).map(function(d){return {en:d};});};
+var bN=el('<button class="btn sm">'+ic("loa",17)+'<span>Nghe đoạn</span></button>');
+bN.onclick=function(){if(dungChuoiNoi)dungChuoiNoi();dungChuoiNoi=docChuoi(loiBai());};
+var bC=el('<button class="btn sm ghost">'+ic("nhip",17)+'<span>Nghe chậm</span></button>');
+bC.onclick=function(){if(dungChuoiNoi)dungChuoiNoi();dungChuoiNoi=docChuoi(loiBai(),null,.6);};
+var bM=el('<button class="btn sm ghost">Mở kịch bản</button>');
+bM.onclick=function(){veThan();};
+hang.appendChild(bN);hang.appendChild(bC);hang.appendChild(bM);
+than.appendChild(hang);
+}else{
+veThan();
+if(bai.doc){
+var h2=el('<div class="row" style="margin-top:11px"></div>');
+var b2=el('<button class="btn sm ghost">'+ic("loa",17)+'<span>Nghe bài</span></button>');
+b2.onclick=function(){if(dungChuoiNoi)dungChuoiNoi();
+dungChuoiNoi=docChuoi((bai.dong||[]).map(function(d){return {en:d};}));};
+h2.appendChild(b2);than.appendChild(h2);
+}
+}
+app.appendChild(k);
+veMcq(sec);
+}
+function veCue(sec){
+sec.the.forEach(function(c){
+var k=el('<div class="kt-cue"><h3></h3><ul></ul>'+
+'<div class="khung dan"></div><div class="khung cum"></div><div class="nt-hang"></div></div>');
+k.querySelector("h3").textContent=c.de;
+var ul=k.querySelector("ul");
+(c.y||[]).forEach(function(y){var li=el("<li></li>");li.textContent=y;ul.appendChild(li);});
+k.querySelector(".dan").innerHTML="<b>Dàn ý hai phút.</b> "+esc(c.dan);
+k.querySelector(".cum").innerHTML="<b>Cụm nên dùng.</b> "+esc(c.cum);
+var h=k.querySelector(".nt-hang");
+var bM=el('<button class="btn sm ghost">Xem bài mẫu</button>');
+var oM=el('<div class="kt-giai" style="display:none"></div>');
+oM.textContent=c.mau;
+bM.onclick=function(){oM.style.display="";bM.disabled=true;speak(c.mau);};
+h.appendChild(bM);
+k.appendChild(oM);
+app.appendChild(k);
+});
 }
 function veBangTu(sec){
 var k=el('<div class="kt-tu"></div>');
@@ -9981,7 +10193,7 @@ prog.stats.noi[id]={b:moc,luc:Date.now()};
 touch();
 }
 var dungChuoiNoi=null;
-function docChuoi(ds,xong){
+function docChuoi(ds,xong,heSo){
 if(!window.speechSynthesis){warnVoice();return function(){};}
 loadVoices();
 var i=0,huy=false;
@@ -9992,7 +10204,7 @@ var m=ds[i++],u;
 try{u=new SpeechSynthesisUtterance(plain(m.en));}catch(e){return;}
 u.lang=monNay().bcp;
 if(ruV)u.voice=ruV;
-u.rate=(prog.settings.rate||.85)*(m.ai==="ban"?.95:1);
+u.rate=(prog.settings.rate||.85)*(m.ai==="ban"?.95:1)*(heSo||1);
 u.onend=u.onerror=function(){
 if(huy)return;
 if(m.sau)m.sau();
