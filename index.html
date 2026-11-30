@@ -2,7 +2,7 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://apis.google.com 'sha256-ahWu56gxNiBDTRXw1Tg4WnyBQTzWZNYRkiNQ/b7+zXA=' 'sha256-vgZbjmW3wQDp2XStwOzPZR48CxDchbX3l5MOje7bikU=' 'sha256-0R/JKKnCNSOVCtfY4m5d42PJ2mwX+0vjb0JzX4J1++4=' 'sha256-Bq49RA4GDKmPUw2Nq+HYW//HHv2+jOT++R36qZVYB1I=' 'sha256-0DwxjqKHu+giatjcSBgh6I+o/H6UXGTfCpQ5+pu3fv4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.googleusercontent.com; font-src 'self' data:; connect-src 'self' https://*.googleapis.com https://www.gstatic.com; worker-src 'self'; manifest-src 'self'; media-src 'self' data: blob:; frame-src 'self' https://winspeak.web.app https://accounts.google.com https://apis.google.com; base-uri 'none'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://apis.google.com 'sha256-ahWu56gxNiBDTRXw1Tg4WnyBQTzWZNYRkiNQ/b7+zXA=' 'sha256-vgZbjmW3wQDp2XStwOzPZR48CxDchbX3l5MOje7bikU=' 'sha256-GGUTtfLuF0bb7L8FIfrPz8oqEhRxLfQzozlOtTJQclc=' 'sha256-Bq49RA4GDKmPUw2Nq+HYW//HHv2+jOT++R36qZVYB1I=' 'sha256-0DwxjqKHu+giatjcSBgh6I+o/H6UXGTfCpQ5+pu3fv4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.googleusercontent.com; font-src 'self' data:; connect-src 'self' https://*.googleapis.com https://www.gstatic.com; worker-src 'self'; manifest-src 'self'; media-src 'self' data: blob:; frame-src 'self' https://winspeak.web.app https://accounts.google.com https://apis.google.com; base-uri 'none'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#3D5CE0">
 <meta name="referrer" content="no-referrer">
@@ -113,6 +113,14 @@ h2{font-size:19px}
 .row{display:flex;gap:9px;align-items:center;flex-wrap:wrap}
 .sec-head{display:flex;align-items:baseline;gap:12px;margin:30px 0 12px}
 .sec-head .ln{flex:1;height:1px;background:var(--line)}
+.vung-head{flex-wrap:wrap;margin-top:34px}
+.vung-head h2{flex:none}
+.vung-mo{font-size:13.5px;line-height:1.5;color:var(--muted);flex:0 1 auto;min-width:0}
+.vung-head .ln{flex:1 1 40px;min-width:24px}
+@media(max-width:640px){
+.vung-mo{flex:1 1 100%;order:3;margin-top:5px}
+.vung-head .ln{order:2}
+}
 .btn{font-family:var(--f-ui);font-weight:600;font-size:17px;line-height:1.2;background:linear-gradient(135deg,var(--f1),var(--f2));color:var(--on-accent);
 display:inline-flex;align-items:center;justify-content:center;gap:8px;
 padding:14px 22px;min-height:50px;border-radius:var(--r-sm);transition:transform .12s,box-shadow .15s,opacity .15s;box-shadow:var(--sh)}
@@ -682,7 +690,17 @@ border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:p
 .kt-hinh{margin:12px 0;padding:14px;border-radius:var(--r-sm);background:var(--sunken);
 display:grid;justify-items:center}
 .kt-hinh img{width:100%;max-width:520px;height:auto;border-radius:var(--r-sm);display:block}
-.kt-nghe{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:10px}
+.kt-nghe{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:0}
+.kt-cum{background:var(--sunken);border-radius:var(--r-sm);padding:11px 12px;margin:11px 0}
+.kt-cum .nhan,.kt-chon-nhan{font-weight:600;text-transform:uppercase;letter-spacing:.1em;
+font-size:10.5px;color:var(--muted)}
+.kt-cum .nhan{margin-bottom:8px}
+.kt-chon-nhan{margin:0 0 8px}
+.hi-hoi .dap.chon{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin-top:0}
+.hi-hoi .dap.chon button{min-height:54px;font-size:19px;font-weight:700;padding:8px;
+border-radius:var(--r-sm);box-shadow:inset 0 0 0 1px var(--line)}
+.hi-hoi .dap.chon button:not(:disabled):hover{background:var(--surface-2)}
+@media(max-width:560px){.hi-hoi .dap.chon{grid-template-columns:repeat(2,1fr)}}
 .dap.chon{display:flex;flex-wrap:wrap;gap:8px}
 .dap.chon button{min-width:56px;font-weight:700}
 .kt-dien{display:flex;flex-wrap:wrap;align-items:center;gap:9px;margin-top:9px}
@@ -1390,6 +1408,29 @@ body.menu-open .hbtn{display:flex;animation:cvUp .22s ease both}
 .stat small{font-size:10.5px;letter-spacing:.05em}
 }
 @media(max-width:420px){.cover h1{font-size:31px}.cover .lead{font-size:16px}}
+@media(min-width:769px){
+.hrow{position:relative}
+.burger{display:flex;align-items:center;gap:9px;width:auto;height:40px;padding:0 14px;
+border-radius:var(--r-xs);color:var(--muted)}
+.burger::after{content:"Menu";font-weight:600;font-size:14.5px;letter-spacing:-.01em}
+.burger:hover{background:var(--surface-2);color:var(--ink)}
+.hbtn{display:none;position:absolute;top:calc(100% + 8px);right:0;left:auto;flex-direction:column;
+align-items:stretch;gap:2px;min-width:218px;padding:8px;border-radius:var(--r-sm);
+background:var(--paper);border:1px solid var(--line);box-shadow:var(--sh-lift);z-index:12}
+body.menu-open .hbtn{display:flex;animation:cvUp .22s ease both}
+.hbtn .icb{display:flex;align-items:center;width:100%;min-height:40px;justify-content:flex-start;
+gap:12px;padding:0 12px;border-radius:var(--r-xs)}
+.hbtn .icb .ic-svg,.hbtn .icb i,.hbtn .icb svg{flex:none}
+.hbtn .icb b{display:block}
+.hbtn .icb[hidden]{display:none}
+.hbtn .napcap{width:100%;justify-content:flex-start;padding:0 12px;gap:12px}
+.hbtn .napcap .nhan{display:block;font-weight:500;font-size:15px}
+.hbtn .napcap .chuoi{margin-left:auto}
+.hbtn #nav-login{width:100%;min-height:42px;justify-content:flex-start;gap:12px;padding:0 12px;
+border-radius:var(--r-xs);font-size:15px;box-shadow:none}
+.hbtn #nav-login,.hbtn #nav-out{margin-bottom:6px}
+.hbtn #nav-acct b{max-width:150px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+}
 @media(max-width:899px){
 footer{display:none}
 body.cover-on footer{display:block}
@@ -1538,7 +1579,7 @@ font-weight:600;font-size:14.5px;line-height:1.2;transition:transform .12s,box-s
 ["Н","н","эн","en","n","BẪY: trông như H nhưng đọc là “n”.","нос","nos","nose","mũi"],
 ["О","о","о","o","o","Có nhấn đọc “ô”; KHÔNG nhấn đọc thành “a”.","окно́","oknó","window","cửa sổ"],
 ["П","п","пэ","pe","p","Giống “p”, không bật hơi.","па́па","pápa","dad","bố"],
-["Р","р","эр","er","r","BẪY: trông như P. Phải RUNG lưỡi như “rrr”.","рука́","ruká","hand, arm","bàn tay"],
+["Р","р","эр","er","r","BẪY: trông như P. Phải RUNG lưỡi như “rrr”.","рука́","ruká","hand, arm","tay"],
 ["С","с","эс","es","s","BẪY: trông như C nhưng đọc là “s”.","сын","syn","son","con trai"],
 ["Т","т","тэ","te","t","Giống “t”, không bật hơi.","там","tam","there","ở đó"],
 ["У","у","у","u","u","BẪY: trông như y nhưng đọc là “u”.","у́тро","útro","morning","buổi sáng"],
@@ -1550,7 +1591,7 @@ font-weight:600;font-size:14.5px;line-height:1.2;transition:transform .12s,box-s
 ["Щ","щ","ща","shcha","shch","“s” mềm, kéo dài hơn Ш. Lưỡi đưa ra trước.","ещё","yeshchó","still, more","còn nữa"],
 ["Ъ","ъ","твёрдый знак","dấu cứng","—","Không có âm. Chỉ tách phụ âm với nguyên âm phía sau.","подъе́зд","podyézd","entrance","lối vào"],
 ["Ы","ы","ы","ư","y","Âm khó nhất: gần “ư” tiếng Việt, lưỡi kéo về sau.","мы","my","we","chúng tôi"],
-["Ь","ь","мя́гкий знак","dấu mềm","—","Không có âm. Làm MỀM phụ âm đứng trước nó.","мать","mat'","mother","mẹ"],
+["Ь","ь","мя́гкий знак","dấu mềm","—","Không có âm. Làm MỀM phụ âm đứng trước nó.","мать","mat'","mother","người mẹ"],
 ["Э","э","э","e","e","“e” mở như trong “em”, không có âm “y” phía trước.","э́то","éto","this is","đây là"],
 ["Ю","ю","ю","yu","yu","Đọc “yu”.","юг","yug","south","phía nam"],
 ["Я","я","я","ya","ya","Đọc “ya”. Một mình nó nghĩa là “tôi”.","я","ya","I","tôi"]
@@ -1581,7 +1622,7 @@ const TOPICS=[
 ["До́брый ве́чер","Dóbryy vécher","good evening","chào buổi tối"],
 ["Споко́йной но́чи","Spokóynoy nóchi","good night","chúc ngủ ngon"],
 ["До свида́ния","Do svidániya","goodbye","tạm biệt"],
-["Пока́","Poká","bye","bai (thân mật)"],
+["Пока́","Poká","bye","chào nhé (thân mật)"],
 ["Спаси́бо","Spasíbo","thank you","cảm ơn"],
 ["Большо́е спаси́бо","Bol'shóye spasíbo","thank you very much","cảm ơn nhiều"],
 ["Пожа́луйста","Pozháluysta","please / you're welcome","làm ơn / không có gì"],
@@ -1605,7 +1646,7 @@ const TOPICS=[
 ["Я понима́ю","Ya ponimáyu","I understand","tôi hiểu"],
 ["Вы говори́те по-англи́йски?","Vy govoríte po-anglíyski?","do you speak English?","bạn có nói tiếng Anh không?"],
 ["Я говорю́ немно́го","Ya govoryú nemnógo","I speak a little","tôi nói được một chút"],
-["Повтори́те, пожа́луйста","Povtoríte, pozháluysta","please repeat","xin nhắc lại"],
+["Повтори́те, пожа́луйста","Povtoríte, pozháluysta","please repeat","làm ơn nhắc lại"],
 ["Говори́те ме́дленно","Govoríte médlenno","speak slowly","nói chậm thôi"],
 ["Что э́то?","Shto éto?","what is this?","cái này là gì?"],
 ["Я студе́нт","Ya studént","I am a student","tôi là sinh viên"],
@@ -4415,7 +4456,7 @@ const AM_TRUNG=[
 ["x","西","西","x mềm","—","Cùng khẩu hình j/q nhưng chỉ xát, không chặn. Gần “x” tiếng Việt nhưng lưỡi bẹt hơn.","谢谢","xièxie","thank you","cảm ơn"],
 ["zh","中","中","tr cong lưỡi","—","CONG đầu lưỡi lên vòm rồi mới bật. Gần “tr” giọng miền Bắc đọc nặng. Không bật hơi.","知道","zhīdào","to know","biết"],
 ["ch","吃","吃","tr cong bật hơi","—","Y như zh nhưng phụt hơi ra.","茶","chá","tea","trà"],
-["sh","是","是","s cong lưỡi","—","Cong đầu lưỡi rồi xát, gần “s” giọng miền Nam nhưng lưỡi cong cao hơn.","书","shū","book","sách"],
+["sh","是","是","s cong lưỡi","—","Cong đầu lưỡi rồi xát, gần “s” giọng miền Nam nhưng lưỡi cong cao hơn.","书","shū","book","quyển sách"],
 ["r","人","人","r cong lưỡi","—","Khẩu hình như sh nhưng rung thanh. Nghe lưng chừng giữa “r” và “gi”. KHÔNG rung lưỡi.","热","rè","hot","nóng"],
 ["z","在","在","ts","—","Đầu lưỡi chạm răng trên rồi bật, nghe như “ts”. Không bật hơi.","早","zǎo","early","sớm"],
 ["c","菜","菜","ts bật hơi","—","Y như z nhưng phụt hơi mạnh. Người Việt hay đọc thành “x”.","错","cuò","wrong","sai"],
@@ -4438,7 +4479,7 @@ const AM_TRUNG=[
 ["üe","月","月","uê (môi tròn)","—","Bắt đầu từ ü rồi trượt sang “ê”, môi chúm tròn suốt. Sau j q x y viết thành ue nhưng vẫn đọc üe: 学 xué.","月亮","yuèliang","moon","mặt trăng"],
 ["er","二","二","ơ cong lưỡi","—","Đọc “ơ” rồi cong đầu lưỡi lên. Chỉ đứng một mình thành một tiếng.","儿子","érzi","son","con trai"],
 ["an","看","看","an","—","Như “an” tiếng Việt, đầu lưỡi chạm lợi khi đóng.","饭","fàn","rice, meal","cơm"],
-["en","很","很","ân","—","Gần “ân” tiếng Việt, không phải “en”.","门","mén","door","cái cửa"],
+["en","很","很","ân","—","Gần “ân” tiếng Việt, không phải “en”.","门","mén","door","cửa"],
 ["in","新","新","in","—","Như “in” tiếng Việt, đóng bằng đầu lưỡi chạm lợi. Khác ing ở chỗ đóng — đây là cặp người Việt hay trộn nhất.","新年","xīnnián","new year","năm mới"],
 ["un","春","春","uân","—","Viết tắt của uen — đọc “uân”, không phải “un”. Sau j q x y thì un lại là ün, đọc khác hẳn.","春天","chūntiān","spring","mùa xuân"],
 ["ün","云","云","uyn","—","ü đóng bằng n, môi vẫn chúm tròn. Sau j q x y viết thành un: 军 jūn đọc như “jün”.","白云","báiyún","white cloud","mây trắng"],
@@ -5220,7 +5261,7 @@ const DOITHUONG_RU=[
 ["Да нет, наве́рное","Da net, navérnoye","well, probably not","chắc là không","“vâng không, có lẽ”","Câu nổi tiếng khó dịch: có cả “vâng”, “không” và “có lẽ”. Nghĩa thật là từ chối nhẹ, chưa chắc chắn."],
 ["Угу́","Ugú","mm-hm","ừ","tiếng ậm ừ","Đồng ý mà không mở miệng. Viết trong tin nhắn cũng được."],
 ["Как дела́?","Kak delá?","how's it going?","dạo này sao rồi?","“việc thế nào?”","Hỏi thăm thông thường. Người Nga trả lời thật chứ không đáp lấy lệ như “How are you” tiếng Anh."],
-["Пока́","Poká","bye","chào nhé","“tạm thời”","Tạm biệt thân mật. Nghĩa đen là “trong lúc”, hàm ý còn gặp lại."]
+["Пока́","Poká","bye","chào nhé (thân mật)","“tạm thời”","Tạm biệt thân mật. Nghĩa đen là “trong lúc”, hàm ý còn gặp lại."]
 ];
 const DOITHUONG_EN=[
 ["gonna","/ˈɡənə/","going to","sẽ / định","rút gọn của “going to”","Chỉ nói, không viết trong thư từ hay bài vở. Người bản ngữ gần như luôn nói “gonna” chứ không tách hai chữ."],
@@ -7215,6 +7256,8 @@ var hbtn=el('<button class="btn sm">'+ic("nhac",18)+'<span>Nghe</span></button>'
 hbtn.onclick=function(){go({n:"song"});};
 hrow.querySelector(".act").appendChild(hbtn);
 var hangLuyen=el('<div class="hang-luyen"></div>');
+var hangHoc=el('<div class="hang-luyen"></div>');
+var hangThi=el('<div class="hang-luyen"></div>');
 if(mnHome.hat)hangLuyen.appendChild(hrow);
 var yeu=mucYeu();
 if(yeu.length>=4){
@@ -7264,6 +7307,19 @@ var cbtn=el('<button class="btn sm ghost"'+(chepDuoc?"":" disabled")+'>'+ic(chep
 if(chepDuoc)cbtn.onclick=function(){startSession(buildDictation());};
 crow.querySelector(".act").appendChild(cbtn);
 hangLuyen.appendChild(crow);
+var modCau=modById("cau");
+if(modCau){
+var moCau=unlocked(modCau);
+var vrow=el('<div class="set'+(moCau?"":" khoa")+'"><div class="l"><div class="n">Gõ cả câu</div>'+
+'<div class="d">'+(moCau
+? 'Nhìn nghĩa tiếng Việt rồi gõ lại cả câu '+esc(tenmon())+'. Dòng mẫu hiện phần đã gõ đúng bằng chữ thật, phần chưa tới là dấu sao — sai một chữ là thấy ngay sai chỗ nào.'
+: esc(lockWhy(modCau)))+
+'</div></div><div class="act"></div></div>');
+var vbtn=el('<button class="btn sm ghost"'+(moCau?"":" disabled")+'>'+ic(moCau?"but":"khoa",18)+'<span>Gõ câu</span></button>');
+if(moCau)vbtn.onclick=function(){go({n:"mod",mod:"cau"});};
+vrow.querySelector(".act").appendChild(vbtn);
+hangLuyen.appendChild(vrow);
+}
 var kho=nguonGhep();
 var daHocTu=ALL_ITEMS.filter(function(it){return it.t==="V"&&it.vi&&rec(it.id);}).length;
 function viSaoChuaGhep(){
@@ -7293,7 +7349,7 @@ var nrow=el('<div class="set"><div class="l"><div class="n">Luyện nói theo t�
 var nbtn=el('<button class="btn sm ghost">'+ic("mic",18)+'<span>Nói</span></button>');
 nbtn.onclick=function(){go({n:"noi"});};
 nrow.querySelector(".act").appendChild(nbtn);
-hangLuyen.appendChild(nrow);
+hangHoc.appendChild(nrow);
 }
 if(mnHome.hieu){
 var soHieu=0;
@@ -7304,7 +7360,7 @@ var hrow=el('<div class="set"><div class="l"><div class="n">Hiểu bản chất<
 var hbtn=el('<button class="btn sm ghost">'+ic("choi",18)+'<span>Mở</span></button>');
 hbtn.onclick=function(){go({n:"hieu"});};
 hrow.querySelector(".act").appendChild(hbtn);
-hangLuyen.appendChild(hrow);
+hangHoc.appendChild(hrow);
 }
 if(mnHome.phatam){
 var soPa=0;
@@ -7315,7 +7371,7 @@ var prow=el('<div class="set"><div class="l"><div class="n">Luyện phát âm</d
 var pbtn=el('<button class="btn sm ghost">'+ic("nhip",18)+'<span>Luyện</span></button>');
 pbtn.onclick=function(){go({n:"phatam"});};
 prow.querySelector(".act").appendChild(pbtn);
-hangLuyen.appendChild(prow);
+hangHoc.appendChild(prow);
 }
 if(mnHome.kythi){
 var soCau=0;
@@ -7326,8 +7382,26 @@ var krow=el('<div class="set"><div class="l"><div class="n">Luyện thi TOEIC &a
 var kbtn=el('<button class="btn sm ghost">'+ic("moc",18)+'<span>Luyện</span></button>');
 kbtn.onclick=function(){go({n:"kythi"});};
 krow.querySelector(".act").appendChild(kbtn);
-hangLuyen.appendChild(krow);
+hangThi.appendChild(krow);
 }
+if(GRAMMAR.length){
+var soNp=0;
+GRAMMAR.forEach(function(x){soNp+=(x.muc||[]).length;});
+var gprow=el('<div class="set"><div class="l"><div class="n">Ngữ pháp</div>'+
+'<div class="d">'+GRAMMAR.length+' phần, '+soNp+' mục, xếp theo thứ tự cần biết — '+esc(mnHome.npGoi||"các thì, cách dùng, trật tự câu")+'. Mỗi mục có công thức, ví dụ thật và chỗ người Việt hay sai. Phần tham khảo, không tính điểm.</div></div>'+
+'<div class="act"></div></div>');
+var gpbtn=el('<button class="btn sm ghost">'+ic("sach",18)+'<span>Mở</span></button>');
+gpbtn.onclick=function(){go({n:"gram"});};
+gprow.querySelector(".act").appendChild(gpbtn);
+hangHoc.appendChild(gprow);
+}
+var trow=el('<div class="set"><div class="l"><div class="n">Tra cứu</div>'+
+'<div class="d">Tìm trong cả kho từ của môn. Gõ kiểu gì cũng ra: chữ '+esc(tenmon())+', phiên âm không dấu, hay nghĩa tiếng Việt.</div></div>'+
+'<div class="act"></div></div>');
+var tbtn=el('<button class="btn sm ghost">'+ic("tim",18)+'<span>Tra</span></button>');
+tbtn.onclick=function(){go({n:"browse"});};
+trow.querySelector(".act").appendChild(tbtn);
+hangHoc.appendChild(trow);
 var soCho=tuChoKhong().length;
 if(soCho>=10){
 var arow=el('<div class="set"><div class="l"><div class="n">Từ cho không</div>'+
@@ -7338,7 +7412,15 @@ abtn.onclick=function(){go({n:"anhnga"});};
 arow.querySelector(".act").appendChild(abtn);
 hangLuyen.appendChild(arow);
 }
-h.appendChild(hangLuyen);
+function vung(ten,mo,hang){
+if(!hang.children.length)return;
+h.appendChild(el('<div class="sec-head vung-head"><h2>'+esc(ten)+'</h2>'+
+'<div class="vung-mo">'+esc(mo)+'</div><div class="ln"></div></div>'));
+h.appendChild(hang);
+}
+vung("Luyện tập","Bài làm hằng ngày, có tính vào tiến độ.",hangLuyen);
+vung("Học và tra","Phần đọc và tra khi cần — không tính điểm.",hangHoc);
+vung("Thi cử","Luyện riêng cho kỳ thi, không đụng vào lịch nhắc lại.",hangThi);
 var ac=accountCard(seen);
 if(ac)h.appendChild(ac);
 h.appendChild(el('<div class="sec-head"><h2>Lộ trình</h2><div class="ln"></div></div>'));
@@ -9897,7 +9979,7 @@ app.appendChild(el('<div class="eyebrow">UNDERSTAND · HIỂU</div><h1 style="ma
 app.appendChild(el('<div class="note" style="margin-bottom:16px">Phần Ngữ pháp trả lời <b>luật là gì</b>. Phần này trả lời <b>vì sao người bản xứ chọn đúng từ đó</b> — mỗi từ một hình ảnh trong đầu, nắm được hình ảnh thì khỏi học thuộc bảng nghĩa. Phần này không tính điểm.</div>'));
 bo.forEach(function(sec){
 app.appendChild(el('<div class="sec-head"><h2>'+esc(sec.ten)+'</h2><div class="ln"></div></div>'));
-if(sec.mo)app.appendChild(el('<div class="note" style="margin:0 0 11px">'+esc(sec.mo)+'</div>'));
+if(sec.mo)app.appendChild(el('<div class="note" style="margin:0 0 11px">'+dam(sec.mo)+'</div>'));
 var ds=el('<div class="hi-ds"></div>');
 sec.muc.forEach(function(m,i){
 var o=el('<button class="hi-o"><div class="tu"></div><div class="loi"></div></button>');
@@ -10017,7 +10099,7 @@ var dem=(sec.cap||sec.cau||sec.cum||[]).length;
 var don=sec.kieu==="cap"?"cặp từ":(sec.kieu==="mcq"?"câu hỏi":"mục");
 var o=el('<button class="kt-o"><div class="ten"></div><div class="mo"></div><div class="so"></div></button>');
 o.querySelector(".ten").textContent=sec.ten;
-o.querySelector(".mo").textContent=sec.mo||"";
+o.querySelector(".mo").innerHTML=dam(sec.mo||"");
 o.querySelector(".so").textContent=dem+" "+don;
 o.onclick=function(){go({n:"phatamct",s:sec.id});};
 ds.appendChild(o);
@@ -10146,7 +10228,7 @@ var don=(sec.kieu==="mcq"||sec.kieu==="doc"||sec.kieu==="hinh"||sec.kieu==="dien
 :(sec.kieu==="tu"?"từ":(sec.kieu==="cue"?"đề bài":"cụm"));
 var o=el('<button class="kt-o"><div class="ten"></div><div class="mo"></div><div class="so"></div></button>');
 o.querySelector(".ten").textContent=sec.ten;
-o.querySelector(".mo").textContent=sec.mo||"";
+o.querySelector(".mo").innerHTML=dam(sec.mo||"");
 o.querySelector(".so").textContent=dem+" "+don;
 o.onclick=function(){go({n:"kythict",s:sec.id});};
 ds.appendChild(o);
@@ -10163,7 +10245,7 @@ if(!sec){go({n:"kythi"});return;}
 var back=el('<button class="back">← Luyện thi</button>');back.onclick=function(){go({n:"kythi"});};
 app.appendChild(back);
 app.appendChild(el('<div class="kt-ky">'+esc(sec.ky)+'</div><h1 style="margin-bottom:6px">'+esc(sec.ten)+'</h1>'));
-if(sec.mo)app.appendChild(el('<div class="note" style="margin-bottom:14px">'+esc(sec.mo)+'</div>'));
+if(sec.mo)app.appendChild(el('<div class="note" style="margin-bottom:14px">'+dam(sec.mo)+'</div>'));
 if(sec.kieu==="hinh")return veHinh(sec);
 if(sec.kieu==="dien")return veDien(sec);
 if(sec.kieu==="mcq")return veMcq(sec,!!sec.ngheHoi);
@@ -10236,12 +10318,12 @@ khung.appendChild(im);
 h.appendChild(khung);
 var bTa=el('<button class="btn sm ghost">'+ic("sach",17)+'<span>Mô tả ảnh bằng lời</span></button>');
 var oMo=el('<div class="kt-giai" style="display:none"></div>');
-oMo.textContent=q.mo||"";
+oMo.innerHTML=dam(q.mo||"");
 bTa.onclick=function(){oMo.style.display="";bTa.disabled=true;};
-h.appendChild(bTa);h.appendChild(oMo);
 var thuTu=shuffle(q.d.map(function(_,k){return k;}));
 var cauHien=thuTu.map(function(k){return q.d[k];});
 var viTriDung=thuTu.indexOf(q.dung);
+var cum=el('<div class="kt-cum"><div class="nhan">Nghe và xem gợi ý</div></div>');
 var hang=el('<div class="kt-nghe"></div>');
 var bAll=el('<button class="btn sm ghost">'+ic("loa",17)+'<span>Nghe bốn câu</span></button>');
 var bCham=el('<button class="btn sm ghost">'+ic("nhip",17)+'<span>Nghe chậm</span></button>');
@@ -10258,7 +10340,11 @@ b.textContent="Nghe "+CHU[k];
 b.onclick=function(){speak(CHU[k]+". "+c);};
 hang.appendChild(b);
 });
-h.appendChild(hang);
+hang.appendChild(bTa);
+cum.appendChild(hang);
+h.appendChild(cum);
+h.appendChild(oMo);
+h.appendChild(el('<div class="kt-chon-nhan">Chọn câu mô tả đúng</div>'));
 var o=el('<div class="dap chon"></div>');
 cauHien.forEach(function(c,k){
 var b=el('<button></button>');
@@ -10958,7 +11044,8 @@ return b[n]||String(n);
 function renderGram(){
 var back=el('<button class="back">← Lộ trình</button>');back.onclick=function(){go({n:"home"});};
 app.appendChild(back);
-app.appendChild(el('<div class="eyebrow cyr">Грамма́тика</div><h1 style="margin-bottom:6px">Ngữ pháp cốt lõi</h1>'));
+var NGP_BAN={ru:"Грамма́тика",en:"Grammar",zh:"语法"};
+app.appendChild(el('<div class="eyebrow cyr">'+esc(NGP_BAN[monNay().ma]||"Ngữ pháp")+'</div><h1 style="margin-bottom:6px">Ngữ pháp cốt lõi</h1>'));
 var tong=0;GRAMMAR.forEach(function(x){tong+=x.muc.length;});
 app.appendChild(el('<div class="note" style="margin-bottom:14px">'+tong+' mục chia làm '+soChu(GRAMMAR.length)+' phần, theo đúng thứ tự nên đọc. Mục gắn nhãn <b>cốt lõi</b> là thứ phải nắm trước, chưa có nó thì câu nào cũng thấy lạ. Mỗi mục có câu ví dụ bấm nghe được. Phần này tham khảo, không tính điểm.</div>'));
 var toc=el('<div class="gr-toc"></div>');
@@ -10979,7 +11066,7 @@ app.appendChild(toc);
 GRAMMAR.forEach(function(sec){
 var sh=el('<div class="sec-head"><h2>'+esc(sec.ten)+'</h2><div class="ln"></div></div>');
 app.appendChild(sh);neo[sec.id]=sh;
-if(sec.mo)app.appendChild(el('<div class="note" style="margin:0 0 11px">'+esc(sec.mo)+'</div>'));
+if(sec.mo)app.appendChild(el('<div class="note" style="margin:0 0 11px">'+dam(sec.mo)+'</div>'));
 var ds=el('<div class="gr-ds"></div>');
 sec.muc.forEach(function(m){
 var c=el('<div class="gr-card"><div class="t">'+(m.loi?'<span class="gr-sao">cốt lõi</span>':'')+
@@ -10988,7 +11075,7 @@ var c=el('<div class="gr-card"><div class="t">'+(m.loi?'<span class="gr-sao">c�
 (m.bay?'<div class="gr-bay"></div>':'')+
 (m.vd&&m.vd.length?'<div class="gr-vd"></div>':'')+'</div>');
 c.querySelector(".tn").textContent=m.t;
-c.querySelector(".d").textContent=m.d;
+c.querySelector(".d").innerHTML=dam(m.d||"");
 var oCt=c.querySelector(".gr-ct");
 if(oCt){
 oCt.appendChild(el('<div class="nhan">Công thức</div>'));
