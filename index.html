@@ -2,7 +2,7 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://apis.google.com 'sha256-ahWu56gxNiBDTRXw1Tg4WnyBQTzWZNYRkiNQ/b7+zXA=' 'sha256-vgZbjmW3wQDp2XStwOzPZR48CxDchbX3l5MOje7bikU=' 'sha256-KSNLsOsDSstcsXKwsK7xZKlLmjkGiKG3CaHUW08bBtc=' 'sha256-BqnkQFweGU4VXVY8mBk/y7KB37oy5VFMcLXv3eRNUBw=' 'sha256-0DwxjqKHu+giatjcSBgh6I+o/H6UXGTfCpQ5+pu3fv4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.googleusercontent.com; font-src 'self' data:; connect-src 'self' https://*.googleapis.com https://www.gstatic.com; worker-src 'self'; manifest-src 'self'; media-src 'self' data: blob:; frame-src 'self' https://winspeak.web.app https://accounts.google.com https://apis.google.com; base-uri 'none'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://apis.google.com 'sha256-ahWu56gxNiBDTRXw1Tg4WnyBQTzWZNYRkiNQ/b7+zXA=' 'sha256-vgZbjmW3wQDp2XStwOzPZR48CxDchbX3l5MOje7bikU=' 'sha256-kOtsv9uQSVgr84f+LRP0LNbOdW5P6iVE9tv+58Lmmh4=' 'sha256-BqnkQFweGU4VXVY8mBk/y7KB37oy5VFMcLXv3eRNUBw=' 'sha256-0DwxjqKHu+giatjcSBgh6I+o/H6UXGTfCpQ5+pu3fv4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.googleusercontent.com; font-src 'self' data:; connect-src 'self' https://*.googleapis.com https://www.gstatic.com; worker-src 'self'; manifest-src 'self'; media-src 'self' data: blob:; frame-src 'self' https://winspeak.web.app https://accounts.google.com https://apis.google.com; base-uri 'none'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#3D5CE0">
 <meta name="referrer" content="no-referrer">
@@ -731,34 +731,31 @@ color:var(--on-accent);cursor:pointer}
 .nt-duoi .d{display:flex;align-items:center;gap:10px;background:var(--surface-2);border-radius:var(--r-sm);padding:9px 12px}
 .nt-duoi .d .t{flex:1;font-size:17px;font-weight:600}
 .nt-meo{background:var(--warn-bg);border-radius:var(--r-sm);padding:14px 16px;font-size:15px;line-height:1.65;margin-top:16px}
-.qt-bo{display:flex;flex-direction:column;gap:14px}
-.qt-nav{display:flex;flex-wrap:nowrap;gap:7px;overflow-x:auto;scrollbar-width:none;
+.qt-bo{display:flex;flex-direction:column}
+.qt-nav{display:flex;flex-wrap:nowrap;gap:2px;overflow-x:auto;scrollbar-width:none;
+border-bottom:1px solid var(--line);margin-bottom:18px;
 margin-left:calc(-1 * max(16px,env(safe-area-inset-left,0px)));
 margin-right:calc(-1 * max(16px,env(safe-area-inset-right,0px)));
-padding:2px max(16px,env(safe-area-inset-right,0px)) 10px max(16px,env(safe-area-inset-left,0px));
+padding-left:max(16px,env(safe-area-inset-left,0px));
+padding-right:max(16px,env(safe-area-inset-right,0px));
 -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 10px,#000 calc(100% - 10px),transparent 100%);
 mask-image:linear-gradient(90deg,transparent 0,#000 10px,#000 calc(100% - 10px),transparent 100%)}
 .qt-nav::-webkit-scrollbar{display:none}
-.qt-nav button{flex:none;display:flex;align-items:center;gap:8px;padding:8px 13px;
-border-radius:var(--r-pill);background:var(--surface-2);color:var(--muted);
-box-shadow:inset 0 0 0 1px var(--line-soft);font-size:13.5px;font-weight:500;
-white-space:nowrap;transition:color .15s,background .15s,box-shadow .15s}
-.qt-nav button:hover{color:var(--ink);background:var(--surface)}
-.qt-nav button[aria-current="true"]{background:var(--accent-soft);color:var(--accent);
-font-weight:600;box-shadow:inset 0 0 0 1px var(--accent)}
+.qt-nav button{flex:none;display:flex;align-items:center;gap:7px;
+padding:9px 12px 10px;border-radius:var(--r-xs) var(--r-xs) 0 0;
+background:none;color:var(--muted);font-size:14px;font-weight:500;white-space:nowrap;
+box-shadow:inset 0 -2px 0 transparent;
+transition:color .15s,background .15s,box-shadow .15s}
+.qt-nav button:hover{color:var(--ink);background:var(--surface-2)}
+.qt-nav button[aria-selected="true"]{color:var(--accent);font-weight:600;
+box-shadow:inset 0 -2px 0 var(--accent)}
 .qt-than{min-width:0}
 .qt-than>h2{font-family:var(--f-head);font-size:19px;margin:0 0 4px}
 .qt-than>.note{margin-top:0;margin-bottom:14px}
 @media(min-width:920px){
-.qt-bo{display:grid;grid-template-columns:210px minmax(0,1fr);gap:0 28px;align-items:start}
-.qt-nav{flex-direction:column;flex-wrap:nowrap;overflow-x:visible;gap:2px;
-margin:0;padding:0;-webkit-mask-image:none;mask-image:none;
-position:sticky;top:16px}
-.qt-nav button{width:100%;border-radius:var(--r-xs);background:none;box-shadow:none;
-min-height:38px;padding:0 11px;font-size:14.5px}
-.qt-nav button:hover{background:var(--surface-2)}
-.qt-nav button[aria-current="true"]{background:var(--accent-soft);color:var(--accent);
-box-shadow:inset 3px 0 0 var(--accent)}
+.qt-nav{margin-left:0;margin-right:0;padding-left:0;padding-right:0;
+-webkit-mask-image:none;mask-image:none}
+.qt-nav button{font-size:14.5px;padding:10px 14px 11px}
 }
 .qt-them{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:16px}
 .qt-them .tin{flex:1 1 180px;min-width:0;text-align:left}
@@ -6057,7 +6054,7 @@ for(var k2=0;k2<t.cap.length;k2++)if(thuoc>=t.cap[k2].can)i=k2;
 return {hoc:hoc,thuoc:thuoc,tong:t.tong,capSo:i+1,cap:t.cap[i],tile:Math.max(0,Math.min(1,thuoc/t.tong))};
 }
 const LS_KEY="rus-az-v1";
-var BAN_APP="v269";
+var BAN_APP="v270";
 const INTERVALS=[0,1,2,4,8,16,32,64];
 const DAY=86400000;
 let prog={items:{},stats:{streak:0,last:"",hist:{}},settings:{unlockAll:false,translit:true,latinType:true,anh:true,soCau:12,nhe:"tu",giong:"",rate:.85,wspeed:"cham"},v:0};
@@ -11325,19 +11322,24 @@ return;
 var khu=(view&&view.khu)||"tong-quan";
 if(!QT_KHU.some(function(k){return k[0]===khu;}))khu="tong-quan";
 var bo=el('<div class="qt-bo"></div>');
-var nav=el('<nav class="qt-nav" aria-label="Các khu quản trị"></nav>');
+var nav=el('<div class="qt-nav" role="tablist" aria-label="'+esc(D("Các phần của bàn quản trị"))+'"></div>');
 QT_KHU.forEach(function(k){
-var b=el("<button></button>");
+var b=el('<button role="tab"></button>');
 b.appendChild(el(ic(k[2],18)));
 b.appendChild(el("<span>"+esc(D(k[1]))+"</span>"));
 b.title=D(k[1]);
-if(k[0]===khu)b.setAttribute("aria-current","true");
+b.setAttribute("aria-selected",k[0]===khu?"true":"false");
 b.onclick=function(){go({n:"quantri",khu:k[0]});};
 nav.appendChild(b);
 });
-var than=el('<div class="qt-than"></div>');
+var than=el('<div class="qt-than" role="tabpanel"></div>');
 bo.appendChild(nav);bo.appendChild(than);
 app.appendChild(bo);
+(function(){
+var ch=nav.querySelector('[aria-selected="true"]');
+if(ch&&nav.scrollWidth>nav.clientWidth)
+nav.scrollLeft=Math.max(0,ch.offsetLeft-(nav.clientWidth-ch.offsetWidth)/2);
+})();
 ({"tong-quan":khuTongQuan,"nguoi-hoc":khuNguoiHoc,"nhan-su":khuNhanSu,
 "gop-y":khuGopY,"thong-bao":khuThongBao,"nhat-ky":khuNhatKy,
 "huong-dan":khuHuongDan}[khu])(than);
