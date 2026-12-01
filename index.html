@@ -2,7 +2,7 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://apis.google.com 'sha256-ahWu56gxNiBDTRXw1Tg4WnyBQTzWZNYRkiNQ/b7+zXA=' 'sha256-vgZbjmW3wQDp2XStwOzPZR48CxDchbX3l5MOje7bikU=' 'sha256-0LhAseB1VaUF6W8MPEeqT7pKVV1EpSYI1zQvbDppmgE=' 'sha256-BqnkQFweGU4VXVY8mBk/y7KB37oy5VFMcLXv3eRNUBw=' 'sha256-0DwxjqKHu+giatjcSBgh6I+o/H6UXGTfCpQ5+pu3fv4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.googleusercontent.com; font-src 'self' data:; connect-src 'self' https://*.googleapis.com https://www.gstatic.com; worker-src 'self'; manifest-src 'self'; media-src 'self' data: blob:; frame-src 'self' https://winspeak.web.app https://accounts.google.com https://apis.google.com; base-uri 'none'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://apis.google.com 'sha256-ahWu56gxNiBDTRXw1Tg4WnyBQTzWZNYRkiNQ/b7+zXA=' 'sha256-vgZbjmW3wQDp2XStwOzPZR48CxDchbX3l5MOje7bikU=' 'sha256-KJciQSzxv+2dpFMIqNLPasx28wrhOXzVwuXuzj6MG8E=' 'sha256-BqnkQFweGU4VXVY8mBk/y7KB37oy5VFMcLXv3eRNUBw=' 'sha256-0DwxjqKHu+giatjcSBgh6I+o/H6UXGTfCpQ5+pu3fv4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.googleusercontent.com; font-src 'self' data:; connect-src 'self' https://*.googleapis.com https://www.gstatic.com; worker-src 'self'; manifest-src 'self'; media-src 'self' data: blob:; frame-src 'self' https://winspeak.web.app https://accounts.google.com https://apis.google.com; base-uri 'none'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#3D5CE0">
 <meta name="referrer" content="no-referrer">
@@ -510,6 +510,20 @@ text-align:left;color:var(--ink);font:inherit;cursor:pointer;transition:backgrou
 .lt-viec .n{display:block;font-size:14.5px;font-weight:600;line-height:1.35}
 .lt-viec .m{display:block;font-size:12.5px;color:var(--muted);margin-top:2px}
 .lt-viec .mui{flex:none;color:var(--muted);opacity:.7}
+.do-giong{margin-top:14px;border-top:1px solid var(--line-soft);padding-top:12px}
+.do-giong .nhan{font-size:10.5px;font-weight:700;letter-spacing:.11em;
+text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.do-loi{display:grid;gap:9px}
+.do-loi .m{padding:11px 13px;border-radius:var(--r-sm);background:var(--bad-bg);
+border:1px solid var(--line-soft)}
+.do-loi .m.khen{background:var(--ok-bg)}
+.do-loi .m .t{font-size:14.5px;font-weight:600;line-height:1.4}
+.do-loi .m .d{font-size:13.5px;line-height:1.55;color:var(--ink);margin-top:4px;opacity:.9}
+.do-nghe{display:flex;flex-wrap:wrap;gap:9px;margin-top:12px}
+.do-so{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px}
+.do-so span{font-size:12px;color:var(--muted);background:var(--surface-2);
+border:1px solid var(--line-soft);border-radius:var(--r-pill);padding:3px 10px}
+.do-so b{color:var(--ink);font-weight:600}
 .gr-bang{margin-top:12px}
 .gr-bang .nhan{font-size:10.5px;font-weight:700;letter-spacing:.11em;text-transform:uppercase;
 color:var(--muted);margin-bottom:6px}
@@ -6671,7 +6685,7 @@ for(var k2=0;k2<t.cap.length;k2++)if(thuoc>=t.cap[k2].can)i=k2;
 return {hoc:hoc,thuoc:thuoc,tong:t.tong,capSo:i+1,cap:t.cap[i],tile:Math.max(0,Math.min(1,thuoc/t.tong))};
 }
 const LS_KEY="rus-az-v1";
-var BAN_APP="v290";
+var BAN_APP="v296";
 const INTERVALS=[0,1,2,4,8,16,32,64];
 const DAY=86400000;
 let prog={items:{},stats:{streak:0,last:"",hist:{}},settings:{unlockAll:false,translit:true,latinType:true,anh:true,soCau:12,nhe:"tu",giong:"",rate:.85,wspeed:"cham"},v:0};
@@ -7367,6 +7381,47 @@ if(giongRu[i].voiceURI===chon||giongRu[i].name===chon){ruV=giongRu[i];break;}
 }
 if(!ruV)ruV=giongRu[0]||null;
 }
+var TEN_NU=["zira","samantha","karen","moira","tessa","fiona","victoria","allison",
+"ava","susan","catherine","hazel","linda","heather","eva","natasha","clara","aria",
+"jenny","michelle","sonia","libby","maisie","amber","ana","joanna","kendra","kimberly",
+"salli","emma","amy","nicole","raveena","aditi","irina","milena","katja","helena",
+"xiaoxiao","xiaoyi","huihui","yaoyao","female","nữ","woman"];
+var TEN_NAM=["david","mark","daniel","alex","fred","tom","guy","ryan","eric","brandon",
+"christopher","james","thomas","william","george","oliver","matthew","justin","joey",
+"brian","russell","geraint","yuri","pavel","dmitri","stefan","hans","kunikunz",
+"yunxi","yunyang","kangkang","male","nam","man"];
+function kieuGiong(v){
+var t=String((v&&v.name)||"").toLowerCase(),i;
+for(i=0;i<TEN_NU.length;i++)if(t.indexOf(TEN_NU[i])>=0)return "nu";
+for(i=0;i<TEN_NAM.length;i++)if(t.indexOf(TEN_NAM[i])>=0)return "nam";
+return "";
+}
+function haiGiong(){
+loadVoices();
+var nu=null,nam=null,i;
+for(i=0;i<giongRu.length;i++){
+var k=kieuGiong(giongRu[i]);
+if(k==="nu"&&!nu)nu=giongRu[i];
+if(k==="nam"&&!nam)nam=giongRu[i];
+}
+if(nu&&nam)return {nu:nu,nam:nam,cachLui:false};
+var khac=null;
+for(i=0;i<giongRu.length;i++){
+if(giongRu[i]!==(nu||nam)){khac=giongRu[i];break;}
+}
+if(nu&&khac)return {nu:nu,nam:khac,cachLui:false};
+if(nam&&khac)return {nu:khac,nam:nam,cachLui:false};
+return {nu:ruV,nam:ruV,cachLui:true};
+}
+function tachVaiNoi(dong){
+var m=String(dong||"").match(/^\s*([A-Za-zÀ-ỹ][A-Za-zÀ-ỹ .']{0,22}?)\s*:\s*(.+)$/);
+if(!m)return {vai:"",loi:String(dong||"")};
+var ten=m[1].toLowerCase();
+var vai=/woman|female|she|her|^w$|^f$/.test(ten)?"nu"
+:/man|male|^he$|^m$/.test(ten)?"nam"
+:ten;
+return {vai:vai,ten:m[1],loi:m[2]};
+}
 function tenGiong(v){
 var t=String((v&&v.name)||"")
 .replace(/^(Microsoft|Google|Apple)\s+/i,"")
@@ -7493,7 +7548,7 @@ function coNham(){var mn=monNay();return !!(mn.nham||(mn.ma==="ru"&&CHU_GIONG_LA
 var view={n:"home"};
 var MAN_NHO=["home","bia","gram","hieu","hieuct","noi","noict","phatam",
 "phatamct","kythi","kythict","kythitu","browse","tiendo","set","song",
-"quantri","anhnga","mod","captoc"];
+"quantri","anhnga","mod","captoc","tin"];
 var KHOA_MAN=LS_KEY+":man";
 function ghiManDangMo(v){
 try{
@@ -7595,7 +7650,7 @@ document.body.classList.remove("cover-on");
 var biaTuDong=canDangNhap();
 var bia=biaTuDong||view.n==="bia";
 if(biaTuDong)view={n:"home"};
-document.body.classList.toggle("hep",!bia&&["study","gram","captoc","hieu","hieuct","noi","noict","kythi","kythict","kythitu","phatam","phatamct","quantri","set","browse","song","nhanh","anhnga","tiendo","doc"].indexOf(view.n)>=0);
+document.body.classList.toggle("hep",!bia&&["study","gram","captoc","tin","hieu","hieuct","noi","noict","kythi","kythict","kythitu","phatam","phatamct","quantri","set","browse","song","nhanh","anhnga","tiendo","doc"].indexOf(view.n)>=0);
 document.body.classList.remove("rong");
 document.body.classList.remove("vua");
 syncHeader();
@@ -7622,6 +7677,7 @@ if(view.n==="kythitu"){renderKyThiTu();sauKhiVe();return;}
 if(view.n==="hieuct"){renderHieuCt();sauKhiVe();return;}
 if(view.n==="gram"){renderGram();sauKhiVe();return;}
 if(view.n==="captoc"){renderCapToc();sauKhiVe();return;}
+if(view.n==="tin"){renderTin();sauKhiVe();return;}
 if(view.n==="set"){renderSet();sauKhiVe();return;}
 renderHome();
 sauKhiVe();
@@ -11537,7 +11593,12 @@ than.innerHTML="";
 if(bai.an){
 than.appendChild(el('<div class="che">Đây là bài nghe — kịch bản đang giấu. Nghe trước đã, bí quá thì mở ra.</div>'));
 var hang=el('<div class="row" style="margin-top:11px"></div>');
-var loiBai=function(){return (bai.dong||[]).map(function(d){return {en:d};});};
+var loiBai=function(){
+return (bai.dong||[]).map(function(d){
+var v=tachVaiNoi(d);
+return {en:v.loi,vai:v.vai};
+});
+};
 var bN=el('<button class="btn sm">'+ic("loa",17)+'<span>Nghe đoạn</span></button>');
 bN.onclick=function(){if(dungChuoiNoi)dungChuoiNoi();dungChuoiNoi=docChuoi(loiBai());};
 var bC=el('<button class="btn sm ghost">'+ic("nhip",17)+'<span>Nghe chậm</span></button>');
@@ -11552,7 +11613,10 @@ if(bai.doc){
 var h2=el('<div class="row" style="margin-top:11px"></div>');
 var b2=el('<button class="btn sm ghost">'+ic("loa",17)+'<span>Nghe bài</span></button>');
 b2.onclick=function(){if(dungChuoiNoi)dungChuoiNoi();
-dungChuoiNoi=docChuoi((bai.dong||[]).map(function(d){return {en:d};}));};
+dungChuoiNoi=docChuoi((bai.dong||[]).map(function(d){
+var v=tachVaiNoi(d);
+return {en:v.loi,vai:v.vai};
+}));};
 h2.appendChild(b2);than.appendChild(h2);
 }
 }
@@ -11695,6 +11759,28 @@ catch(e){return {};}
 }
 function ghiTBDaDoc(o){try{localStorage.setItem(KHOA_TB_DOC,JSON.stringify(o));}catch(e){}}
 function danhDauDaDoc(khoa){var o=docTBDaDoc();o[khoa]=1;ghiTBDaDoc(o);}
+var NHAT_KY_BAN=[
+{ban:"v291",muc:[
+"Màn Tập đọc giờ GHI LẠI giọng bạn và đo bằng chính tiếng nói: độ dài nguyên âm, trọng âm rơi vào vần nào, âm cuối có bật ra không. Mỗi chỗ lệch kèm cách sửa.",
+"Nghe lại giọng mình ngay cạnh giọng mẫu.",
+"Hội thoại nhiều người đọc bằng nhiều giọng khác nhau, không còn một giọng đọc hết các vai.",
+"Bốn lựa chọn A/B/C/D của TOEIC Part 1 nghỉ một giây giữa mỗi câu."]},
+{ban:"v290",muc:[
+"Màn Ngữ pháp nhẹ hẳn: khâu tính bố cục từ 151ms xuống 46ms.",
+"Máy yếu tự bớt hiệu ứng nền; khổ điện thoại bỏ lớp mờ và giảm hạt trôi.",
+"Tab bị ẩn thì dừng hẳn nền động, đỡ tốn pin."]},
+{ban:"v284",muc:[
+"Thêm 21 bảng tra cho ba môn: động từ bất quy tắc V1/V2/V3, quy tắc viết -s/-ed/-ing, bảng đại từ, sáu cách tiếng Nga, lượng từ tiếng Trung…",
+"Thêm phần khuôn câu còn thiếu: modal + have + V3, nhờ người khác làm, used to, càng…càng, 把/被, 快要…了…",
+"Khoá Lộ trình cấp tốc: ba gói 7, 14 và 30 ngày, mỗi ngày chia sẵn việc."]},
+{ban:"v274",muc:[
+"Bàn quản trị dựng lại thành bảy khu: người học, nhân sự, góp ý, thông báo, nhật ký.",
+"Chuông thông báo ở thanh đầu trang và đầu thanh bên."]}
+];
+function nhatKyCua(ban){
+for(var i=0;i<NHAT_KY_BAN.length;i++)if(NHAT_KY_BAN[i].ban===ban)return NHAT_KY_BAN[i];
+return null;
+}
 function soatBanMoi(){
 var cu=null;
 try{cu=JSON.parse(localStorage.getItem(KHOA_TB_BAN)||"null");}catch(e){}
@@ -11727,14 +11813,14 @@ if(thongBaoChung&&thongBaoChung.noi){
 ds.push({khoa:"chung:"+thongBaoChung.noi,
 tieuDe:thongBaoChung.tieu||D("Thông báo"),
 tomTat:thongBaoChung.noi,
-luc:Number(thongBaoChung.luc)||0,di:null});
+luc:Number(thongBaoChung.luc)||0,di:{n:"tin",ma:"chung"}});
 }
 var bm=soatBanMoi();
 if(bm){
 ds.push({khoa:"ban:"+bm.ban,
 tieuDe:D("App vừa cập nhật")+" "+bm.ban,
-tomTat:D("Bản trước trên máy này là")+" "+bm.truoc+". "+D("Mở mục Giới thiệu để xem app có những gì."),
-luc:bm.luc||0,di:{n:"bia"}});
+tomTat:D("Bản trước trên máy này là")+" "+bm.truoc+". "+D("Bấm để xem bản này có gì mới."),
+luc:bm.luc||0,di:{n:"tin",ma:"ban"},ban:bm});
 }
 var hnay=todayKey();
 var hist=(prog.stats&&prog.stats.hist)||{};
@@ -12254,6 +12340,10 @@ function docChuoi(ds,xong,heSo,nghi){
 if(!window.speechSynthesis){warnVoice();return function(){};}
 loadVoices();
 var i=0,huy=false;
+var vaiSo={},demVai=0;
+ds.forEach(function(m){
+if(m.vai&&m.vai!=="nu"&&m.vai!=="nam"&&!(m.vai in vaiSo))vaiSo[m.vai]=++demVai;
+});
 function ke(){
 if(huy)return;
 if(i>=ds.length){if(xong)xong();return;}
@@ -12262,6 +12352,15 @@ try{u=new SpeechSynthesisUtterance(plain(m.en));}catch(e){return;}
 u.lang=monNay().bcp;
 if(ruV)u.voice=ruV;
 u.rate=(prog.settings.rate||.85)*(m.ai==="ban"?.95:1)*(heSo||1);
+if(m.vai){
+var hg=haiGiong();
+var laNu=(m.vai==="nu")||(m.vai!=="nam"&&(vaiSo[m.vai]%2===1));
+if(hg.cachLui){
+u.pitch=laNu?1.18:0.80;
+}else{
+u.voice=laNu?hg.nu:hg.nam;
+}
+}
 u.onend=u.onerror=function(){
 if(huy)return;
 if(m.sau)m.sau();
@@ -12297,12 +12396,29 @@ b.disabled=true;
 b.querySelector("b").textContent="Máy này không nghe được";
 return b;
 }
-var dangNghe=false,r=null;
+var dangNghe=false,r=null,ghi=null,ketQua=null,daTra=false;
+function traLoi(dd,tieng){
+if(daTra)return;
+daTra=true;
+if(ketQua)xong(ketQua.tot,null,dd,tieng);
+}
+function xongGhi(){
+if(!ghi){traLoi(null,null);return;}
+var g=ghi;ghi=null;
+g.dungLai().then(function(blob){
+var tieng=null;
+try{tieng=URL.createObjectURL(blob);}catch(e){}
+return giaiMaTieng(blob).then(function(m){traLoi(doGiong(m.pcm,m.sr),tieng);},
+function(){traLoi(null,tieng);});
+}).catch(function(){traLoi(null,null);});
+}
 b.onclick=function(){
 if(dangNghe){try{r.stop();}catch(e){}return;}
 try{r=new SR();}catch(e){return;}
 r.lang=monNay().bcp;r.interimResults=false;r.maxAlternatives=5;
-dangNghe=true;b.classList.add("nghe");b.querySelector("b").textContent="Đang nghe… bấm để dừng";
+dangNghe=true;daTra=false;ketQua=null;ghi=null;
+b.classList.add("nghe");b.querySelector("b").textContent="Đang nghe… bấm để dừng";
+if(coGhiAm())moGhiAm().then(function(g){if(dangNghe)ghi=g;else g.boQua();},function(){});
 r.onresult=function(e){
 var ds=[],res=e.results[0],i;
 for(i=0;i<res.length;i++)ds.push(res[i].transcript);
@@ -12314,12 +12430,18 @@ var g=giongNhau(String(x).toLowerCase(),String(mau).toLowerCase());
 if(g>d){d=g;tot=x;}
 });
 }
-xong(tot,null);
+ketQua={tot:tot};
 };
-r.onerror=function(e){xong(null,(e&&e.error)||"");};
+r.onerror=function(e){
+daTra=true;
+if(ghi){var g=ghi;ghi=null;g.boQua();}
+xong(null,(e&&e.error)||"");
+};
 r.onend=function(){
 dangNghe=false;b.classList.remove("nghe");
 b.querySelector("b").textContent="Bấm rồi nói";
+if(ketQua)xongGhi();
+else if(ghi){var g=ghi;ghi=null;g.boQua();}
 };
 try{r.start();}catch(e){dangNghe=false;b.classList.remove("nghe");}
 };
@@ -12331,7 +12453,7 @@ return ma==="not-allowed"?"Bạn chưa cho phép dùng micrô. Bấm biểu tư�
 :ma==="network"?"Phần nhận dạng cần mạng. Kiểm tra kết nối rồi thử lại."
 :"Chưa nghe được"+(ma?" ("+ma+")":".");
 }
-function veChamNoi(o,mau,nghe){
+function veChamNoi(o,mau,nghe,dd,tiengBan){
 o.innerHTML="";
 var k=chamNoi(mau,nghe);
 var lN=k.diem>=85?"Rõ rồi, nghe ra đúng câu.":(k.diem>=60?"Nghe ra được, vài chữ còn lệch.":"Chưa ra câu này — nghe lại rồi nói chậm hơn.");
@@ -12346,6 +12468,77 @@ sp.className=c.nghe===null?"thieu":(c.diem>=.8?"ok":"xau");
 hg.appendChild(sp);
 });
 o.appendChild(hg);
+veDoCau(o,mau,dd,tiengBan);
+}
+function veDoCau(o,mau,dd,tiengBan){
+if(!dd&&!tiengBan)return;
+var kh=el('<div class="do-giong"><div class="nhan">Máy nghe cách bạn nói</div></div>');
+if(dd&&dd.co){
+var ds=el('<div class="do-loi"></div>'),coLoi=false;
+var soTu=String(mau||"").trim().split(/\s+/).filter(Boolean).length;
+var nhipGiay=dd.giay>0?dd.soDinh/dd.giay:0;
+if(nhipGiay>0&&nhipGiay<2.2&&dd.soDinh>=3){
+coLoi=true;
+ds.appendChild(theLoi("Bạn nói hơi chậm và đứt quãng ("+nhipGiay.toFixed(1)+" nhịp mỗi giây).",
+"Nói cả câu liền một hơi, đừng ngắt sau từng chữ. Nghe lại câu mẫu rồi nói đuổi theo nó — bám nhịp dễ hơn là tự đếm."));
+}else if(nhipGiay>7.5){
+coLoi=true;
+ds.appendChild(theLoi("Bạn nói khá nhanh ("+nhipGiay.toFixed(1)+" nhịp mỗi giây).",
+"Nhanh không bằng rõ. Chậm lại một chút để kịp bật âm cuối và giữ trọng âm."));
+}
+var laHoi=/\?\s*$/.test(String(mau||""));
+if(dd.f0Dau>60&&dd.f0Cuoi>60){
+var ti=dd.f0Cuoi/dd.f0Dau;
+if(laHoi&&ti<1.03){
+coLoi=true;
+ds.appendChild(theLoi("Câu hỏi này bạn đọc không lên giọng ở cuối.",
+"Câu hỏi Yes/No phải vống lên ở chữ cuối. Tiếng Việt dùng chữ “không” để hỏi nên không cần lên giọng — tiếng Anh thì cần."));
+}else if(!laHoi&&ti>1.12){
+coLoi=true;
+ds.appendChild(theLoi("Cuối câu bạn lên giọng, nhưng đây là câu kể.",
+"Câu kể hạ giọng ở chữ cuối. Lên giọng làm người nghe tưởng bạn còn chưa nói xong, hoặc đang hỏi lại."));
+}
+}
+if(dd.dinh&&dd.dinh.length>=4){
+var tb=0,i;
+for(i=0;i<dd.dinh.length;i++)tb+=dd.dinh[i].rms;
+tb/=dd.dinh.length;
+var lech=0;
+for(i=0;i<dd.dinh.length;i++)lech+=Math.abs(dd.dinh[i].rms-tb);
+lech=tb>0?lech/dd.dinh.length/tb:0;
+if(lech<0.09){
+coLoi=true;
+ds.appendChild(theLoi("Các chữ trong câu đọc đều nhau một mức.",
+"Tiếng Anh có chữ mạnh chữ nhẹ xen kẽ: danh từ, động từ, tính từ đọc mạnh; a, the, of, to, is đọc lướt qua. Đọc đều tăm tắp là nghe ra ngay."));
+}
+}
+if(!coLoi)ds.appendChild(theLoi("Nhịp, ngữ điệu và tốc độ đều ổn.","Nghe lại giọng mình rồi nghe câu mẫu ngay sau đó — chỗ còn lệch tai sẽ tự nhận ra.",true));
+kh.appendChild(ds);
+var so=el('<div class="do-so"></div>');
+so.appendChild(el('<span>Dài <b>'+dd.giay.toFixed(2)+'s</b></span>'));
+so.appendChild(el('<span><b>'+dd.soDinh+'</b> chỗ nhấn giọng'+(soTu?' · câu có <b>'+soTu+'</b> chữ':'')+'</span>'));
+if(dd.f0Dau>60&&dd.f0Cuoi>60)
+so.appendChild(el('<span>Cuối câu '+(dd.f0Cuoi>dd.f0Dau*1.08?"lên giọng":(dd.f0Cuoi<dd.f0Dau*0.92?"xuống giọng":"giữ đều"))+'</span>'));
+kh.appendChild(so);
+}
+if(tiengBan){
+var hang=el('<div class="do-nghe"></div>');
+var am=new Audio(tiengBan);
+var bTa=el('<button class="btn sm">'+ic("loa",17)+'<span>Nghe lại giọng bạn</span></button>');
+bTa.onclick=function(){try{speechSynthesis.cancel();}catch(e){}am.currentTime=0;am.play();};
+var bMau=el('<button class="btn sm ghost">'+ic("loa",17)+'<span>Nghe câu mẫu</span></button>');
+bMau.onclick=function(){try{am.pause();}catch(e){}speak(mau);};
+hang.appendChild(bTa);hang.appendChild(bMau);
+kh.appendChild(hang);
+donDepMan.push(function(){try{am.pause();URL.revokeObjectURL(tiengBan);}catch(e){}});
+}
+o.appendChild(kh);
+}
+function theLoi(t,d,khen){
+var m=el('<div class="m'+(khen?" khen":"")+'"><div class="t"></div><div class="d"></div></div>');
+m.querySelector(".t").textContent=t;
+m.querySelector(".d").textContent=d;
+return m;
 }
 function renderNoi(){
 var bo=boNoi();
@@ -12442,7 +12635,7 @@ if(dungChuoiNoi){dungChuoiNoi();dungChuoiNoi=null;}
 var nhip=prog.settings.rate||.85;
 if(cham)prog.settings.rate=.55;
 var ds=t.luot.map(function(l,k){
-return {en:l.en,ai:l.ai,
+return {en:l.en,ai:l.ai,vai:(l.ai==="ban"?"vaiBan":"vaiKia"),
 truoc:function(){hangLoi.forEach(function(x){x.classList.remove("dang");});hangLoi[k].classList.add("dang");},
 sau:function(){hangLoi[k].classList.remove("dang");}};
 });
@@ -12472,9 +12665,9 @@ bN.onclick=function(){speak(c[0]);};
 var bC=el('<button class="btn sm ghost">'+ic("nhip",17)+'<span>Chậm</span></button>');
 bC.onclick=function(){speak(c[0],.5);};
 h.appendChild(bN);h.appendChild(bC);
-h.appendChild(nutMic(c[0],function(nghe,loi){
+h.appendChild(nutMic(c[0],function(nghe,loi,dd,tieng){
 if(loi){kq.innerHTML="";kq.appendChild(el('<div class="fb no" style="margin-top:12px">'+esc(loiMic(loi))+'</div>'));return;}
-veChamNoi(kq,c[0],nghe);
+veChamNoi(kq,c[0],nghe,dd,tieng);
 }));
 app.appendChild(the);
 });
@@ -12493,9 +12686,9 @@ bN.onclick=function(){speak(l.en);};
 var bC=el('<button class="btn sm ghost">'+ic("nhip",17)+'<span>Chậm</span></button>');
 bC.onclick=function(){speak(l.en,.5);};
 h.appendChild(bN);h.appendChild(bC);
-h.appendChild(nutMic(l.en,function(nghe,loi){
+h.appendChild(nutMic(l.en,function(nghe,loi,dd,tieng){
 if(loi){kq.innerHTML="";kq.appendChild(el('<div class="fb no" style="margin-top:12px">'+esc(loiMic(loi))+'</div>'));return;}
-veChamNoi(kq,l.en,nghe);
+veChamNoi(kq,l.en,nghe,dd,tieng);
 }));
 var tu=tachTuNoi(l.en);
 if(tu.length>=5){
@@ -12538,9 +12731,9 @@ r.querySelector(".t").textContent=cau;
 r.querySelectorAll("span")[1].textContent=x[1];
 r.querySelector(".spk").onclick=function(){speak(cau);};
 var kq=el('<div class="kq" style="width:100%"></div>');
-var mic=nutMic(cau,function(nghe,loi){
+var mic=nutMic(cau,function(nghe,loi,dd,tieng){
 if(loi){kq.innerHTML="";kq.appendChild(el('<div class="fb no" style="margin-top:10px">'+esc(loiMic(loi))+'</div>'));return;}
-veChamNoi(kq,cau,nghe);
+veChamNoi(kq,cau,nghe,dd,tieng);
 });
 mic.style.padding="7px 13px";mic.style.fontSize="14px";
 r.appendChild(mic);
@@ -12592,10 +12785,10 @@ var h=o.querySelector(".nt-hang"),kq=o.querySelector(".kq");
 var bXem=el('<button class="btn sm ghost">'+ic("sach",17)+'<span>Xem câu</span></button>');
 bXem.onclick=function(){hienCau();speak(l.en);};
 h.appendChild(bXem);
-var mic=nutMic(l.en,function(nghe,loi){
+var mic=nutMic(l.en,function(nghe,loi,dd,tieng){
 if(loi){kq.innerHTML="";kq.appendChild(el('<div class="fb no" style="margin-top:10px">'+esc(loiMic(loi))+'</div>'));return;}
 hienCau();
-veChamNoi(kq,l.en,nghe);
+veChamNoi(kq,l.en,nghe,dd,tieng);
 });
 h.appendChild(mic);
 var bQua=el('<button class="btn sm">Tôi nói rồi — tiếp</button>');
@@ -12701,6 +12894,43 @@ var d=n.viec[0];
 n.ten=d?String(d.nhan).replace(/^(Ngữ pháp|Nói|Phát âm): /,""):"Ôn tập";
 });
 return ds;
+}
+function renderTin(){
+var back=el('<button class="back">← Lộ trình</button>');
+back.onclick=function(){go({n:"home"});};
+app.appendChild(back);
+var ma=view.ma||"ban";
+if(ma==="chung"&&thongBaoChung&&thongBaoChung.noi){
+app.appendChild(el('<div class="eyebrow">Thông báo</div>'));
+var h1=el("<h1 style=\"margin-bottom:6px\"></h1>");
+h1.textContent=thongBaoChung.tieu||D("Thông báo");
+app.appendChild(h1);
+if(thongBaoChung.luc)
+app.appendChild(el('<div class="note" style="margin-bottom:14px">'+esc(lucTuongDoi(thongBaoChung.luc))+'</div>'));
+var p=el('<div class="card" style="line-height:1.7;font-size:15.5px;white-space:pre-wrap"></div>');
+p.textContent=thongBaoChung.noi;
+app.appendChild(p);
+return;
+}
+app.appendChild(el('<div class="eyebrow">Bản '+esc(BAN_APP)+'</div><h1 style="margin-bottom:6px">App vừa cập nhật</h1>'));
+var bm=null;
+try{bm=JSON.parse(localStorage.getItem(KHOA_TB_BAN)||"null");}catch(e){}
+if(bm&&bm.truoc)
+app.appendChild(el('<div class="note" style="margin-bottom:14px">Bản trước trên máy này là <b>'+esc(bm.truoc)+'</b>. Dưới đây là những gì đã đổi.</div>'));
+else
+app.appendChild(el('<div class="note" style="margin-bottom:14px">Những đợt thay đổi gần đây của app.</div>'));
+var ds=el('<div class="gr-ds"></div>');
+NHAT_KY_BAN.forEach(function(b,i){
+var c=el('<div class="gr-card"><div class="t"><span class="tn"></span></div><ul class="doc-loi"></ul></div>');
+c.querySelector(".tn").textContent="Bản "+b.ban+(i===0?" — mới nhất":"");
+var ul=c.querySelector("ul");
+b.muc.forEach(function(m){
+var li=document.createElement("li");li.textContent=m;ul.appendChild(li);
+});
+ds.appendChild(c);
+});
+app.appendChild(ds);
+app.appendChild(el('<div class="note" style="margin-top:14px">App tự cập nhật khi bạn mở lại, không cần cài gì thêm.</div>'));
 }
 function renderCapToc(){
 var back=el('<button class="back">← Lộ trình</button>');
@@ -13130,6 +13360,222 @@ var diem=dem?Math.round(tot/dem*100):0;
 if(cap.length>mau.length)diem=Math.max(0,diem-8*(cap.length-mau.length));
 return {cap:cap,diem:Math.max(0,Math.min(100,diem)),loi:loi,nhan:nhan,mau:mau};
 }
+var IPA_TAC="ptkbdɡg";
+var IPA_XAT="fvθðszʃʒhx";
+function vanIPA(tr){
+var t=String(tr||"").replace(/[\/\[\]]/g,""),ra=[],nhan=0,i=0,k,hit;
+while(i<t.length){
+var c=t.charAt(i);
+if(c==="ˈ"){nhan=2;i++;continue;}
+if(c==="ˌ"){nhan=1;i++;continue;}
+if(c===" "||c==="."){i++;continue;}
+hit="";
+for(k=0;k<IPA_NGUYEN.length;k++){
+if(t.substr(i,IPA_NGUYEN[k].length)===IPA_NGUYEN[k]){hit=IPA_NGUYEN[k];break;}
+}
+if(hit){
+ra.push({am:hit,nhan:nhan,dai:hit.indexOf("ː")>=0});
+nhan=0;i+=hit.length;continue;
+}
+if((c==="n"||c==="l")&&ra.length&&ra[ra.length-1].sau){
+ra.push({am:c,nhan:nhan,dai:false,amTiet:true});
+nhan=0;i++;continue;
+}
+if(ra.length)ra[ra.length-1].sau=(ra[ra.length-1].sau||"")+c;
+i++;
+}
+return ra;
+}
+function vanNhanIPA(tr){
+var v=vanIPA(tr);
+for(var i=0;i<v.length;i++)if(v[i].nhan===2)return i;
+return v.length>1?-1:0;
+}
+function amCuoiIPA(tr){
+var t=String(tr||"").replace(/[\/\[\]ˈˌ ]/g,"");
+var c=t.slice(-1);
+if(IPA_TAC.indexOf(c)>=0)return {am:c,kieu:"tac"};
+if(IPA_XAT.indexOf(c)>=0)return {am:c,kieu:"xat"};
+if(c==="t"||c==="d")return {am:c,kieu:"tac"};
+return null;
+}
+function coGhiAm(){
+return !!(navigator.mediaDevices&&navigator.mediaDevices.getUserMedia&&window.MediaRecorder);
+}
+function moGhiAm(){
+return navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true}})
+.then(function(luong){
+var mr,manh=[];
+try{mr=new MediaRecorder(luong);}
+catch(e){
+luong.getTracks().forEach(function(t){t.stop();});
+throw e;
+}
+mr.ondataavailable=function(e){if(e.data&&e.data.size)manh.push(e.data);};
+mr.start();
+return {
+dangGhi:function(){return mr.state==="recording";},
+dungLai:function(){
+return new Promise(function(ok){
+mr.onstop=function(){
+luong.getTracks().forEach(function(t){t.stop();});
+ok(new Blob(manh,{type:mr.mimeType||"audio/webm"}));
+};
+try{mr.stop();}catch(e){
+luong.getTracks().forEach(function(t){t.stop();});
+ok(new Blob(manh));
+}
+});
+},
+boQua:function(){
+try{mr.stop();}catch(e){}
+luong.getTracks().forEach(function(t){t.stop();});
+}
+};
+});
+}
+function giaiMaTieng(blob){
+var AC=window.AudioContext||window.webkitAudioContext;
+if(!AC)return Promise.reject(new Error("khong co AudioContext"));
+return blob.arrayBuffer().then(function(buf){
+var ac=new AC();
+return ac.decodeAudioData(buf).then(function(ab){
+var sr=16000;
+var OAC=window.OfflineAudioContext||window.webkitOfflineAudioContext;
+try{ac.close();}catch(e){}
+if(!OAC)return {pcm:ab.getChannelData(0),sr:ab.sampleRate};
+var off=new OAC(1,Math.ceil(ab.duration*sr),sr);
+var src=off.createBufferSource();src.buffer=ab;src.connect(off.destination);src.start();
+return off.startRendering().then(function(ra){return {pcm:ra.getChannelData(0),sr:sr};});
+});
+});
+}
+function khungTieng(pcm,sr){
+var buoc=Math.round(sr*0.02),ra=[],i,j;
+for(i=0;i+buoc<=pcm.length;i+=buoc){
+var tong=0,doi=0,cao=0,truoc=pcm[i];
+for(j=i;j<i+buoc;j++){
+var x=pcm[j];
+tong+=x*x;
+if((x>=0)!==(truoc>=0))doi++;
+var d=x-truoc;cao+=d*d;
+truoc=x;
+}
+ra.push({t:i/sr, rms:Math.sqrt(tong/buoc), zcr:doi/buoc, cao:Math.sqrt(cao/buoc)});
+}
+return ra;
+}
+function nguongTieng(kh){
+var v=kh.map(function(k){return k.rms;}).sort(function(a,b){return a-b;});
+if(!v.length)return 0;
+var nen=v[Math.floor(v.length*0.2)], dinh=v[v.length-1];
+return Math.max(nen*3, dinh*0.12);
+}
+function doanTieng(kh,nguong){
+var ra=[],dang=null,i;
+for(i=0;i<kh.length;i++){
+if(kh[i].rms>=nguong){
+if(!dang){dang={i0:i,i1:i};ra.push(dang);}
+else dang.i1=i;
+}else if(dang&&(i-dang.i1)*0.02>0.12)dang=null;
+}
+return ra.filter(function(d){return (d.i1-d.i0+1)*0.02>=0.06;});
+}
+function caoDo(pcm,sr,i0,i1){
+var n=i1-i0;
+if(n<sr*0.02)return 0;
+var minT=Math.floor(sr/350), maxT=Math.floor(sr/70), tot=0, best=0, t;
+for(t=minT;t<=maxT&&t<n;t++){
+var s=0,k;
+for(k=0;k+t<n;k++)s+=pcm[i0+k]*pcm[i0+k+t];
+if(s>best){best=s;tot=t;}
+}
+return tot?sr/tot:0;
+}
+function doGiong(pcm,sr){
+var kh=khungTieng(pcm,sr);
+var ng=nguongTieng(kh);
+var ds=doanTieng(kh,ng);
+if(!ds.length)return {co:false};
+var dau=ds[0].i0, cuoi=ds[ds.length-1].i1;
+var coTieng=kh.slice(dau,cuoi+1);
+var rmsMax=0;
+coTieng.forEach(function(k){if(k.rms>rmsMax)rmsMax=k.rms;});
+var dinh=[],i;
+for(i=1;i<coTieng.length-1;i++){
+var k=coTieng[i];
+if(k.rms<rmsMax*0.35)continue;
+if(k.rms<coTieng[i-1].rms||k.rms<coTieng[i+1].rms)continue;
+if(dinh.length&&(i-dinh[dinh.length-1].i)*0.02<0.09){
+if(k.rms>dinh[dinh.length-1].rms)dinh[dinh.length-1]={i:i,rms:k.rms,zcr:k.zcr};
+continue;
+}
+dinh.push({i:i,rms:k.rms,zcr:k.zcr});
+}
+var nDuoi=Math.min(7,coTieng.length);
+var duoi=coTieng.slice(coTieng.length-nDuoi);
+var caoDuoi=0,rmsDuoi=0,zcrDuoi=0;
+duoi.forEach(function(k){caoDuoi+=k.cao;rmsDuoi+=k.rms;zcrDuoi+=k.zcr;});
+caoDuoi/=duoi.length;rmsDuoi/=duoi.length;zcrDuoi/=duoi.length;
+var caoGiua=0,demG=0;
+coTieng.slice(0,Math.max(1,coTieng.length-nDuoi)).forEach(function(k){caoGiua+=k.cao;demG++;});
+caoGiua=demG?caoGiua/demG:0;
+var f0Dau=caoDo(pcm,sr,dau*Math.round(sr*0.02),Math.min(pcm.length,(dau+8)*Math.round(sr*0.02)));
+var f0Cuoi=caoDo(pcm,sr,Math.max(0,(cuoi-8))*Math.round(sr*0.02),cuoi*Math.round(sr*0.02));
+return {
+co:true,
+giay:(cuoi-dau+1)*0.02,
+soDinh:dinh.length,
+dinh:dinh,
+rmsMax:rmsMax,
+tiDuoi:caoGiua>0?caoDuoi/caoGiua:0,
+zcrDuoi:zcrDuoi,
+rmsDuoiTiLe:rmsMax>0?rmsDuoi/rmsMax:0,
+f0Dau:f0Dau, f0Cuoi:f0Cuoi
+};
+}
+function soiPhatAm(tu,ipa,d){
+var ra=[];
+if(!d||!d.co)return ra;
+var van=vanIPA(ipa), nhan=vanNhanIPA(ipa), cuoi=amCuoiIPA(ipa);
+if(van.length>=2&&d.soDinh>0&&Math.abs(d.soDinh-van.length)>=2){
+ra.push({kieu:"van",
+loi:"Từ này có "+van.length+" vần, nhưng máy nghe ra "+d.soDinh+" chỗ nhấn giọng.",
+meo:d.soDinh<van.length?"Bạn đang nuốt bớt vần. Đọc tách từng vần một lượt cho quen rồi hẵng nối lại."
+:"Bạn đang tách thừa vần. Đọc liền hơn, đừng ngắt giữa các vần."});
+}
+if(nhan>=0&&van.length>=2&&d.soDinh===van.length){
+var manh=0,k;
+for(k=1;k<d.dinh.length;k++)if(d.dinh[k].rms>d.dinh[manh].rms)manh=k;
+if(manh!==nhan&&d.dinh[manh].rms>d.dinh[nhan].rms*1.18){
+ra.push({kieu:"nhan",
+loi:"Bạn nhấn vào vần thứ "+(manh+1)+", nhưng trọng âm của từ này ở vần thứ "+(nhan+1)+".",
+meo:"Vần mang trọng âm phải TO hơn, DÀI hơn và CAO hơn các vần kia. Thử đọc vần "+(nhan+1)+" to gấp rưỡi, các vần còn lại thả nhẹ."});
+}
+}
+if(cuoi){
+if(cuoi.kieu==="xat"&&d.tiDuoi<0.85&&d.zcrDuoi<0.18){
+ra.push({kieu:"cuoi",
+loi:"Âm /"+cuoi.am+"/ ở cuối gần như không nghe thấy.",
+meo:"Âm này là tiếng GIÓ, phải nghe rõ hơi xì ra sau khi hết nguyên âm. Kéo dài nó ra một chút: "+tu+"-ssss."});
+}else if(cuoi.kieu==="tac"&&d.rmsDuoiTiLe>0.38&&d.tiDuoi<0.8){
+ra.push({kieu:"cuoi",
+loi:"Âm /"+cuoi.am+"/ ở cuối chưa bật ra.",
+meo:"Ngậm hơi lại rồi BẬT nhẹ ra, đừng để tiếng tắt dần. Tiếng Việt không có phụ âm cuối bật hơi nên chỗ này phải tập riêng."});
+}
+}
+var coDai=van.some(function(v){return v.dai;});
+if(coDai&&van.length>=1){
+var canToiThieu=van.length*0.16+0.08;
+if(d.giay<canToiThieu*0.78){
+var vDai=van.filter(function(v){return v.dai;}).map(function(v){return "/"+v.am+"/";}).join(", ");
+ra.push({kieu:"dai",
+loi:"Từ này có nguyên âm dài ("+vDai+") mà bạn đọc hết chỉ trong "+d.giay.toFixed(2)+" giây.",
+meo:"Nguyên âm dài phải kéo gấp đôi nguyên âm ngắn. Đây chính là chỗ phân biệt sheep với ship — đọc ngắn là thành từ khác."});
+}
+}
+return ra;
+}
 function renderDoc(){
 document.body.classList.add("vua");
 var back=el('<button class="back">← Lộ trình</button>');
@@ -13179,21 +13625,37 @@ hang.appendChild(nutQua("Xem thẻ từ này","sach",{n:"study",one:it.id,from:{
 hang.appendChild(nutQua("Sang tập viết","but",{n:"mod",mod:modViet(),tab:"hand"}));
 khung.appendChild(hang);
 var SR=window.SpeechRecognition||window.webkitSpeechRecognition,dangNghe=false,r=null;
+var ghi=null, ketQuaASR=null, daVe=false;
+function veDayDu(dd,tieng){
+if(daVe)return;
+daVe=true;
+if(!ketQuaASR)return;
+veKetQua(kq,it,ketQuaASR.tot,ketQuaASR.ds,dd,tieng);
+}
+function xongGhi(){
+if(!ghi){veDayDu(null,null);return;}
+var g=ghi;ghi=null;
+g.dungLai().then(function(blob){
+var tieng=null;
+try{tieng=URL.createObjectURL(blob);}catch(e){}
+return giaiMaTieng(blob).then(function(m){
+veDayDu(doGiong(m.pcm,m.sr),tieng);
+},function(){ veDayDu(null,tieng); });
+}).catch(function(){ veDayDu(null,null); });
+}
 mic.onclick=function(){
 if(dangNghe){try{r.stop();}catch(e){}return;}
 kq.innerHTML="";
 try{r=new SR();}catch(e){kq.appendChild(el('<div class="fb no">Không mở được micrô.</div>'));return;}
 r.lang=monNay().bcp;r.interimResults=false;r.maxAlternatives=5;
-dangNghe=true;mic.classList.add("nghe");mic.querySelector("b").textContent="Đang nghe… bấm để dừng";
+dangNghe=true;daVe=false;ketQuaASR=null;ghi=null;
+mic.classList.add("nghe");mic.querySelector("b").textContent="Đang nghe… bấm để dừng";
+if(coGhiAm())moGhiAm().then(function(g){ if(dangNghe)ghi=g; else g.boQua(); },function(){});
 r.onresult=function(e){
 var ds=[],res=e.results[0];
 for(var i=0;i<res.length;i++)ds.push(res[i].transcript);
-var tot=ds[0],d=-1;
-ds.forEach(function(x){
-var g=giongNhau(plain(x).toLowerCase(),plain(it.ru).toLowerCase());
-if(g>d){d=g;tot=x;}
-});
-veKetQua(kq,it,tot,ds);
+var tot=ds[0];
+ketQuaASR={tot:tot,ds:ds};
 };
 r.onerror=function(e){
 var m=(e&&e.error)||"";
@@ -13207,13 +13669,19 @@ m==="not-allowed"?"Bạn chưa cho phép dùng micrô. Bấm biểu tượng kho
 r.onend=function(){
 dangNghe=false;mic.classList.remove("nghe");
 mic.querySelector("b").textContent="Bấm rồi đọc";
+if(ketQuaASR)xongGhi();
+else if(ghi){var g=ghi;ghi=null;g.boQua();}
 };
 try{r.start();}catch(e){dangNghe=false;mic.classList.remove("nghe");}
 };
+donDepMan.push(function(){
+if(ghi){try{ghi.boQua();}catch(e){}ghi=null;}
+try{if(r)r.abort();}catch(e){}
+});
 }
 ve();
 }
-function veKetQua(kq,it,nghe,ds){
+function veKetQua(kq,it,nghe,ds,dd,tiengBan){
 var k=chamDoc(it.ru,nghe);
 kq.innerHTML="";
 var mau=k.diem>=85?"var(--ok)":(k.diem>=60?"var(--warn)":"var(--bad)");
@@ -13248,6 +13716,49 @@ if(k.nhan>=0)ul.appendChild(el('<li style="opacity:.75">Trọng âm ở vần <b
 kq.appendChild(ul);
 if(ds&&ds.length>1)
 kq.appendChild(el('<div class="note">Máy còn đoán: '+ds.slice(0,4).map(function(x){return "“"+esc(x)+"”";}).join(", ")+'.</div>'));
+veDoGiong(kq,it,dd,tiengBan);
+}
+function veDoGiong(kq,it,dd,tiengBan){
+if(!dd&&!tiengBan)return;
+var o=el('<div class="do-giong"><div class="nhan">Máy nghe cách bạn đọc</div></div>');
+if(dd&&dd.co){
+var loi=soiPhatAm(it.ru,it.tr,dd);
+var ds=el('<div class="do-loi"></div>');
+if(!loi.length){
+ds.appendChild(el('<div class="m khen"><div class="t">Không có chỗ nào lệch rõ.</div>'+
+'<div class="d">Độ dài, trọng âm và âm cuối đều nằm trong khoảng đúng. Nghe lại giọng mình bên dưới rồi so với giọng mẫu — tai tự nhận ra nốt phần còn lại.</div></div>'));
+}else{
+loi.forEach(function(l){
+var m=el('<div class="m"><div class="t"></div><div class="d"></div></div>');
+m.querySelector(".t").textContent=l.loi;
+m.querySelector(".d").textContent=l.meo;
+ds.appendChild(m);
+});
+}
+o.appendChild(ds);
+var van=vanIPA(it.tr);
+var so=el('<div class="do-so"></div>');
+so.appendChild(el('<span>Dài <b>'+dd.giay.toFixed(2)+'s</b></span>'));
+so.appendChild(el('<span>Chỗ nhấn giọng nghe được <b>'+dd.soDinh+'</b>'+(van.length?' · từ có <b>'+van.length+'</b> vần':'')+'</span>'));
+if(dd.f0Cuoi>60&&dd.f0Dau>60)
+so.appendChild(el('<span>Giọng '+(dd.f0Cuoi>dd.f0Dau*1.08?"đi lên":(dd.f0Cuoi<dd.f0Dau*0.92?"đi xuống":"giữ đều"))+' ở cuối</span>'));
+o.appendChild(so);
+}else if(dd){
+o.appendChild(el('<div class="note" style="margin:0">Không tách được tiếng nói ra khỏi tiếng nền, nên đợt này không đo gì cả. Thử lại ở chỗ yên hơn, hoặc đưa micrô gần hơn một chút.</div>'));
+}
+if(tiengBan){
+var hang=el('<div class="do-nghe"></div>');
+var bTa=el('<button class="btn sm">'+ic("loa",17)+'<span>Nghe lại giọng bạn</span></button>');
+var am=new Audio(tiengBan);
+bTa.onclick=function(){try{speechSynthesis.cancel();}catch(e){}am.currentTime=0;am.play();};
+var bMau=el('<button class="btn sm ghost">'+ic("loa",17)+'<span>Nghe giọng mẫu</span></button>');
+bMau.onclick=function(){try{am.pause();}catch(e){}speak(it.ru);};
+hang.appendChild(bTa);hang.appendChild(bMau);
+o.appendChild(hang);
+o.appendChild(el('<div class="note" style="margin-top:7px">Nghe hai cái liền nhau là cách sửa nhanh nhất: tai nghe ra chỗ lệch trước khi đầu hiểu vì sao lệch.</div>'));
+donDepMan.push(function(){try{am.pause();URL.revokeObjectURL(tiengBan);}catch(e){}});
+}
+kq.appendChild(o);
 }
 function renderTienDo(){
 document.body.classList.add("vua");
