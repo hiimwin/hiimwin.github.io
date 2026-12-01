@@ -2,7 +2,7 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://apis.google.com 'sha256-ahWu56gxNiBDTRXw1Tg4WnyBQTzWZNYRkiNQ/b7+zXA=' 'sha256-vgZbjmW3wQDp2XStwOzPZR48CxDchbX3l5MOje7bikU=' 'sha256-rnUL0+ZHAk9NApoLk0SWzG9bRTaUGPYhVlJUOG9tKUM=' 'sha256-BqnkQFweGU4VXVY8mBk/y7KB37oy5VFMcLXv3eRNUBw=' 'sha256-0DwxjqKHu+giatjcSBgh6I+o/H6UXGTfCpQ5+pu3fv4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.googleusercontent.com; font-src 'self' data:; connect-src 'self' https://*.googleapis.com https://www.gstatic.com; worker-src 'self'; manifest-src 'self'; media-src 'self' data: blob:; frame-src 'self' https://winspeak.web.app https://accounts.google.com https://apis.google.com; base-uri 'none'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://apis.google.com 'sha256-ahWu56gxNiBDTRXw1Tg4WnyBQTzWZNYRkiNQ/b7+zXA=' 'sha256-vgZbjmW3wQDp2XStwOzPZR48CxDchbX3l5MOje7bikU=' 'sha256-puXzaVthga+clNN0ZKMy+jIkiMhacWojSZH5cB5KLyw=' 'sha256-BqnkQFweGU4VXVY8mBk/y7KB37oy5VFMcLXv3eRNUBw=' 'sha256-0DwxjqKHu+giatjcSBgh6I+o/H6UXGTfCpQ5+pu3fv4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.googleusercontent.com; font-src 'self' data:; connect-src 'self' https://*.googleapis.com https://www.gstatic.com; worker-src 'self'; manifest-src 'self'; media-src 'self' data: blob:; frame-src 'self' https://winspeak.web.app https://accounts.google.com https://apis.google.com; base-uri 'none'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#3D5CE0">
 <meta name="referrer" content="no-referrer">
@@ -1746,7 +1746,7 @@ transition:background .15s,color .15s}
 .navdoc button .ic-svg{flex:none}
 .navdoc button span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .navdoc button:hover{background:var(--surface-2);color:var(--ink)}
-.navdoc button[aria-current="true"]{background:var(--accent-soft);color:var(--accent);
+.navdoc button:not(.logo)[aria-current="true"]{background:var(--accent-soft);color:var(--accent);
 font-weight:600;box-shadow:inset 3px 0 0 var(--accent)}
 .navdoc .chuoi{margin-left:auto;font-size:12px;font-weight:700;
 background:var(--sunken);border-radius:var(--r-pill);padding:1px 7px}
@@ -6665,7 +6665,7 @@ for(var k2=0;k2<t.cap.length;k2++)if(thuoc>=t.cap[k2].can)i=k2;
 return {hoc:hoc,thuoc:thuoc,tong:t.tong,capSo:i+1,cap:t.cap[i],tile:Math.max(0,Math.min(1,thuoc/t.tong))};
 }
 const LS_KEY="rus-az-v1";
-var BAN_APP="v284";
+var BAN_APP="v286";
 const INTERVALS=[0,1,2,4,8,16,32,64];
 const DAY=86400000;
 let prog={items:{},stats:{streak:0,last:"",hist:{}},settings:{unlockAll:false,translit:true,latinType:true,anh:true,soCau:12,nhe:"tu",giong:"",rate:.85,wspeed:"cham"},v:0};
