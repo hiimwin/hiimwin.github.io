@@ -2,7 +2,7 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://apis.google.com 'sha256-ahWu56gxNiBDTRXw1Tg4WnyBQTzWZNYRkiNQ/b7+zXA=' 'sha256-vgZbjmW3wQDp2XStwOzPZR48CxDchbX3l5MOje7bikU=' 'sha256-YiNb9t+iQiPpvfM9F4PSbc0SHaHmWZibKur2Bi/JHVg=' 'sha256-BqnkQFweGU4VXVY8mBk/y7KB37oy5VFMcLXv3eRNUBw=' 'sha256-0DwxjqKHu+giatjcSBgh6I+o/H6UXGTfCpQ5+pu3fv4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.googleusercontent.com; font-src 'self' data:; connect-src 'self' https://*.googleapis.com https://www.gstatic.com; worker-src 'self'; manifest-src 'self'; media-src 'self' data: blob:; frame-src 'self' https://winspeak.web.app https://accounts.google.com https://apis.google.com; base-uri 'none'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://apis.google.com 'sha256-ahWu56gxNiBDTRXw1Tg4WnyBQTzWZNYRkiNQ/b7+zXA=' 'sha256-vgZbjmW3wQDp2XStwOzPZR48CxDchbX3l5MOje7bikU=' 'sha256-rnUL0+ZHAk9NApoLk0SWzG9bRTaUGPYhVlJUOG9tKUM=' 'sha256-BqnkQFweGU4VXVY8mBk/y7KB37oy5VFMcLXv3eRNUBw=' 'sha256-0DwxjqKHu+giatjcSBgh6I+o/H6UXGTfCpQ5+pu3fv4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.googleusercontent.com; font-src 'self' data:; connect-src 'self' https://*.googleapis.com https://www.gstatic.com; worker-src 'self'; manifest-src 'self'; media-src 'self' data: blob:; frame-src 'self' https://winspeak.web.app https://accounts.google.com https://apis.google.com; base-uri 'none'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#3D5CE0">
 <meta name="referrer" content="no-referrer">
@@ -443,7 +443,8 @@ font-weight:600}
 .gr-than{min-width:0}
 body:not(.cover-on) .sec-head{scroll-margin-top:32px}
 }
-.gr-ds{display:grid;gap:10px}
+.gr-ds{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
+.gr-card{min-width:0;max-width:100%}
 .gr-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);
 box-shadow:var(--sh);padding:18px 20px}
 .gr-card .t{font-family:var(--f-head);font-size:17px;font-weight:700;letter-spacing:-.01em;
@@ -478,10 +479,63 @@ font-size:14px;line-height:1.6;color:var(--ink)}
 .gr-vd .l{flex:1 1 auto;min-width:0}
 .gr-vd .ru{font-family:var(--f-cyr);font-size:17.5px;line-height:1.35}
 .gr-vd .vi{color:var(--muted);font-size:14px;margin-top:1px}
+.lt-dau{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:14px}
+.lt-thanh{flex:1 1 200px;min-width:0;height:9px;border-radius:999px;background:var(--surface-2);
+overflow:hidden;border:1px solid var(--line)}
+.lt-thanh i{display:block;height:100%;background:var(--deep);border-radius:999px;transition:width .3s}
+.lt-ds{display:grid;gap:10px}
+.lt-ngay{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.lt-ngay.nay{border-color:var(--deep);box-shadow:0 0 0 1px var(--deep)}
+.lt-ngay.xong{opacity:.62}
+.lt-dinh{display:flex;align-items:center;gap:11px;padding:13px 15px;width:100%;background:none;
+border:0;text-align:left;cursor:pointer;color:var(--ink);font:inherit}
+.lt-so{flex:none;width:34px;height:34px;border-radius:999px;display:grid;place-items:center;
+background:var(--surface-2);border:1px solid var(--line);font-family:var(--f-head);
+font-weight:700;font-size:14px}
+.lt-ngay.xong .lt-so{background:var(--ok-bg);color:var(--ok);border-color:transparent}
+.lt-ngay.nay .lt-so{background:var(--deep);color:var(--deep-on);border-color:transparent}
+.lt-dinh .l{flex:1;min-width:0}
+.lt-dinh .n{display:block;font-family:var(--f-head);font-size:15.5px;font-weight:700;
+letter-spacing:-.01em;line-height:1.3}
+.lt-dinh .m{display:block;font-size:13px;color:var(--muted);margin-top:3px}
+.lt-than{padding:0 15px 14px;display:grid;gap:8px}
+.lt-viec{display:flex;align-items:center;gap:11px;width:100%;padding:11px 12px;
+border-radius:var(--r-sm);background:var(--surface-2);border:1px solid var(--line-soft);
+text-align:left;color:var(--ink);font:inherit;cursor:pointer;transition:background .15s}
+.lt-viec:hover:not(:disabled){background:var(--surface)}
+.lt-viec:disabled{cursor:default;opacity:.6}
+.lt-viec>.ic-svg{flex:none;color:var(--muted)}
+.lt-viec .l{flex:1;min-width:0}
+.lt-viec .n{display:block;font-size:14.5px;font-weight:600;line-height:1.35}
+.lt-viec .m{display:block;font-size:12.5px;color:var(--muted);margin-top:2px}
+.lt-viec .mui{flex:none;color:var(--muted);opacity:.7}
+.gr-bang{margin-top:12px}
+.gr-bang .nhan{font-size:10.5px;font-weight:700;letter-spacing:.11em;text-transform:uppercase;
+color:var(--muted);margin-bottom:6px}
+.gr-bang .khung{max-width:100%;overflow-x:auto;overflow-y:auto;border:1px solid var(--line);
+border-radius:var(--r-sm);background:var(--surface-2);-webkit-overflow-scrolling:touch}
+.gr-bang.gon .khung{max-height:340px}
+.gr-bang table{border-collapse:collapse;width:max-content;min-width:100%;font-size:14px}
+.gr-bang th,.gr-bang td{text-align:left;padding:7px 11px;border-bottom:1px solid var(--line-soft);
+white-space:nowrap}
+.gr-bang td.ng{white-space:normal;max-width:min(260px,60vw);color:var(--muted);font-size:13.5px}
+.gr-bang th{position:sticky;top:0;z-index:1;background:var(--surface);
+font-family:var(--f-head);font-size:11.5px;font-weight:700;letter-spacing:.06em;
+text-transform:uppercase;color:var(--muted)}
+.gr-bang tr:last-child td{border-bottom:0}
+.gr-bang td.v{font-family:var(--f-cyr);font-size:16px}
+.gr-bang td.v b{color:var(--deep);font-weight:700}
+.gr-bang td.sp{width:38px;padding:3px 6px}
+.gr-bang .spk{width:30px;height:30px;display:grid;place-items:center;border-radius:999px;
+border:1px solid var(--line);background:var(--surface);cursor:pointer;color:var(--ink)}
+.gr-bang .spk .ic-svg{width:15px;height:15px}
+.gr-bang .dem{margin-top:6px;font-size:12.5px;color:var(--muted)}
+.gr-bang .dem b{color:var(--ink);font-weight:600}
 .gr-vd .spk{width:34px;height:34px}
 .gr-vd .spk .ic-svg{width:17px;height:17px}
 @media(min-width:900px){
 .gr-ds{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+.gr-card.rong{grid-column:1/-1}
 .gr-toc button{font-size:14.5px}
 }
 .li{display:flex;gap:12px;align-items:center;padding:12px 15px}
@@ -2339,6 +2393,124 @@ d:"ты dùng với bạn bè, người thân, trẻ con. вы dùng với ngư�
 vd:[["Как ты?","Bạn khoẻ không? — thân mật"],["Как вы пожива́ете?","Anh/chị khoẻ không? — lịch sự"]]}
 ]},
 {id: "g5", ten: "Bảng đuôi — chỗ để tra lúc đang viết", mo: "Phần trên đã nói sáu cách dùng để làm gì. Phần này là bảng đuôi cụ thể, mở ra tra lúc cần chứ không cần học thuộc ngay.", muc: [{loi: 1, t: "Sáu cách của danh từ số ít", d: "Ba giống, ba cột. Lấy стол (đực), кни́га (cái), окно́ (trung) làm mẫu — đổi phần gốc, giữ nguyên đuôi là chia được hầu hết danh từ thường.", ct: ["1 ai/cái gì  — стол │ кни́га │ окно́", "2 của ai     — стол**а́** │ кни́г**и** │ окн**а́**", "3 cho ai     — стол**у́** │ кни́г**е** │ окн**у́**", "4 tác động   — стол │ кни́г**у** │ окно́", "5 bằng cái gì — стол**о́м** │ кни́г**ой** │ окн**о́м**", "6 ở đâu      — (о) стол**е́** │ кни́г**е** │ окн**е́**"], bay: "Giống đực chỉ NGƯỜI và CON VẬT thì cách 4 lấy đuôi của cách 2, không giữ nguyên: Я ви́жу **студе́нта**. Đồ vật mới giữ nguyên.", vd: [["Я ви́жу стол.", "Tôi thấy cái bàn. (đồ vật — cách 4 giữ nguyên)"], ["Я ви́жу студе́нта.", "Tôi thấy một sinh viên. (người — mượn đuôi cách 2)"], ["Я чита́ю кни́гу.", "Tôi đọc sách."]]}, {loi: 2, t: "Số nhiều — ba đuôi dùng chung cho mọi giống", d: "Đây là tin vui: từ cách 3 trở đi, số nhiều của cả ba giống dùng chung một bộ đuôi. Thuộc ba đuôi này là xong một phần ba bảng.", ct: ["3 cho ai      — **-ам / -ям**", "5 bằng cái gì — **-ами / -ями**", "6 ở đâu       — **-ах / -ях**", "1 số nhiều    — -ы / -и (đực, cái) · -а / -я (trung)"], bay: "Cách 2 số nhiều là chỗ lộn xộn nhất: giống đực thêm **-ов**, còn giống cái thường RỤNG hẳn đuôi (кни́га → книг). Phần này phải nhớ theo từ.", vd: [["Я говорю́ с друзья́ми.", "Tôi nói chuyện với bạn bè. (cách 5 số nhiều)"], ["Кни́ги лежа́т на стола́х.", "Sách nằm trên các bàn. (cách 6 số nhiều)"], ["мно́го книг", "nhiều sách (cách 2 số nhiều, rụng đuôi)"]]}, {loi: 1, t: "Hai loại chia động từ ở hiện tại", d: "Gần như mọi động từ tiếng Nga rơi vào một trong hai loại này. Nhìn nguyên thể: -ать/-ять thường là loại 1, -ить thường là loại 2.", ct: ["Loại 1 — чита́ть: -ю, -ешь, -ет, -ем, -ете, **-ют**", "чита́ю · чита́ешь · чита́ет · чита́ем · чита́ете · чита́ют", "Loại 2 — говори́ть: -ю, -ишь, -ит, -им, -ите, **-ят**", "говорю́ · говори́шь · говори́т · говори́м · говори́те · говоря́т"], bay: "Khác nhau nằm ở nguyên âm giữa: loại 1 là **е**, loại 2 là **и**. Nghe thì nhỏ nhưng chia sai là người Nga nhận ra ngay.", vd: [["Я чита́ю кни́гу.", "Tôi đọc sách."], ["Ты говори́шь по-ру́сски?", "Bạn nói được tiếng Nga không?"], ["Они́ рабо́тают здесь.", "Họ làm việc ở đây."]]}, {loi: 2, t: "Tính từ đổi theo giống và theo cách", d: "Tính từ phải hợp với danh từ nó bổ nghĩa cả về giống, số lẫn cách. Dạng gốc trong từ điển là giống đực cách 1.", ct: ["Đực: **-ый / -ий / -ой** — но́вый дом", "Cái: **-ая / -яя** — но́вая кни́га", "Trung: **-ое / -ее** — но́вое окно́", "Số nhiều mọi giống: **-ые / -ие** — но́вые дома́"], bay: "Tính từ đi theo danh từ sang cả cách khác: в но́в**ом** до́ме (cách 6). Giữ nguyên dạng cách 1 là lỗi dễ thấy nhất.", vd: [["но́вый дом", "ngôi nhà mới"], ["в но́вом до́ме", "trong ngôi nhà mới (cách 6)"], ["краси́вая де́вушка", "cô gái xinh"]]}]},
+{id:"gbang",ten:"Bảng tra — mở ra là tra, không cần học thuộc",
+mo:"Sáu cách, hai loại chia động từ, bảng đại từ và bảng tính từ — tất cả viết thành lưới để tra ngang. Đây là mấy trang mà người học tiếng Nga nào cũng phải mở lại hàng trăm lần; không cần thuộc, chỉ cần biết nó nằm ở đâu.",
+muc:[
+{loi:1,t:"Sáu cách của danh từ — SỐ ÍT",
+d:"Ba giống, ba cột, lấy стол (đực, đồ vật), кни́га (cái), окно́ (trung) làm mẫu. Đổi phần gốc, giữ nguyên đuôi là chia được hầu hết danh từ thường.",
+bang:{dau:["Cách","Dùng khi","Đực — стол","Cái — кни́га","Trung — окно́"],hang:[
+["1 И","ai / cái gì làm chủ ngữ","стол","кни́га","окно́"],
+["2 Р","của ai, không có gì, sau số 2–4","стол**а́**","кни́г**и**","окн**а́**"],
+["3 Д","cho ai, ai thấy thế nào","стол**у́**","кни́г**е**","окн**у́**"],
+["4 В","chịu tác động","стол","кни́г**у**","окно́"],
+["5 Т","bằng cái gì, cùng với ai","стол**о́м**","кни́г**ой**","окн**о́м**"],
+["6 П","ở đâu, nói về cái gì","о стол**е́**","о кни́г**е**","об окн**е́**"]]},
+bay:"Giống đực chỉ NGƯỜI và CON VẬT thì cách 4 mượn đuôi của cách 2: *Я ви́жу **студе́нта***. Đồ vật mới giữ nguyên. Tiếng Nga phân biệt sống và không sống ngay trong bảng đuôi.",
+vd:[["Я ви́жу стол.","Tôi thấy cái bàn."],
+["Я ви́жу студе́нта.","Tôi thấy một sinh viên."],
+["Я чита́ю кни́гу.","Tôi đọc sách."]]},
+{loi:1,t:"Sáu cách của danh từ — SỐ NHIỀU",
+d:"Tin vui của cả bảng: từ cách 3 trở đi, số nhiều của cả ba giống dùng chung một bộ đuôi. Thuộc ba dòng cuối là xong một phần lớn.",
+bang:{dau:["Cách","Đực — столы́","Cái — кни́ги","Trung — о́кна","Đuôi chung"],hang:[
+["1 И","стол**ы́**","кни́г**и**","о́кн**а**","-ы / -и · -а / -я"],
+["2 Р","стол**о́в**","книг","о́кон","-ов / -ей · hoặc RỤNG hẳn"],
+["3 Д","стол**а́м**","кни́г**ам**","о́кн**ам**","**-ам / -ям**"],
+["4 В","стол**ы́**","кни́г**и**","о́кн**а**","= cách 1 (vật) / = cách 2 (người)"],
+["5 Т","стол**а́ми**","кни́г**ами**","о́кн**ами**","**-ами / -ями**"],
+["6 П","о стол**а́х**","о кни́г**ах**","об о́кн**ах**","**-ах / -ях**"]]},
+bay:"Cách 2 số nhiều là chỗ lộn xộn nhất bảng: giống đực thêm **-ов**, giống cái và giống trung thường RỤNG hẳn đuôi (кни́га → книг, окно́ → о́кон). Phần này phải nhớ theo từng từ, không có luật gọn.",
+vd:[["Я говорю́ с друзья́ми.","Tôi nói chuyện với bạn bè."],
+["Кни́ги лежа́т на стола́х.","Sách nằm trên các bàn."],
+["мно́го книг","nhiều sách"]]},
+{loi:1,t:"Đại từ nhân xưng qua sáu cách",
+d:"Bảng ngắn nhưng dùng nhiều nhất trong cả tiếng Nga: câu nào cũng có một đại từ. Dạng trong ngoặc là dạng dùng SAU giới từ.",
+bang:{dau:["Cách","я","ты","он / оно́","она́","мы","вы","они́"],hang:[
+["1 И","я","ты","он","она́","мы","вы","они́"],
+["2 Р","меня́","тебя́","его́ (него́)","её (неё)","нас","вас","их (них)"],
+["3 Д","мне","тебе́","ему́ (нему́)","ей (ней)","нам","вам","им (ним)"],
+["4 В","меня́","тебя́","его́ (него́)","её (неё)","нас","вас","их (них)"],
+["5 Т","мной","тобо́й","им (ним)","ей (ней)","на́ми","ва́ми","и́ми (ни́ми)"],
+["6 П","обо мне́","о тебе́","о нём","о ней","о нас","о вас","о них"]]},
+bay:"Sau giới từ, ba đại từ ngôi thứ ba thêm chữ **н-** ở đầu: *у **него́***, *с **ней***, *о **них***. Nói *у его́* là sai, dù chữ его́ đúng cách.",
+vd:[["У меня́ есть вопро́с.","Tôi có một câu hỏi."],
+["Я ему́ позвони́л.","Tôi đã gọi cho anh ấy."],
+["Мы говори́ли о них.","Chúng tôi đã nói về họ."]]},
+{loi:1,t:"Bảng chia động từ hiện tại — hai loại và bốn chữ bất quy tắc",
+d:"Gần như mọi động từ Nga rơi vào một trong hai loại. Nhìn đuôi nguyên thể mà đoán: **-ать / -ять** thường là loại 1, **-ить** thường là loại 2.",
+bang:{dau:["Ngôi","чита́ть (loại 1)","говори́ть (loại 2)","жить","идти́","хоте́ть","мочь"],hang:[
+["я","чита́**ю**","говор**ю́**","жив**у́**","ид**у́**","хоч**у́**","мог**у́**"],
+["ты","чита́**ешь**","говор**и́шь**","жив**ёшь**","ид**ёшь**","хо́ч**ешь**","мо́ж**ешь**"],
+["он / она́","чита́**ет**","говор**и́т**","жив**ёт**","ид**ёт**","хо́ч**ет**","мо́ж**ет**"],
+["мы","чита́**ем**","говор**и́м**","жив**ём**","ид**ём**","хот**и́м**","мо́ж**ем**"],
+["вы","чита́**ете**","говор**и́те**","жив**ёте**","ид**ёте**","хот**и́те**","мо́ж**ете**"],
+["они́","чита́**ют**","говор**я́т**","жив**у́т**","ид**у́т**","хот**я́т**","мо́г**ут**"]]},
+bay:"**хоте́ть** đổi loại giữa chừng: ba ngôi đầu chia theo loại 1, ba ngôi sau chia theo loại 2. Đây là động từ bất quy tắc nổi tiếng nhất, và lại dùng hằng ngày.",
+vd:[["Я живу́ в Ханое.","Tôi sống ở Hà Nội."],
+["Что ты хо́чешь?","Bạn muốn gì?"],
+["Они́ говоря́т по-ру́сски.","Họ nói tiếng Nga."]]},
+{loi:2,t:"Tính từ но́вый qua sáu cách",
+d:"Tính từ phải hợp cả giống, cả số, cả cách với danh từ nó bổ nghĩa. Một bảng này dùng chung được cho hầu hết tính từ đuôi -ый / -ий.",
+bang:{dau:["Cách","Đực","Cái","Trung","Số nhiều"],hang:[
+["1 И","но́в**ый**","но́в**ая**","но́в**ое**","но́в**ые**"],
+["2 Р","но́в**ого**","но́в**ой**","но́в**ого**","но́в**ых**"],
+["3 Д","но́в**ому**","но́в**ой**","но́в**ому**","но́в**ым**"],
+["4 В","= 1 hoặc = 2","но́в**ую**","но́в**ое**","= 1 hoặc = 2"],
+["5 Т","но́в**ым**","но́в**ой**","но́в**ым**","но́в**ыми**"],
+["6 П","о но́в**ом**","о но́в**ой**","о но́в**ом**","о но́в**ых**"]]},
+bay:"Giống cái gọn nhất bảng: bốn cách 2, 3, 5, 6 dùng chung một đuôi **-ой**. Nhớ điều này là bớt được một phần tư bảng.",
+vd:[["Э́то но́вая кни́га.","Đây là quyển sách mới."],
+["Я чита́ю но́вую кни́гу.","Tôi đọc quyển sách mới."],
+["в но́вом до́ме","trong ngôi nhà mới"]]},
+{loi:1,t:"Giới từ nào kéo theo cách nào",
+d:"Giới từ không tự do: mỗi chữ bắt danh từ đứng sau nó phải ở một cách nhất định. Thuộc bảng này là bỏ được một nửa số lỗi chia sai.",
+bang:{dau:["Cách","Giới từ","Nghĩa gốc"],hang:[
+["2 Р","без, для, до, из, от, по́сле, с, у, о́коло, кро́ме","không có, cho, tới, từ trong ra, từ ai, sau, từ trên xuống, ở chỗ, gần, ngoài"],
+["3 Д","к, по","tới chỗ ai, dọc theo / theo"],
+["4 В","в, на (đi ĐÂU), че́рез, про, за (đổi lấy)","vào, lên, qua / sau, về, lấy"],
+["5 Т","с, над, под, пе́ред, ме́жду, за (phía sau)","cùng với, trên, dưới, trước mặt, giữa, sau"],
+["6 П","в, на (Ở ĐÂU), о / об, при","trong, trên, về, khi có"]]},
+bay:"**в** và **на** đi với HAI cách khác nhau tuỳ câu hỏi: *đi đâu* thì cách 4 (в шко́л**у**), *ở đâu* thì cách 6 (в шко́л**е**). Cùng một giới từ, hai đuôi khác hẳn. **с** cũng vậy: cách 2 là “từ trên xuống”, cách 5 là “cùng với”.",
+vd:[["Я иду́ в шко́лу.","Tôi đi tới trường. (cách 4)"],
+["Я в шко́ле.","Tôi ở trường. (cách 6)"],
+["Я иду́ с дру́гом.","Tôi đi cùng bạn. (cách 5)"]]},
+{loi:2,t:"Động từ chuyển động — thêm tiền tố là đổi hẳn nghĩa",
+d:"Tiếng Nga không nói “đi vào”, “đi ra” bằng hai chữ rời. Nó gắn một tiền tố vào trước động từ. Thuộc mười tiền tố này là đọc hiểu được mọi chữ mọc ra từ идти́ và е́хать.",
+bang:{dau:["Tiền tố","Đi bộ","Đi xe","Nghĩa"],doc:1,soDoc:2,hang:[
+["при-","прийти́","прие́хать","tới nơi, đến"],
+["у-","уйти́","уе́хать","rời đi hẳn"],
+["вы-","вы́йти","вы́ехать","ra khỏi"],
+["в- / во-","войти́","въе́хать","vào trong"],
+["под-","подойти́","подъе́хать","lại gần"],
+["от-","отойти́","отъе́хать","lùi ra, rời khỏi một chút"],
+["пере-","перейти́","перее́хать","băng qua · chuyển nhà"],
+["до-","дойти́","дое́хать","tới tận nơi"],
+["про-","пройти́","прое́хать","đi qua, đi lướt qua"],
+["за-","зайти́","зае́хать","ghé qua một lát"]]},
+bay:"Tiếng Nga còn tách **đi một chiều** (идти́, е́хать — đang trên đường tới một nơi) khỏi **đi lại nhiều chiều** (ходи́ть, е́здить — hay đi, đi rồi về). Nói *Я хожу́ в шко́лу* là “tôi đi học hằng ngày”, còn *Я иду́ в шко́лу* là “tôi đang trên đường tới trường”.",
+vd:[["Он пришёл домо́й.","Anh ấy đã về tới nhà."],
+["Зайди́ ко мне ве́чером.","Tối ghé chỗ tôi nhé."],
+["Мы перее́хали в Москву́.","Chúng tôi đã chuyển tới Moskva."]]},
+{loi:2,t:"Số đếm và số thứ tự",
+d:"Số đếm trả lời “bao nhiêu”, số thứ tự trả lời “thứ mấy” và chia như tính từ. Ngày tháng, tầng nhà, lớp học đều dùng số thứ tự.",
+bang:{dau:["Số","Số đếm","Số thứ tự"],doc:1,soDoc:2,hang:[
+["1","оди́н / одна́ / одно́","пе́рвый"],
+["2","два / две","второ́й"],
+["3","три","тре́тий"],
+["4","четы́ре","четвёртый"],
+["5","пять","пя́тый"],
+["6","шесть","шесто́й"],
+["7","семь","седьмо́й"],
+["8","во́семь","восьмо́й"],
+["9","де́вять","девя́тый"],
+["10","де́сять","деся́тый"],
+["11","оди́ннадцать","оди́ннадцатый"],
+["20","два́дцать","двадца́тый"],
+["100","сто","со́тый"]]},
+bay:"Số **2** có hai hình theo giống của vật đếm: **два** стола́ (đực, trung) nhưng **две** кни́ги (cái). Và sau 2, 3, 4 thì danh từ đứng ở cách 2 SỐ ÍT, còn từ 5 trở lên là cách 2 SỐ NHIỀU — đây là luật làm người học sợ nhất, nhưng chỉ có đúng một luật ấy.",
+vd:[["два стола́","hai cái bàn"],
+["две кни́ги","hai quyển sách"],
+["пять книг","năm quyển sách"]]}
+]},
 {id: "g6", ten: "Nối câu dài", mo: "Biết chia từ rồi thì bước tiếp theo là ghép hai ý lại. Phần này đủ để viết đoạn văn chứ không chỉ nói câu rời.", muc: [{loi: 1, t: "кото́рый — “người mà, cái mà”", d: "Đây là mệnh đề quan hệ của tiếng Nga. Nó đổi hình theo hai thứ KHÁC NHAU, và đó là chỗ phải cẩn thận.", ct: ["Giống và số — theo **danh từ đứng trước** nó", "Cách — theo **vai của nó trong vế sau**", "Trước кото́рый luôn có **dấu phẩy**"], bay: "Hai thứ ấy quyết định bởi hai câu khác nhau. Danh từ trước là кни́га (cái) nên dùng кото́р**ую**; còn đuôi **-ую** là vì trong vế sau nó làm tân ngữ (cách 4).", vd: [["Э́то кни́га, кото́рую я чита́ю.", "Đây là quyển sách mà tôi đang đọc."], ["Э́то друг, кото́рый живёт в Москве́.", "Đây là người bạn sống ở Moskva."], ["Э́то дом, в кото́ром я живу́.", "Đây là ngôi nhà tôi đang sống trong đó."]]}, {loi: 1, t: "что và что́бы — hai chữ nhìn giống nhau", d: "что thuật lại một sự việc có thật. что́бы nói về mục đích, về mong muốn — việc chưa chắc xảy ra.", ct: ["**что** + mệnh đề — thuật lại việc có thật", "**что́бы** + nguyên thể — khi hai vế CÙNG chủ ngữ", "**что́бы** + **động từ ở quá khứ** — khi hai vế KHÁC chủ ngữ"], bay: "Sau что́бы mà khác chủ ngữ thì động từ luôn ở dạng quá khứ, dù đang nói chuyện tương lai. Đây là chỗ người học hay chia sai thành hiện tại.", vd: [["Я зна́ю, что он до́ма.", "Tôi biết anh ấy đang ở nhà."], ["Я пришёл, что́бы помо́чь.", "Tôi đến để giúp. (cùng chủ ngữ)"], ["Я хочу́, что́бы ты пришёл.", "Tôi muốn bạn đến. (khác chủ ngữ)"]]}, {loi: 2, t: "Câu điều kiện — е́сли và е́сли бы", d: "Chỉ có hai loại, ít hơn tiếng Anh nhiều.", ct: ["Có thật: **е́сли** + hiện tại/tương lai, (то) + tương lai", "Không có thật: **е́сли бы** + **quá khứ**, + **бы** + **quá khứ**", "Chữ **бы** phải có ở CẢ HAI vế"], bay: "Dạng không có thật dùng động từ quá khứ cho cả chuyện hiện tại lẫn chuyện đã qua — tiếng Nga không tách hai loại như tiếng Anh.", vd: [["Е́сли бу́дет вре́мя, я приду́.", "Nếu có thời gian tôi sẽ đến."], ["Е́сли бы я знал, я бы сказа́л.", "Nếu tôi biết thì tôi đã nói."]]}, {loi: 2, t: "Mấy chữ nối hay dùng — và một cặp dễ lẫn", d: "Nhóm này học một lượt là viết được đoạn văn mạch lạc.", ct: ["**потому́ что** = vì  │ **поэ́тому** = cho nên", "**когда́** = khi  │ **пока́** = trong lúc, cho đến khi", "**хотя́** = mặc dù  │ **и́ли** = hoặc", "**и** = và  │ **но** = nhưng  │ **а** = còn, trong khi đó"], bay: "**но** dùng khi hai vế chọi nhau; **а** chỉ dùng khi hai vế đối chiếu, không chọi. Я живу́ в Ханое, **а** он в Хюэ — ở đây không có ý nghịch nào cả.", vd: [["Я не пришёл, потому́ что был за́нят.", "Tôi không đến vì bận."], ["Я живу́ в Хано́е, а он в Хюэ́.", "Tôi sống ở Hà Nội, còn anh ấy ở Huế."], ["Он уста́л, но продолжа́л рабо́тать.", "Anh ấy mệt nhưng vẫn làm tiếp."]]}]},
 {id: "g7", ten: "Những khuôn còn lại", mo: "Mấy nhóm nhỏ nhưng dùng hằng ngày, không có thì nói chuyện bị cụt.", muc: [{loi: 1, t: "Cần, có thể, không được", d: "Nhóm này không có chủ ngữ theo lối thường: người được nói đến đứng ở cách 3.", ct: ["**Мне ну́жно / на́до** + nguyên thể — tôi cần phải", "**Мне мо́жно** + nguyên thể — tôi được phép", "**Нельзя́** + nguyên thể — không được phép", "Quá khứ thêm **бы́ло**, tương lai thêm **бу́дет**"], bay: "Người chủ thể dùng cách 3 (**мне, тебе́, ему́**), không dùng я. Nói Я ну́жно là sai hẳn kết cấu.", vd: [["Мне ну́жно идти́.", "Tôi phải đi rồi."], ["Здесь нельзя́ кури́ть.", "Ở đây cấm hút thuốc."], ["Мне на́до бы́ло рабо́тать.", "Lúc đó tôi phải làm việc."]]}, {loi: 2, t: "So sánh", d: "Có hai lối nói, dùng lối nào cũng được, nhưng lối ngắn thông dụng hơn khi nói.", ct: ["Hơn — ngắn: tính từ + **-ее** — быстр**е́е**, краси́в**ее**", "Hơn — dài: **бо́лее** + tính từ", "So với ai: + **чем** + cách 1,  hoặc để thẳng **cách 2**", "Nhất: **са́мый** + tính từ"], bay: "Có mấy từ so sánh bất quy tắc phải thuộc: хоро́ший → **лу́чше**, плохо́й → **ху́же**, большо́й → **бо́льше**, ма́ленький → **ме́ньше**.", vd: [["Он быстре́е, чем я.", "Anh ấy nhanh hơn tôi."], ["Он быстре́е меня́.", "Anh ấy nhanh hơn tôi. (dùng cách 2, gọn hơn)"], ["Э́то са́мый краси́вый го́род.", "Đây là thành phố đẹp nhất."]]}, {loi: 2, t: "Động từ đuôi -ся", d: "Đuôi này biến động từ thành việc tự nó xảy ra, hoặc việc làm lên chính mình. Rất nhiều động từ thông dụng mang đuôi này.", ct: ["Sau **phụ âm** → **-ся**:  у́чит**ся**", "Sau **nguyên âm** → **-сь**:  учу́**сь**", "Hay gặp: учи́ться, находи́ться, нра́виться, занима́ться, познако́миться"], bay: "Động từ mang -ся KHÔNG bao giờ có tân ngữ ở cách 4. Nói Я учу́сь ру́сский язы́к là sai; phải là Я учу́ ру́сский язы́к, hoặc Я занима́юсь ру́сским языко́м.", vd: [["Я учу́сь в университе́те.", "Tôi học ở trường đại học."], ["Банк нахо́дится спра́ва.", "Ngân hàng nằm bên phải."], ["Мне нра́вится э́та пе́сня.", "Tôi thích bài hát này."]]}, {t: "Nói giờ, nói ngày", d: "Dùng giới từ в nhưng kéo theo cách khác nhau tuỳ đơn vị thời gian to hay nhỏ.", ct: ["Giờ, thứ → **в** + **cách 4**: в два часа́, в понеде́льник", "Tháng, năm → **в** + **cách 6**: в январе́, в 2024 году́", "Tuần → **на** + cách 6: на э́той неде́ле", "Ngày trong tháng → **cách 2**: пя́того ма́я"], bay: "Cùng một chữ в mà đơn vị nhỏ đi với cách 4, đơn vị lớn đi với cách 6 — không suy ra được, phải nhớ theo nhóm.", vd: [["Встре́ча в три часа́.", "Cuộc hẹn lúc ba giờ."], ["Я роди́лся в ма́е.", "Tôi sinh vào tháng Năm."], ["На э́той неде́ле я за́нят.", "Tuần này tôi bận."]]}]}
 ];
@@ -4758,6 +4930,259 @@ vd:[["cheaper than this","rẻ hơn cái này"],["the biggest city","thành ph�
 {id: "g10", ten: "Sau động từ dùng to V hay V-ing", mo: "Tiếng Anh không có quy tắc chung cho chuyện này — phải thuộc theo nhóm. Nhưng nhóm chỉ có ba, và TOEIC hỏi đi hỏi lại đúng mấy từ dưới đây.", muc: [{loi: 1, t: "Nhóm luôn đi với to V", d: "Phần lớn là động từ nói về dự định, mong muốn, quyết định — tức là việc CHƯA làm.", ct: ["**want, would like, hope, plan, decide, agree**", "**promise, refuse, offer, expect, afford, manage**", "**learn, seem, fail, pretend, intend, arrange**"], bay: "**want / ask / tell / advise / allow + người + to V**. Viết “I want that you come” là sai.", vd: [["I decided to change jobs.", "Tôi quyết định đổi việc."], ["She refused to answer.", "Cô ấy từ chối trả lời."], ["He asked me to wait.", "Anh ấy bảo tôi đợi."]]}, {loi: 1, t: "Nhóm luôn đi với V-ing", d: "Phần lớn nói về việc ĐANG hoặc ĐÃ làm, hoặc thái độ với việc đó.", ct: ["**enjoy, avoid, finish, mind, suggest, consider**", "**admit, deny, practise, imagine, risk, keep**", "**postpone, delay, quit, give up, can't help**"], bay: "Sau **mọi giới từ** đều là V-ing. Mà **to** trong *look forward to* và *be used to* là GIỚI TỪ, nên phải là **looking forward to meeting you**, không phải to meet.", vd: [["I enjoy reading books.", "Tôi thích đọc sách."], ["He suggested going by train.", "Anh ấy đề nghị đi tàu."], ["I look forward to hearing from you.", "Tôi mong sớm nhận hồi âm. (câu kết email chuẩn)"]]}, {loi: 2, t: "Nhóm đi được cả hai nhưng KHÁC NGHĨA", d: "Đây không phải chuyện tuỳ chọn — chọn sai là nói ra ý khác hẳn.", ct: ["**stop to V** = dừng lại ĐỂ làm │ **stop V-ing** = thôi hẳn", "**remember to V** = nhớ mà làm │ **remember V-ing** = nhớ là đã làm", "**forget to V** = quên chưa làm │ **forget V-ing** = quên là đã làm", "**try to V** = cố làm │ **try V-ing** = thử cách đó xem", "**regret to say** = tiếc phải báo │ **regret doing** = tiếc đã làm"], bay: "Mẹo nhớ: **to V** hướng về việc CHƯA làm, **V-ing** hướng về việc ĐÃ làm.", vd: [["He stopped smoking.", "Anh ấy bỏ thuốc."], ["He stopped to smoke.", "Anh ấy dừng lại để hút một điếu."], ["Remember to lock the door.", "Nhớ khoá cửa nhé."], ["I remember locking the door.", "Tôi nhớ là đã khoá cửa rồi."]]}, {loi: 2, t: "Động từ khuyết thiếu — và cặp bẫy kinh điển", d: "Nhóm này không bao giờ thêm -s, không bao giờ đi với to, và theo sau luôn là động từ nguyên thể trần.", ct: ["**must** = tự mình thấy phải │ **have to** = bên ngoài bắt", "**mustn't** = CẤM │ **don't have to** = KHÔNG CẦN", "**should / ought to** = nên │ **may / might** = có thể", "Đoán việc đã qua: **must have V3** (chắc đã) │ **can't have V3** (chắc không)", "**should have V3** = lẽ ra đã, nhưng thực tế không"], bay: "**mustn't** và **don't have to** nghĩa ngược hẳn nhau. Đây là câu TOEIC hỏi gần như kỳ nào cũng có.", vd: [["You mustn't park here.", "Cấm đỗ xe ở đây."], ["You don't have to come early.", "Bạn không cần đến sớm."], ["She must have forgotten.", "Chắc cô ấy quên rồi."], ["I should have called you.", "Lẽ ra tôi nên gọi cho bạn."]]}, {t: "make, let, help — không có to", d: "Ba động từ này theo sau là người rồi đến động từ TRẦN, không có chữ to.", ct: ["**make / let** + O + **V** (trần)", "**help** + O + **(to) V** — có hay không đều được", "Nhưng ở bị động: be **made to** V"], bay: "Chủ động nói *made him go*, sang bị động lại thành *was made to go* — chữ to quay về.", vd: [["She made me wait.", "Cô ấy bắt tôi đợi."], ["Let me help you.", "Để tôi giúp bạn."], ["He was made to apologise.", "Anh ta bị buộc phải xin lỗi."]]}]},
 {id: "g11", ten: "Giới từ và liên từ — mấy chữ nhỏ ăn điểm", mo: "Phần này không khó hiểu, chỉ cần thuộc. Và nó chiếm rất nhiều câu trong đề thi vì không đoán mò được.", muc: [{loi: 1, t: "in / on / at chỉ thời gian", d: "Ba chữ xếp theo độ rộng: at hẹp nhất, in rộng nhất.", ct: ["**at** + giờ, bữa ăn — at 7 o'clock, at noon, at night", "**on** + thứ, ngày tháng — on Monday, on 5 May", "**in** + tháng, năm, mùa, buổi — in July, in 2024, in the morning"], bay: "**at night** nhưng **in the morning / afternoon / evening**. Chỉ riêng chữ night là ngoại lệ.", vd: [["The meeting is at 3 p.m. on Friday.", "Cuộc họp lúc 3 giờ chiều thứ Sáu."], ["I was born in 1990.", "Tôi sinh năm 1990."], ["She works at night.", "Cô ấy làm ca đêm."]]}, {loi: 1, t: "in / on / at chỉ nơi chốn", d: "Vẫn theo độ rộng: at là một điểm, on là một mặt, in là bên trong một không gian.", ct: ["**at** + một điểm — at the door, at the bus stop, at home", "**on** + một mặt phẳng — on the table, on the wall, on the floor", "**in** + không gian kín — in the room, in Hanoi, in the box"], bay: "Phương tiện: **on** the bus / train / plane, nhưng **in** a car / taxi. Người học hay dùng in cho tất cả.", vd: [["He is waiting at the gate.", "Anh ấy đợi ở cổng."], ["The keys are on the table.", "Chìa khoá trên bàn."], ["I live in Da Nang.", "Tôi sống ở Đà Nẵng."]]}, {loi: 2, t: "Giới từ dính liền động từ — danh sách TOEIC hay hỏi", d: "Mấy cặp này phải nhớ nguyên cụm, không suy ra được từ nghĩa từng chữ.", ct: ["depend **on** │ consist **of** │ result **in** │ apply **for** (xin việc)", "responsible **for** │ comply **with** │ account **for**", "interested **in** │ familiar **with** │ capable **of**", "arrive **at** (nơi nhỏ) │ arrive **in** (thành phố, nước)"], bay: "**apply for** là xin (việc, học bổng); **apply to** là áp dụng cho, hoặc nộp đơn vào (một nơi). Hai nghĩa khác nhau.", vd: [["It depends on the weather.", "Còn tuỳ thời tiết."], ["She applied for the position.", "Cô ấy nộp đơn xin vị trí đó."], ["All staff must comply with the rules.", "Toàn thể nhân viên phải tuân thủ quy định."]]}, {loi: 1, t: "Tuy… nhưng, và vì… nên", d: "Cùng một nghĩa nhưng chia làm hai loại: loại đi với cả một mệnh đề, và loại đi với danh từ. Dùng lẫn là sai ngữ pháp ngay.", ct: ["+ **mệnh đề (S + V)**: although, though, even though, because, since, as", "+ **danh từ / V-ing**: despite, in spite of, because of, due to, owing to", "**despite** KHÔNG có chữ of đi kèm", "**in spite of** thì BẮT BUỘC có of"], bay: "Nhìn chỗ sau chỗ trống: có **S + V** thì chọn although; chỉ có **danh từ** thì chọn despite. Đây là câu TOEIC ra liên tục.", vd: [["Although it rained, we went out.", "Dù trời mưa chúng tôi vẫn đi."], ["Despite the rain, we went out.", "Dù có mưa chúng tôi vẫn đi."], ["He was late because of the traffic.", "Anh ấy muộn vì kẹt xe."], ["He was late because the traffic was bad.", "Anh ấy muộn vì đường kẹt."]]}, {loi: 2, t: "Để mà…, và …đến nỗi…", d: "Hai khuôn hay dùng trong văn viết, IELTS Writing dùng nhiều.", ct: ["Mục đích: **in order to / so as to** + V", "Mục đích có chủ ngữ mới: **so that** + S + can/will + V", "**so** + tính từ + **that** + mệnh đề", "**such** + (a/an) + tính từ + danh từ + **that** + mệnh đề"], bay: "**so** đi với tính từ đứng trần, **such** đi với cả cụm có danh từ. “so a good book” là sai, phải là **such a good book**.", vd: [["She left early in order to catch the train.", "Cô ấy đi sớm để kịp tàu."], ["Speak slowly so that everyone can understand.", "Nói chậm để mọi người hiểu được."], ["It was so hot that we stayed inside.", "Trời nóng đến mức chúng tôi ở trong nhà."], ["It was such a hot day that we stayed inside.", "Hôm đó nóng đến mức chúng tôi ở trong nhà."]]}]},
 {id: "g12", ten: "So sánh, câu hỏi đuôi, đảo ngữ", mo: "Ba nhóm khuôn nhỏ, gặp nhiều trong cả nói lẫn viết.", muc: [{loi: 1, t: "Bảng so sánh", d: "Tính từ ngắn (một vần, hoặc hai vần kết thúc bằng -y) thì thêm đuôi; tính từ dài thì mượn more và most.", ct: ["Bằng nhau: **as** + tính từ + **as**", "Không bằng: **not as/so** + tính từ + **as**", "Hơn — ngắn: tính từ + **-er** + **than**", "Hơn — dài: **more** + tính từ + **than**", "Nhất: **the** + tính từ + **-est** │ **the most** + tính từ", "Càng… càng: **The** + so sánh hơn…, **the** + so sánh hơn…"], bay: "Nhấn mạnh so sánh hơn phải dùng **much / far / a lot** chứ không dùng **very**. Nói “very better” là sai.", vd: [["She is as tall as her sister.", "Cô ấy cao bằng chị."], ["This book is more interesting than that one.", "Quyển này hay hơn quyển kia."], ["The more you practise, the better you get.", "Càng luyện càng giỏi."], ["This is much cheaper.", "Cái này rẻ hơn nhiều."]]}, {loi: 2, t: "Bất quy tắc phải thuộc", d: "Năm từ này dùng hằng ngày mà không theo quy tắc nào.", ct: ["good / well → **better** → **the best**", "bad → **worse** → **the worst**", "many / much → **more** → **the most**", "little → **less** → **the least**", "far → **farther / further** → the farthest / furthest"], bay: "**farther** cho khoảng cách thật, **further** cho mức độ trừu tượng (further information).", vd: [["Today is worse than yesterday.", "Hôm nay tệ hơn hôm qua."], ["For further information, call us.", "Cần thêm thông tin xin gọi chúng tôi."]]}, {loi: 2, t: "Câu hỏi đuôi", d: "Vế trước khẳng định thì đuôi phủ định, và ngược lại. Đuôi lặp lại trợ động từ của vế trước.", ct: ["Khẳng định, **đuôi phủ định**? — You are busy, **aren't you**?", "Phủ định, **đuôi khẳng định**? — She didn't call, **did she**?", "I am … → đuôi là **aren't I**", "Let's … → **shall we**;  Mệnh lệnh → **will you**", "There is … → **isn't there**"], bay: "Chủ ngữ ở đuôi luôn là ĐẠI TỪ, không lặp lại danh từ. “Nam is here, isn't Nam?” là sai, phải là **isn't he**.", vd: [["You can swim, can't you?", "Bạn biết bơi mà, đúng không?"], ["Let's go out, shall we?", "Ra ngoài đi, được chứ?"], ["There are two rooms, aren't there?", "Có hai phòng nhỉ?"]]}, {t: "Đảo ngữ — lối viết trang trọng", d: "Đưa chữ mang nghĩa phủ định hoặc nhấn mạnh lên đầu câu, rồi đảo trợ động từ ra trước chủ ngữ như câu hỏi.", ct: ["**Never / Rarely / Seldom / Hardly** + trợ động từ + S + V", "**Not only** + trợ + S + V, **but** S + **also** + V", "**No sooner** + had + S + V3 + **than** + S + V2", "**Only when / Only after** + mệnh đề + trợ + S + V"], bay: "Chỉ đảo ở vế có chữ phủ định đứng đầu. Vế sau chữ **but** trong Not only… vẫn giữ trật tự bình thường.", vd: [["Never have I seen such a view.", "Chưa bao giờ tôi thấy cảnh nào như thế."], ["Not only did he come, but he also helped.", "Anh ấy không những đến mà còn giúp."], ["No sooner had we arrived than it rained.", "Chúng tôi vừa đến thì trời mưa."]]}]},
+{id:"gbang",ten:"Bảng tra — mở ra là tra, không cần học thuộc",
+mo:"Bốn bảng dưới đây là thứ người học hay phải tra giữa chừng: động từ bất quy tắc, quy tắc viết đuôi, bảng đại từ, danh từ số nhiều bất thường. Bấm nút loa ở mỗi dòng để nghe cả bộ ba đọc liền nhau — tai nhớ bộ ba dễ hơn mắt nhớ bảng.",
+muc:[
+{loi:1,t:"Động từ bất quy tắc — nhóm KHÔNG ĐỔI (V1 = V2 = V3)",
+d:"Nhóm dễ nhất: ba cột giống hệt nhau. Chỉ cần nhận ra chúng là động từ bất quy tắc, để đừng thêm -ed vào.",
+bang:{dau:["V1 nguyên thể","V2 quá khứ","V3 phân từ","Nghĩa"],doc:1,soDoc:3,hang:[
+["cut","cut","cut","cắt"],
+["put","put","put","đặt, để"],
+["let","let","let","cho phép"],
+["set","set","set","đặt, cài"],
+["hit","hit","hit","đánh, đập"],
+["shut","shut","shut","đóng"],
+["cost","cost","cost","có giá là"],
+["hurt","hurt","hurt","làm đau"],
+["quit","quit","quit","nghỉ, bỏ"],
+["spread","spread","spread","lan ra, phết"],
+["split","split","split","chia tách"],
+["bet","bet","bet","cá cược"],
+["burst","burst","burst","nổ tung"],
+["read","read /riːd/","read /red/","đọc — viết giống nhau, ĐỌC khác nhau"]]},
+bay:"**read** là bẫy riêng: ba cột viết y hệt nhưng V2 và V3 đọc là /red/. Nghe người ta nói *I read it yesterday* mà tưởng hiện tại là hiểu sai cả câu.",
+vd:[["I cut my finger yesterday.","Hôm qua tôi đứt tay."],
+["She has put it on the table.","Cô ấy để nó trên bàn rồi."],
+["It cost me 200 dollars.","Nó tốn của tôi 200 đô."]]},
+{loi:1,t:"Động từ bất quy tắc — nhóm V2 = V3 (học một lần được hai cột)",
+d:"Nhóm đông nhất và đáng học nhất: nhớ được cột V2 là có luôn cột V3. Phần lớn đổi theo mấy khuôn lặp lại — nhìn kỹ sẽ thấy -ought, -aught, -ept, -old.",
+bang:{gon:1,dau:["V1 nguyên thể","V2 quá khứ","V3 phân từ","Nghĩa"],doc:1,soDoc:3,hang:[
+["buy","bought","bought","mua"],
+["bring","brought","brought","mang tới"],
+["think","thought","thought","nghĩ"],
+["fight","fought","fought","đánh nhau"],
+["catch","caught","caught","bắt, kịp"],
+["teach","taught","taught","dạy"],
+["keep","kept","kept","giữ"],
+["sleep","slept","slept","ngủ"],
+["feel","felt","felt","cảm thấy"],
+["leave","left","left","rời đi, để lại"],
+["mean","meant","meant","có nghĩa là"],
+["meet","met","met","gặp"],
+["sit","sat","sat","ngồi"],
+["stand","stood","stood","đứng"],
+["understand","understood","understood","hiểu"],
+["win","won","won","thắng"],
+["find","found","found","tìm thấy"],
+["have","had","had","có"],
+["hear","heard","heard","nghe"],
+["hold","held","held","cầm, giữ"],
+["lose","lost","lost","mất, thua"],
+["make","made","made","làm ra"],
+["pay","paid","paid","trả tiền"],
+["say","said","said","nói"],
+["sell","sold","sold","bán"],
+["tell","told","told","kể, bảo"],
+["send","sent","sent","gửi"],
+["spend","spent","spent","tiêu, dành"],
+["build","built","built","xây"],
+["lend","lent","lent","cho mượn"],
+["learn","learnt / learned","learnt / learned","học"],
+["get","got","got / gotten","lấy, trở nên"],
+["lead","led","led","dẫn dắt"],
+["feed","fed","fed","cho ăn"],
+["shoot","shot","shot","bắn"],
+["sweep","swept","swept","quét"]]},
+bay:"**get** ở Anh–Anh là got–got, ở Anh–Mỹ là got–**gotten**. Cả hai đều được chấp nhận, không phải lỗi.",
+vd:[["I bought it last week.","Tôi mua nó tuần trước."],
+["He has taught here for years.","Thầy ấy dạy ở đây nhiều năm rồi."],
+["They have already left.","Họ đi rồi."]]},
+{loi:1,t:"Động từ bất quy tắc — nhóm BA CỘT KHÁC NHAU (phải thuộc)",
+d:"Nhóm khó nhất, nhưng cũng chính là những động từ dùng nhiều nhất. Không có mẹo nào ngoài việc đọc đi đọc lại cả bộ ba liền nhau: go — went — gone.",
+bang:{gon:1,dau:["V1 nguyên thể","V2 quá khứ","V3 phân từ","Nghĩa"],doc:1,soDoc:3,hang:[
+["be","was / were","been","thì, là, ở"],
+["go","went","gone","đi"],
+["do","did","done","làm"],
+["see","saw","seen","nhìn thấy"],
+["eat","ate","eaten","ăn"],
+["drink","drank","drunk","uống"],
+["give","gave","given","cho, đưa"],
+["take","took","taken","lấy, cầm"],
+["write","wrote","written","viết"],
+["speak","spoke","spoken","nói"],
+["break","broke","broken","làm vỡ"],
+["choose","chose","chosen","chọn"],
+["drive","drove","driven","lái xe"],
+["ride","rode","ridden","cưỡi, đi xe"],
+["rise","rose","risen","dâng lên"],
+["fall","fell","fallen","rơi, ngã"],
+["forget","forgot","forgotten","quên"],
+["freeze","froze","frozen","đông lại"],
+["grow","grew","grown","lớn lên, trồng"],
+["know","knew","known","biết"],
+["throw","threw","thrown","ném"],
+["fly","flew","flown","bay"],
+["draw","drew","drawn","vẽ, kéo"],
+["show","showed","shown","chỉ, cho xem"],
+["sing","sang","sung","hát"],
+["swim","swam","swum","bơi"],
+["begin","began","begun","bắt đầu"],
+["ring","rang","rung","reo, gọi"],
+["steal","stole","stolen","ăn trộm"],
+["wear","wore","worn","mặc, đeo"],
+["wake","woke","woken","thức dậy"],
+["hide","hid","hidden","giấu"],
+["bite","bit","bitten","cắn"],
+["beat","beat","beaten","đánh bại"],
+["shake","shook","shaken","lắc, rung"],
+["lie","lay","lain","nằm"]]},
+bay:"Đừng lẫn **lie – lay – lain** (nằm, không có tân ngữ) với **lay – laid – laid** (đặt cái gì xuống, có tân ngữ). Và **lie – lied – lied** nghĩa nói dối lại là động từ CÓ quy tắc.",
+vd:[["I have never been to Japan.","Tôi chưa từng tới Nhật."],
+["She has written three books.","Cô ấy đã viết ba quyển sách."],
+["The glass was broken.","Cái cốc bị vỡ."]]},
+{loi:1,t:"Động từ CÓ quy tắc — quy tắc viết đuôi -s, -ed, -ing",
+d:"Động từ có quy tắc thì V2 = V3 = V1 + -ed. Phần hay sai không phải là nhớ, mà là viết: gấp đôi phụ âm lúc nào, đổi y thành i lúc nào.",
+bang:{dau:["Dạng gốc","+ -s (ngôi 3)","+ -ed (V2 = V3)","+ -ing","Luật"],hang:[
+["work","works","worked","working","thường — thêm thẳng"],
+["watch","watches","watched","watching","tận cùng s, x, ch, sh, o → **-es**"],
+["study","studies","studied","studying","phụ âm + y → **-ies / -ied**, còn -ing giữ y"],
+["play","plays","played","playing","nguyên âm + y → giữ nguyên y"],
+["stop","stops","stopped","stopping","1 vần, 1 nguyên âm + 1 phụ âm → **gấp đôi**"],
+["prefer","prefers","preferred","preferring","2 vần nhưng **nhấn vần cuối** → gấp đôi"],
+["visit","visits","visited","visiting","2 vần, nhấn vần ĐẦU → KHÔNG gấp đôi"],
+["live","lives","lived","living","tận cùng **e** câm → bỏ e rồi thêm -ing"],
+["lie","lies","lied","lying","-ie → **-ying**"]]},
+bay:"**prefer** gấp đôi r còn **visit** thì không, dù cả hai đều hai vần. Quyết định nằm ở chỗ **nhấn vần nào**: nhấn vần cuối mới gấp đôi.",
+vd:[["He studies every night.","Tối nào anh ấy cũng học."],
+["They stopped the car.","Họ dừng xe lại."],
+["She is living in Hue.","Cô ấy đang sống ở Huế."]]},
+{loi:1,t:"Bảng đại từ — năm cột cho một người",
+d:"Mỗi ngôi có tới năm hình. Tiếng Việt chỉ một chữ “tôi” cho cả năm, nên đây là bảng phải nhìn bằng mắt một lần cho nhớ chỗ.",
+bang:{dau:["Chủ ngữ","Tân ngữ","Sở hữu + DT","Sở hữu đứng một mình","Phản thân"],hang:[
+["I","me","my","mine","myself"],
+["you","you","your","yours","yourself / yourselves"],
+["he","him","his","his","himself"],
+["she","her","her","hers","herself"],
+["it","it","its","—","itself"],
+["we","us","our","ours","ourselves"],
+["they","them","their","theirs","themselves"]]},
+bay:"**its** (của nó) không có dấu lược, còn **it’s** là viết tắt của *it is*. Đây là lỗi chính tả phổ biến nhất, người bản xứ cũng sai.",
+vd:[["This book is mine.","Quyển sách này là của tôi."],
+["He did it himself.","Anh ấy tự làm lấy."],
+["Their house is big. It’s very big.","Nhà họ to. Nó rất to."]]},
+{loi:2,t:"Danh từ số nhiều bất quy tắc",
+d:"Phần lớn danh từ chỉ thêm -s. Dưới đây là những chữ không theo luật mà lại dùng hằng ngày.",
+bang:{dau:["Số ít","Số nhiều","Nghĩa"],doc:1,soDoc:2,hang:[
+["man","men","đàn ông"],
+["woman","women","phụ nữ"],
+["child","children","đứa trẻ"],
+["person","people","người"],
+["foot","feet","bàn chân"],
+["tooth","teeth","răng"],
+["mouse","mice","con chuột"],
+["goose","geese","con ngỗng"],
+["knife","knives","con dao"],
+["wife","wives","vợ"],
+["leaf","leaves","chiếc lá"],
+["life","lives","cuộc đời"],
+["sheep","sheep","con cừu — không đổi"],
+["fish","fish","con cá — không đổi"],
+["analysis","analyses","phân tích"],
+["crisis","crises","khủng hoảng"],
+["phenomenon","phenomena","hiện tượng"],
+["criterion","criteria","tiêu chí"]]},
+bay:"**people** đã là số nhiều rồi: nói *people **are***, không phải ~~people is~~, và không có ~~peoples~~ (trừ nghĩa “các dân tộc”).",
+vd:[["Three children are playing.","Ba đứa trẻ đang chơi."],
+["My feet hurt.","Chân tôi đau."],
+["The data show a clear trend.","Số liệu cho thấy một xu hướng rõ."]]}
+]},
+{id:"g14",ten:"Khuôn còn lại — ra đề nhiều, nói hằng ngày cũng nhiều",
+mo:"Những cấu trúc không nằm gọn trong phần thì, phần câu điều kiện hay phần bị động, nhưng thiếu chúng thì vừa nghe hụt vừa mất điểm.",
+muc:[
+{loi:1,t:"Modal + have + V3 — đoán về chuyện ĐÃ qua",
+d:"Mỗi chữ là một mức chắc chắn, nhưng đều nói về quá khứ. Đây là chỗ đề thi và phần nghe hay cài bẫy.",
+ct:["**must have** + V3    — chắc chắn là đã… (suy ra, gần như chắc)",
+"**can’t have** + V3   — không thể nào đã… (bác bỏ)",
+"**may / might have** + V3 — có lẽ đã… (không chắc)",
+"**should have** + V3  — đáng lẽ đã phải… (mà đã không)",
+"**needn’t have** + V3 — đã không cần phải… (mà vẫn làm)"],
+bay:"**should have** luôn kèm ý TIẾC: *You should have told me* = đáng lẽ bạn phải nói, mà bạn đã không nói. Không phải là lời khuyên cho tương lai.",
+vd:[["He must have missed the train.","Chắc anh ấy lỡ tàu rồi."],
+["You should have called me.","Đáng lẽ bạn phải gọi cho tôi."],
+["She can’t have known about it.","Cô ấy không thể biết chuyện đó được."]]},
+{loi:1,t:"Nhờ người khác làm — have / get something done",
+d:"Khi việc do người khác làm chứ không phải mình làm. Tiếng Việt nói “tôi cắt tóc” cho cả hai trường hợp, tiếng Anh thì tách hẳn.",
+ct:["S + **have** + **vật** + **V3**        — I had my car repaired",
+"S + **get** + **vật** + **V3**         — I got my hair cut",
+"S + **have** + **người** + **V(gốc)**  — I had him fix it",
+"S + **get** + **người** + **to V**     — I got him to fix it"],
+bay:"*I cut my hair* nghĩa là bạn TỰ cầm kéo cắt. Ra tiệm thì phải nói *I **had my hair cut***.",
+vd:[["I had my car repaired yesterday.","Hôm qua tôi mang xe đi sửa."],
+["She gets her nails done every month.","Tháng nào cô ấy cũng đi làm móng."],
+["We had the plumber fix the pipe.","Chúng tôi gọi thợ tới sửa ống nước."]]},
+{loi:1,t:"used to / be used to / get used to — ba thứ khác hẳn nhau",
+d:"Ba cụm nhìn gần giống nhau nhưng nghĩa không liên quan. Phân biệt bằng chữ đứng SAU: V gốc hay V-ing.",
+ct:["**used to** + **V(gốc)**        — trước kia hay…, giờ thì không nữa",
+"**be used to** + **V-ing / DT** — đã quen với việc…",
+"**get used to** + **V-ing / DT** — đang quen dần với việc…"],
+bay:"*I used to live here* (trước kia tôi sống ở đây) khác hẳn *I am used to living here* (tôi đã quen sống ở đây). Chỉ khác chữ **am** và cái đuôi **-ing**.",
+vd:[["I used to smoke.","Trước kia tôi hút thuốc (giờ bỏ rồi)."],
+["I’m used to getting up early.","Tôi quen dậy sớm rồi."],
+["He is getting used to the weather.","Anh ấy đang quen dần với thời tiết."]]},
+{loi:1,t:"-ing hay -ed làm tính từ — ai gây ra, ai nhận lấy",
+d:"Đuôi **-ing** tả CÁI GÂY RA cảm giác; đuôi **-ed** tả NGƯỜI NHẬN cảm giác. Nói nhầm là tự nhận mình nhàm chán.",
+ct:["vật / việc → **-ing**  — The film is bor**ing**.",
+"người      → **-ed**   — I am bor**ed**.",
+"cùng bộ: interesting ↔ interested · tiring ↔ tired",
+"          surprising ↔ surprised · confusing ↔ confused"],
+bay:"*I am boring* = tôi là người nhạt nhẽo. Muốn nói “tôi chán” phải là *I am **bored***.",
+vd:[["The lesson was interesting.","Bài học thú vị."],
+["I was interested in it.","Tôi thấy hứng thú với nó."],
+["The news is surprising. We are surprised.","Tin đó đáng ngạc nhiên. Chúng tôi ngạc nhiên."]]},
+{loi:2,t:"Càng… càng… và các lối so sánh nâng cao",
+d:"Mấy khuôn so sánh không nằm trong bảng -er / more, nhưng gặp liên tục trong văn viết và trong phần viết luận.",
+ct:["**The** + so sánh hơn + S + V, **the** + so sánh hơn + S + V — càng… càng…",
+"so sánh hơn + **and** + so sánh hơn — ngày càng…",
+"**twice / three times as** + adj + **as** — gấp đôi, gấp ba",
+"**not as / so** + adj + **as** — không bằng",
+"**the** + so sánh nhất + **S have ever** + V3 — …nhất từ trước tới giờ"],
+bay:"Khuôn *the more… the more…* bắt buộc có **the** ở CẢ HAI vế. Bỏ một chữ the là câu hỏng.",
+vd:[["The more you practise, the better you get.","Càng luyện càng giỏi."],
+["It is getting colder and colder.","Trời ngày càng lạnh."],
+["This is the best film I have ever seen.","Đây là phim hay nhất tôi từng xem."]]},
+{loi:2,t:"Khuôn trang trọng: suggest that S + V(gốc)",
+d:"Sau mấy động từ đề nghị, yêu cầu, ra lệnh thì động từ ở vế sau để NGUYÊN DẠNG GỐC, kể cả với he / she / it, kể cả khi vế trước ở quá khứ.",
+ct:["**suggest / recommend / request / insist / demand / propose** + **that** + S + **V(gốc)**",
+"**It is essential / important / necessary that** + S + **V(gốc)**",
+"Phủ định: that + S + **not** + V(gốc)"],
+bay:"Đúng là *She suggested that he **go*** — không thêm -s, dù đã có *she suggested* ở quá khứ. Thấy lạ mắt nhưng đây là dạng chuẩn, và đề thi hỏi đúng chỗ này.",
+vd:[["I suggest that he go now.","Tôi đề nghị anh ấy đi ngay."],
+["The doctor recommended that she rest.","Bác sĩ khuyên cô ấy nghỉ ngơi."],
+["It is important that everyone be on time.","Quan trọng là mọi người đều đúng giờ."]]},
+{loi:2,t:"Nhấn mạnh bằng It is … that … và What …",
+d:"Muốn dồn ánh sáng vào một phần của câu thì tách nó ra đằng trước. Lối này làm bài viết nghe chắc tay hẳn.",
+ct:["**It is / was** + phần cần nhấn + **that / who** + phần còn lại",
+"**What** + S + V + **is / was** + phần cần nhấn",
+"**All (that)** + S + V + **is** + phần cần nhấn",
+"**Do / Does / Did** + V(gốc) — nhấn chính động từ"],
+bay:"Lối **It was … that …** nhấn được cả chủ ngữ, tân ngữ lẫn trạng ngữ, nhưng KHÔNG nhấn được động từ. Muốn nhấn động từ thì dùng *do / did*.",
+vd:[["It was Nam who called you.","Chính Nam là người gọi bạn đấy."],
+["What I need is more time.","Thứ tôi cần là thêm thời gian."],
+["I did tell you.","Tôi đã nói với bạn rồi mà."]]},
+{loi:2,t:"Lượng từ — đi với đếm được hay không đếm được",
+d:"Chọn sai lượng từ là lỗi thấy ngay. Chia làm ba cột: chỉ đi với đếm được, chỉ đi với không đếm được, và đi được cả hai.",
+bang:{dau:["Đếm được","Không đếm được","Cả hai"],hang:[
+["many","much","a lot of / lots of"],
+["a few (có một ít)","a little (có một ít)","some / any"],
+["few (hầu như không)","little (hầu như không)","plenty of"],
+["several","a great deal of","most / all"],
+["a number of","an amount of","enough"],
+["every / each","—","no / none of"]]},
+bay:"**a few** là “có một ít, đủ dùng”; **few** không có mạo từ là “ít đến mức gần như không có”. Một chữ *a* đổi hẳn thái độ của câu.",
+vd:[["I have a few friends here.","Tôi có vài người bạn ở đây."],
+["He has few friends.","Anh ấy chẳng có mấy bạn."],
+["There isn’t much time left.","Không còn nhiều thời gian."]]}
+]},
 {id: "g13", ten: "Cách giải đề — nhìn chỗ trống là biết chọn gì", mo: "Phần này không dạy thêm ngữ pháp, mà dạy cách biến ngữ pháp thành điểm. Phần lớn câu TOEIC Part 5 giải được trong mười giây nếu nhìn đúng chỗ.", muc: [{loi: 1, t: "Bước 1 — nhìn bốn đáp án trước, đừng đọc câu vội", d: "Nếu bốn đáp án là bốn dạng của cùng một từ (ví dụ success, successful, successfully, succeed) thì đây là câu hỏi LOẠI TỪ. Chỉ cần nhìn hai chữ trước và sau chỗ trống, không cần hiểu cả câu.", ct: ["Bốn đáp án cùng gốc → câu hỏi **loại từ**", "Bốn đáp án là các thì của một động từ → câu hỏi **thì**", "Bốn đáp án là bốn từ khác nghĩa → phải **đọc hiểu** cả câu"], bay: "Chỉ loại câu thứ ba mới cần đọc kỹ. Phân loại trước là tiết kiệm được nửa thời gian làm bài.", vd: [["success / successful / successfully / succeed", "danh từ / tính từ / trạng từ / động từ"]]}, {loi: 1, t: "Bước 2 — vị trí quyết định loại từ", d: "Năm quy tắc này đúng cho hầu hết các câu. Học thuộc là làm được ngay.", ct: ["Sau **a / an / the / tính từ** → **danh từ**", "Trước **danh từ** → **tính từ**", "Sau **động từ thường**, hoặc trước **tính từ** → **trạng từ**", "Sau **giới từ** → **danh từ** hoặc **V-ing**", "Sau **chủ ngữ** mà câu chưa có động từ → **động từ**"], bay: "Trạng từ bổ nghĩa cho động từ và tính từ; tính từ bổ nghĩa cho danh từ. Sau **be** thì dùng TÍNH TỪ, không dùng trạng từ: She is **careful**, chứ không phải is carefully.", vd: [["The company reported a successful year.", "Công ty báo cáo một năm thành công. (sau a + trước danh từ → tính từ)"], ["The project was completed successfully.", "Dự án hoàn tất tốt đẹp. (sau động từ → trạng từ)"], ["Her success surprised everyone.", "Thành công của cô ấy khiến mọi người bất ngờ. (sau sở hữu → danh từ)"]]}, {loi: 1, t: "Đuôi từ — nhìn đuôi đoán loại", d: "Không biết nghĩa của từ vẫn làm được câu, chỉ cần nhìn đuôi.", ct: ["Danh từ: **-tion, -sion, -ment, -ness, -ity, -ance, -ence, -er, -or, -ist**", "Tính từ: **-ful, -less, -ous, -ive, -able, -ible, -al, -ic, -ant, -ent**", "Trạng từ: **-ly**", "Động từ: **-ize, -ise, -ify, -en, -ate**"], bay: "Có từ kết thúc bằng **-ly** mà vẫn là tính từ: **friendly, lovely, costly, likely, daily**. Đừng chọn máy móc theo đuôi khi gặp mấy từ này.", vd: [["monthly report", "báo cáo hằng tháng (monthly là tính từ ở đây)"], ["He arrived early.", "Anh ấy đến sớm. (early vừa là tính từ vừa là trạng từ)"]]}, {loi: 2, t: "Chủ ngữ và động từ phải hợp số", d: "Đề thi hay chèn một cụm dài giữa chủ ngữ và động từ để bạn nhìn nhầm. Cách chữa: xoá cụm giới từ đi rồi mới nhìn.", ct: ["Bỏ qua mọi cụm **of / with / in / including …** ở giữa", "**Each / Every / Either / Neither** + danh từ số ít + **V số ít**", "**A number of** + số nhiều → **V số nhiều**", "**The number of** + số nhiều → **V số ít**", "**Everyone / Someone / Nobody** → **V số ít**"], bay: "“The list of items **is** on the desk” — chủ ngữ là **list**, không phải items. Đây là bẫy gặp ở mọi đề.", vd: [["The list of items is on the desk.", "Danh sách các món nằm trên bàn."], ["A number of employees were absent.", "Một số nhân viên vắng mặt."], ["The number of employees has increased.", "Số lượng nhân viên đã tăng."]]}, {loi: 2, t: "Lượng từ — đếm được hay không đếm được", d: "Chọn sai chữ này là lỗi bị trừ điểm cả trong bài thi lẫn trong email công việc.", ct: ["Đếm được: **many, few, a few, a number of, several**", "Không đếm được: **much, little, a little, a great deal of, an amount of**", "Dùng được cả hai: **some, any, a lot of, plenty of, most**", "**a few / a little** = có một ít (ý tích cực)", "**few / little** = gần như không có (ý tiêu cực)"], bay: "Bỏ chữ **a** đi là đổi hẳn thái độ: *a few friends* là có vài người bạn; *few friends* là chẳng có mấy ai.", vd: [["I have a few questions.", "Tôi có vài câu hỏi."], ["He has few friends here.", "Anh ấy gần như không có bạn ở đây."], ["There isn't much time left.", "Không còn nhiều thời gian."]]}, {t: "Bước 3 — khi bốn đáp án khác nghĩa hẳn nhau", d: "Lúc này không có mẹo, phải đọc. Nhưng vẫn có cách đọc nhanh hơn.", ct: ["Tìm chữ **nối ý**: but, however, therefore, although → cho biết hai vế thuận hay nghịch", "Tìm chữ đi **thành cặp** với chỗ trống: *both … and*, *not only … but also*, *either … or*", "Thay lần lượt bốn đáp án vào, đọc to trong đầu cả câu"], bay: "Đừng chọn chỉ vì một từ nghe quen. Trong TOEIC, đáp án nhìn quen thường là mồi nhử.", vd: [["He was tired; however, he kept working.", "Anh ấy mệt; tuy vậy vẫn làm tiếp. (hai vế nghịch nhau)"], ["Both the manager and the staff were present.", "Cả quản lý lẫn nhân viên đều có mặt."]]}]}
 ];
 const CAP_EN=[
@@ -5564,7 +5989,173 @@ vd:[["多少钱","duōshao qián — bao nhiêu tiền?"],["几点了","jǐ diǎ
 ]},
 {id: "g5", ten: "Bổ ngữ — phần tiếng Việt không có", mo: "Tiếng Trung hay gắn thêm một chữ ngay sau động từ để nói rõ việc ấy ra sao: xong chưa, được không, tới đâu. Đây là chỗ người Việt vấp nhiều nhất, vì tiếng Việt diễn đạt bằng cách khác.", muc: [{loi: 1, t: "Bổ ngữ kết quả — việc ấy ra kết quả gì", d: "Động từ đứng một mình chỉ nói hành động, chưa nói kết quả. Phải gắn thêm một chữ nữa mới biết việc đó có thành hay không.", ct: ["**V + 完 wán** = làm xong  │ **V + 到 dào** = đạt tới, có được", "**V + 好 hǎo** = làm tốt, xong xuôi  │ **V + 见 jiàn** = nhận ra bằng giác quan", "**V + 懂 dǒng** = hiểu được  │ **V + 错 cuò** = làm nhầm", "Phủ định dùng **没**, không dùng 不: 没吃完"], bay: "看 kàn là “nhìn”, 看见 kànjiàn mới là “nhìn THẤY”. 听 tīng là “nghe”, 听懂 tīngdǒng mới là “nghe HIỂU”. Thiếu chữ sau là câu chưa nói hết ý.", vd: [["我吃完了。", "wǒ chī wán le — tôi ăn xong rồi"], ["我没看见他。", "wǒ méi kànjiàn tā — tôi không trông thấy anh ấy"], ["你说错了。", "nǐ shuō cuò le — bạn nói nhầm rồi"]]}, {loi: 1, t: "Bổ ngữ trình độ 得 — làm việc đó thế nào", d: "Muốn nói chạy NHANH, nói HAY, ăn NHIỀU thì không ghép thẳng tính từ vào động từ, mà phải chèn chữ 得 vào giữa.", ct: ["S + **V + 得** + tính từ", "Tính từ vẫn cần 很: 跑**得很**快", "Có tân ngữ thì **lặp lại động từ**:", "S + V + O + **V + 得** + tính từ"], bay: "Câu có tân ngữ mà quên lặp động từ là sai: 他说汉语得很好 sai, phải là 他说汉语**说**得很好.", vd: [["他跑得很快。", "tā pǎo de hěn kuài — anh ấy chạy rất nhanh"], ["他说汉语说得很好。", "tā shuō Hànyǔ shuō de hěn hǎo — anh ấy nói tiếng Trung rất giỏi"], ["你来得太早了。", "nǐ lái de tài zǎo le — bạn đến sớm quá"]]}, {loi: 2, t: "Bổ ngữ khả năng — làm nổi hay không", d: "Chèn 得 hoặc 不 vào GIỮA động từ và bổ ngữ kết quả là thành câu nói về khả năng. Đây là lối nói dùng suốt ngày.", ct: ["Làm được: V + **得** + kết quả — 看**得**懂", "Không làm được: V + **不** + kết quả — 看**不**懂", "Hỏi: ghép cả hai — 看得懂看不懂?"], bay: "Khác hẳn 不能: 不能看 là “không được phép xem”, còn 看不懂 là “xem mà không hiểu nổi”. Một bên là quy định, một bên là năng lực.", vd: [["这本书我看不懂。", "zhè běn shū wǒ kàn bu dǒng — quyển này tôi đọc không hiểu"], ["这么多菜，我吃不完。", "zhème duō cài, wǒ chī bu wán — nhiều món thế này tôi ăn không hết"], ["你听得懂吗？", "nǐ tīng de dǒng ma — bạn nghe hiểu không?"]]}, {t: "Bổ ngữ xu hướng — hướng về phía nào", d: "来 là hướng về phía người nói, 去 là hướng ra xa người nói. Gắn sau động từ để chỉ chiều di chuyển.", ct: ["V + **来 lái** = về phía tôi  │ V + **去 qù** = ra xa tôi", "Ghép đôi: **上来, 下去, 进来, 出去, 回来**", "**起来 qǐlái** còn nghĩa bóng: bắt đầu — 下起雨来了"], bay: "Có tân ngữ chỉ nơi chốn thì nó chen vào giữa: 回**家**来, không nói 回来家.", vd: [["请进来。", "qǐng jìnlái — mời vào"], ["他回来了。", "tā huílái le — anh ấy về rồi"], ["他想起来了。", "tā xiǎng qǐlái le — anh ấy nhớ ra rồi"]]}]},
 {id: "g6", ten: "把, 被, 比 — ba chữ đổi cả trật tự câu", mo: "Ba khuôn này gặp liên tục, và cả ba đều đảo trật tự so với lối nói thường, nên phải học riêng.", muc: [{loi: 1, t: "把 bǎ — đem cái gì ra làm gì", d: "Kéo tân ngữ lên TRƯỚC động từ để nói rõ đã xử lý nó ra sao. Dùng khi vật ấy là vật cụ thể hai bên đều biết, và sau khi làm thì nó có thay đổi.", ct: ["S + **把** + O + V + **thành phần khác**", "Sau động từ BẮT BUỘC còn thứ gì đó: 了 / 在 / 给 / bổ ngữ", "Phủ định đặt TRƯỚC 把: 没**把**…"], bay: "Câu 把 không bao giờ kết thúc ngay sau động từ. 我把书看 là câu chưa xong; phải là 我把书看**完了**.", vd: [["我把书放在桌子上。", "wǒ bǎ shū fàng zài zhuōzi shàng — tôi để sách lên bàn"], ["请把门关上。", "qǐng bǎ mén guān shàng — làm ơn đóng cửa lại"], ["我没把作业做完。", "wǒ méi bǎ zuòyè zuò wán — tôi chưa làm xong bài tập"]]}, {loi: 2, t: "被 bèi — bị động", d: "Đưa vật chịu tác động lên đầu câu. Người làm có thể nói ra hoặc bỏ đi.", ct: ["O + **被** + (người làm) + V + **thành phần khác**", "Cùng nhóm với 被: **让 ràng, 叫 jiào** (khẩu ngữ)", "Sau động từ vẫn phải còn thành phần, y như câu 把"], bay: "Khác tiếng Anh: tiếng Trung chỉ dùng bị động khi THẬT SỰ cần, và thường cho việc không hay. Việc bình thường cứ nói chủ động, dùng 被 nhiều nghe rất Tây.", vd: [["我的手机被偷了。", "wǒ de shǒujī bèi tōu le — điện thoại tôi bị lấy trộm"], ["杯子被他打破了。", "bēizi bèi tā dǎ pò le — cái cốc bị anh ta làm vỡ"]]}, {loi: 1, t: "比 bǐ — so sánh", d: "Khuôn so sánh gọn nhất, nhưng có một chỗ cấm mà người học sai gần như chắc chắn.", ct: ["A + **比** + B + tính từ — 我比他高", "Hơn bao nhiêu: A 比 B + tính từ + **số lượng** — 高**一点 / 两岁**", "Bằng nhau: A + **跟** B **一样** + tính từ", "Kém: A + **没有** B + (那么) + tính từ"], bay: "Câu có 比 thì CẤM dùng 很, 非常, 太. Nói 我比他很高 là sai; muốn nhấn thì dùng **更** hoặc **还**: 我比他**更**高.", vd: [["我比他高两公分。", "wǒ bǐ tā gāo liǎng gōngfēn — tôi cao hơn anh ấy hai phân"], ["今天跟昨天一样热。", "jīntiān gēn zuótiān yíyàng rè — hôm nay nóng như hôm qua"], ["我没有他高。", "wǒ méiyǒu tā gāo — tôi không cao bằng anh ấy"]]}, {loi: 2, t: "是…的 — nhấn vào hoàn cảnh của việc đã xảy ra", d: "Việc đã rồi, ai cũng biết là đã xảy ra; giờ chỉ muốn hỏi hoặc nói rõ: khi nào, ở đâu, bằng cách nào.", ct: ["S + **是** + (thời gian/nơi chốn/cách thức) + V + **的**", "Chữ 是 bỏ được, chữ **的** thì không"], bay: "Khuôn này chỉ dùng cho việc ĐÃ xảy ra. Hỏi 你是怎么来的? là hỏi bạn đã tới bằng cách nào, không phải sẽ tới bằng cách nào.", vd: [["我是昨天来的。", "wǒ shì zuótiān lái de — tôi đến hôm qua"], ["你是怎么来的？", "nǐ shì zěnme lái de — bạn đến bằng cách nào?"], ["他是在北京学的汉语。", "tā shì zài Běijīng xué de Hànyǔ — anh ấy học tiếng Trung ở Bắc Kinh"]]}]},
-{id: "g7", ten: "Nối câu, trạng ngữ và mấy chỗ hay sai", mo: "Nhóm cuối: ghép hai ý lại thành câu dài, và mấy cái bẫy nhỏ mà sách ít nói tới.", muc: [{loi: 1, t: "Những cặp liên từ đi liền nhau", d: "Tiếng Trung thích dùng cặp: có vế trước thì phải có vế sau. Thuộc năm cặp này là viết được đoạn văn.", ct: ["**因为**…**所以**… = vì… nên…", "**虽然**…**但是 / 可是**… = tuy… nhưng…", "**不但**…**而且**… = không những… mà còn…", "**如果 / 要是**…**就**… = nếu… thì…", "**先**…**然后**… = trước hết… sau đó…"], bay: "Khác tiếng Việt: tiếng Trung giữ CẢ HAI vế. Câu “虽然很累但是…” là chuẩn, bỏ 但是 đi nghe cụt.", vd: [["因为下雨，所以我没去。", "yīnwèi xiàyǔ, suǒyǐ wǒ méi qù — vì mưa nên tôi không đi"], ["虽然很贵，但是很好。", "suīrán hěn guì, dànshì hěn hǎo — tuy đắt nhưng tốt"], ["如果你有空，就来我家。", "rúguǒ nǐ yǒu kòng, jiù lái wǒ jiā — nếu rảnh thì đến nhà tôi"]]}, {loi: 1, t: "还是 hay 或者 — hai chữ “hoặc”", d: "Cùng nghĩa “hoặc” trong tiếng Việt nhưng chia theo loại câu, không dùng lẫn được.", ct: ["**还是 háishi** — dùng trong câu **HỎI**", "**或者 huòzhě** — dùng trong câu **KỂ**"], bay: "Câu hỏi có 还是 thì KHÔNG thêm 吗 ở cuối nữa, vì bản thân nó đã là câu hỏi.", vd: [["你喝茶还是喝咖啡？", "nǐ hē chá háishi hē kāfēi — bạn uống trà hay cà phê?"], ["我喝茶或者咖啡都行。", "wǒ hē chá huòzhě kāfēi dōu xíng — tôi uống trà hay cà phê đều được"]]}, {loi: 1, t: "了, 过, 着 — ba chữ nhỏ chỉ trạng thái", d: "Tiếng Trung không chia thì, nên ba chữ này gánh phần lớn việc đó. Mỗi chữ một việc riêng.", ct: ["**了 le** — việc đã hoàn thành, hoặc có thay đổi mới", "**过 guo** — đã TỪNG trải qua (có kinh nghiệm)", "**着 zhe** — trạng thái đang kéo dài", "Phủ định của 了 và 过 đều dùng **没**"], bay: "**我去了北京** là tôi đã đi Bắc Kinh (chuyến đó). **我去过北京** là tôi từng đến Bắc Kinh (có kinh nghiệm, giờ về rồi). Hai câu khác hẳn nhau.", vd: [["我吃了饭。", "wǒ chī le fàn — tôi ăn cơm rồi"], ["我去过中国。", "wǒ qù guo Zhōngguó — tôi từng đến Trung Quốc"], ["门开着。", "mén kāi zhe — cửa đang mở"]]}, {loi: 2, t: "Giới từ đứng TRƯỚC động từ", d: "Khác tiếng Việt: cụm giới từ của tiếng Trung đứng trước động từ, không đứng sau.", ct: ["**给 gěi** + người + V — làm cho ai", "**对 duì** + người/việc — đối với", "**跟 / 和** + người + V — cùng với ai", "**从**…**到**… — từ… đến…  │ **离 lí** — cách (khoảng cách)", "Trật tự: chủ ngữ → **thời gian** → **nơi chốn** → động từ"], bay: "Tiếng Việt nói “tôi gọi điện cho anh ấy”, tiếng Trung đảo lại: 我**给他**打电话. Giữ nguyên trật tự tiếng Việt là sai ngay.", vd: [["我给他打电话。", "wǒ gěi tā dǎ diànhuà — tôi gọi điện cho anh ấy"], ["我跟朋友一起去。", "wǒ gēn péngyǒu yìqǐ qù — tôi đi cùng bạn"], ["我家离公司很近。", "wǒ jiā lí gōngsī hěn jìn — nhà tôi gần công ty"]]}, {loi: 2, t: "Từ ly hợp — chữ tách đôi ra được", d: "Có những từ trông như một từ nhưng thật ra là động từ cộng tân ngữ sẵn. Muốn thêm gì thì phải chen vào GIỮA, không gắn ra sau.", ct: ["Hay gặp: **见面, 帮忙, 睡觉, 结婚, 聊天, 请假**", "Thêm người: 见**他的**面, 帮**我的**忙", "Thêm thời lượng: 睡了**三个小时的**觉"], bay: "Nói 我见面他 là sai, vì 面 đã là tân ngữ rồi, không gắn thêm tân ngữ thứ hai. Phải là 我跟他见面.", vd: [["我跟他见面。", "wǒ gēn tā jiànmiàn — tôi gặp anh ấy"], ["你能帮我的忙吗？", "nǐ néng bāng wǒ de máng ma — bạn giúp tôi được không?"], ["昨天我睡了八个小时的觉。", "zuótiān wǒ shuì le bā ge xiǎoshí de jiào — hôm qua tôi ngủ tám tiếng"]]}, {t: "Ngày tháng và số thứ tự", d: "Tiếng Trung xếp từ ĐƠN VỊ LỚN đến đơn vị nhỏ, ngược hẳn tiếng Việt.", ct: ["Năm → tháng → ngày → thứ → buổi → giờ", "2024**年**5**月**3**日 星期五**", "Số thứ tự: **第** + số — 第一, 第二", "Đọc năm thì đọc từng chữ số: 二〇二四年"], bay: "Hỏi mấy giờ dùng **几点**, hỏi ngày mấy dùng **几号**, hỏi thứ mấy dùng **星期几** — ba câu hỏi khác nhau, không dùng chung một chữ.", vd: [["今天是五月三号星期五。", "jīntiān shì wǔ yuè sān hào xīngqīwǔ — hôm nay thứ Sáu ngày 3 tháng 5"], ["现在几点？", "xiànzài jǐ diǎn — bây giờ mấy giờ?"], ["这是第一次。", "zhè shì dì yī cì — đây là lần đầu"]]}]}
+{id: "g7", ten: "Nối câu, trạng ngữ và mấy chỗ hay sai", mo: "Nhóm cuối: ghép hai ý lại thành câu dài, và mấy cái bẫy nhỏ mà sách ít nói tới.", muc: [{loi: 1, t: "Những cặp liên từ đi liền nhau", d: "Tiếng Trung thích dùng cặp: có vế trước thì phải có vế sau. Thuộc năm cặp này là viết được đoạn văn.", ct: ["**因为**…**所以**… = vì… nên…", "**虽然**…**但是 / 可是**… = tuy… nhưng…", "**不但**…**而且**… = không những… mà còn…", "**如果 / 要是**…**就**… = nếu… thì…", "**先**…**然后**… = trước hết… sau đó…"], bay: "Khác tiếng Việt: tiếng Trung giữ CẢ HAI vế. Câu “虽然很累但是…” là chuẩn, bỏ 但是 đi nghe cụt.", vd: [["因为下雨，所以我没去。", "yīnwèi xiàyǔ, suǒyǐ wǒ méi qù — vì mưa nên tôi không đi"], ["虽然很贵，但是很好。", "suīrán hěn guì, dànshì hěn hǎo — tuy đắt nhưng tốt"], ["如果你有空，就来我家。", "rúguǒ nǐ yǒu kòng, jiù lái wǒ jiā — nếu rảnh thì đến nhà tôi"]]}, {loi: 1, t: "还是 hay 或者 — hai chữ “hoặc”", d: "Cùng nghĩa “hoặc” trong tiếng Việt nhưng chia theo loại câu, không dùng lẫn được.", ct: ["**还是 háishi** — dùng trong câu **HỎI**", "**或者 huòzhě** — dùng trong câu **KỂ**"], bay: "Câu hỏi có 还是 thì KHÔNG thêm 吗 ở cuối nữa, vì bản thân nó đã là câu hỏi.", vd: [["你喝茶还是喝咖啡？", "nǐ hē chá háishi hē kāfēi — bạn uống trà hay cà phê?"], ["我喝茶或者咖啡都行。", "wǒ hē chá huòzhě kāfēi dōu xíng — tôi uống trà hay cà phê đều được"]]}, {loi: 1, t: "了, 过, 着 — ba chữ nhỏ chỉ trạng thái", d: "Tiếng Trung không chia thì, nên ba chữ này gánh phần lớn việc đó. Mỗi chữ một việc riêng.", ct: ["**了 le** — việc đã hoàn thành, hoặc có thay đổi mới", "**过 guo** — đã TỪNG trải qua (có kinh nghiệm)", "**着 zhe** — trạng thái đang kéo dài", "Phủ định của 了 và 过 đều dùng **没**"], bay: "**我去了北京** là tôi đã đi Bắc Kinh (chuyến đó). **我去过北京** là tôi từng đến Bắc Kinh (có kinh nghiệm, giờ về rồi). Hai câu khác hẳn nhau.", vd: [["我吃了饭。", "wǒ chī le fàn — tôi ăn cơm rồi"], ["我去过中国。", "wǒ qù guo Zhōngguó — tôi từng đến Trung Quốc"], ["门开着。", "mén kāi zhe — cửa đang mở"]]}, {loi: 2, t: "Giới từ đứng TRƯỚC động từ", d: "Khác tiếng Việt: cụm giới từ của tiếng Trung đứng trước động từ, không đứng sau.", ct: ["**给 gěi** + người + V — làm cho ai", "**对 duì** + người/việc — đối với", "**跟 / 和** + người + V — cùng với ai", "**从**…**到**… — từ… đến…  │ **离 lí** — cách (khoảng cách)", "Trật tự: chủ ngữ → **thời gian** → **nơi chốn** → động từ"], bay: "Tiếng Việt nói “tôi gọi điện cho anh ấy”, tiếng Trung đảo lại: 我**给他**打电话. Giữ nguyên trật tự tiếng Việt là sai ngay.", vd: [["我给他打电话。", "wǒ gěi tā dǎ diànhuà — tôi gọi điện cho anh ấy"], ["我跟朋友一起去。", "wǒ gēn péngyǒu yìqǐ qù — tôi đi cùng bạn"], ["我家离公司很近。", "wǒ jiā lí gōngsī hěn jìn — nhà tôi gần công ty"]]}, {loi: 2, t: "Từ ly hợp — chữ tách đôi ra được", d: "Có những từ trông như một từ nhưng thật ra là động từ cộng tân ngữ sẵn. Muốn thêm gì thì phải chen vào GIỮA, không gắn ra sau.", ct: ["Hay gặp: **见面, 帮忙, 睡觉, 结婚, 聊天, 请假**", "Thêm người: 见**他的**面, 帮**我的**忙", "Thêm thời lượng: 睡了**三个小时的**觉"], bay: "Nói 我见面他 là sai, vì 面 đã là tân ngữ rồi, không gắn thêm tân ngữ thứ hai. Phải là 我跟他见面.", vd: [["我跟他见面。", "wǒ gēn tā jiànmiàn — tôi gặp anh ấy"], ["你能帮我的忙吗？", "nǐ néng bāng wǒ de máng ma — bạn giúp tôi được không?"], ["昨天我睡了八个小时的觉。", "zuótiān wǒ shuì le bā ge xiǎoshí de jiào — hôm qua tôi ngủ tám tiếng"]]}, {t: "Ngày tháng và số thứ tự", d: "Tiếng Trung xếp từ ĐƠN VỊ LỚN đến đơn vị nhỏ, ngược hẳn tiếng Việt.", ct: ["Năm → tháng → ngày → thứ → buổi → giờ", "2024**年**5**月**3**日 星期五**", "Số thứ tự: **第** + số — 第一, 第二", "Đọc năm thì đọc từng chữ số: 二〇二四年"], bay: "Hỏi mấy giờ dùng **几点**, hỏi ngày mấy dùng **几号**, hỏi thứ mấy dùng **星期几** — ba câu hỏi khác nhau, không dùng chung một chữ.", vd: [["今天是五月三号星期五。", "jīntiān shì wǔ yuè sān hào xīngqīwǔ — hôm nay thứ Sáu ngày 3 tháng 5"], ["现在几点？", "xiànzài jǐ diǎn — bây giờ mấy giờ?"], ["这是第一次。", "zhè shì dì yī cì — đây là lần đầu"]]}]},
+{id:"gbang",ten:"Bảng tra — mở ra là tra, không cần học thuộc",
+mo:"Sáu bảng người học tiếng Trung phải mở lại nhiều nhất: lượng từ, ba chữ “de”, số và ngày giờ, từ để hỏi, phó từ mức độ, bổ ngữ xu hướng. Bấm nút loa ở mỗi dòng để nghe cách đọc.",
+muc:[
+{loi:1,t:"Lượng từ — dùng chữ nào cho vật nào",
+d:"Tiếng Việt cũng có lượng từ (con, cái, quyển, tấm) nên phần này dễ vào. Chỉ cần nhớ chữ nào đi với loại vật nào. Bí quá thì dùng 个 — người ta vẫn hiểu, chỉ hơi thô.",
+bang:{gon:1,dau:["Lượng từ","Đọc","Dùng cho","Ví dụ"],doc:1,cotDoc:3,hang:[
+["个","gè","chung — người, vật, phần lớn trường hợp","一个人 — một người"],
+["位","wèi","người, lối lịch sự","三位老师 — ba thầy cô"],
+["本","běn","sách vở","两本书 — hai quyển sách"],
+["张","zhāng","mặt phẳng: bàn, giấy, vé, ảnh","一张票 — một cái vé"],
+["条","tiáo","vật dài mềm: cá, đường, quần, sông","一条鱼 — một con cá"],
+["只","zhī","con vật nhỏ, một chiếc của đôi","一只猫 — một con mèo"],
+["件","jiàn","áo, việc, kiện hàng","一件衣服 — một cái áo"],
+["辆","liàng","xe cộ","一辆车 — một chiếc xe"],
+["双","shuāng","đôi — giày, đũa, tất","一双鞋 — một đôi giày"],
+["把","bǎ","vật có tay cầm: ghế, dao, ô","一把伞 — một cái ô"],
+["家","jiā","cửa hàng, công ty, nhà hàng","一家公司 — một công ty"],
+["口","kǒu","nhân khẩu trong nhà","五口人 — năm người trong nhà"],
+["块","kuài","miếng, cục · đồng tiền","十块钱 — mười tệ"],
+["杯","bēi","cốc, ly","一杯茶 — một cốc trà"],
+["瓶","píng","chai","两瓶水 — hai chai nước"],
+["碗","wǎn","bát","一碗饭 — một bát cơm"],
+["份","fèn","suất, phần, tờ báo","一份报纸 — một tờ báo"],
+["台","tái","máy móc","一台电脑 — một cái máy tính"],
+["座","zuò","vật to đứng im: núi, cầu, toà nhà","一座山 — một ngọn núi"],
+["封","fēng","thư","一封信 — một lá thư"],
+["支","zhī","bút, que, vật nhỏ dài cứng","一支笔 — một cây bút"],
+["节","jié","tiết học, toa tàu","三节课 — ba tiết học"],
+["次","cì","lần","去过一次 — đã đi một lần"],
+["遍","biàn","lượt từ đầu tới cuối","看一遍 — xem một lượt"]]},
+bay:"Giữa số và danh từ BẮT BUỘC có lượng từ: nói 一个人, không nói ~~一人~~. Và sau 这 / 那 / 几 cũng phải có lượng từ: 这**本**书, 几**个**人.",
+vd:[["我买了两本书。","Tôi mua hai quyển sách."],
+["那条鱼很大。","Con cá kia to lắm."],
+["请给我一杯水。","Cho tôi xin một cốc nước."]]},
+{loi:1,t:"的 · 得 · 地 — ba chữ đều đọc “de”",
+d:"Ba chữ cùng một âm nhẹ, đứng ba chỗ khác nhau trong câu. Nhìn chữ ĐỨNG TRƯỚC và ĐỨNG SAU là biết dùng chữ nào.",
+bang:{dau:["Chữ","Vị trí","Nối gì với gì","Ví dụ"],doc:1,cotDoc:3,hang:[
+["的","trước DANH TỪ","phần bổ nghĩa + 的 + danh từ","我**的**书 · 漂亮**的**花"],
+["得","sau ĐỘNG TỪ / tính từ","động từ + 得 + mức độ","跑**得**很快 · 说**得**很好"],
+["地","trước ĐỘNG TỪ","cách thức + 地 + động từ","慢慢**地**走 · 高兴**地**说"]]},
+bay:"Người Trung Quốc viết nhanh cũng hay nhầm ba chữ này. Cách kiểm chắc: sau nó là **danh từ** → 的; sau nó là **mức độ làm sao** → 得; sau nó là **động từ** → 地.",
+vd:[["这是我的手机。","Đây là điện thoại của tôi."],
+["他跑得很快。","Anh ấy chạy rất nhanh."],
+["她高兴地笑了。","Cô ấy cười vui vẻ."]]},
+{loi:1,t:"Số, ngày tháng và giờ giấc",
+d:"Tiếng Trung đọc ngày tháng từ LỚN tới NHỎ — năm, tháng, ngày — đúng thứ tự tiếng Việt viết trong giấy tờ.",
+bang:{dau:["Mục","Mẫu","Ví dụ","Nghĩa"],doc:1,cotDoc:2,hang:[
+["số lớn","百 bǎi · 千 qiān · 万 wàn · 亿 yì","三千五百","ba nghìn năm trăm"],
+["số 0","零 líng","一百零五","một trăm lẻ năm"],
+["ngày","…年…月…号","二〇二六年一月五号","ngày 5 tháng 1 năm 2026"],
+["thứ","星期一 … 星期六 · 星期天","星期一","thứ Hai"],
+["giờ đúng","…点","三点","ba giờ"],
+["giờ rưỡi","…点半","两点半","hai giờ rưỡi"],
+["phút","…点…分","七点十分","bảy giờ mười phút"],
+["mười lăm phút","…点一刻 / 三刻","三点一刻","ba giờ mười lăm"],
+["kém","差…分…点","差五分八点","tám giờ kém năm"]]},
+bay:"**二 èr** và **两 liǎng** đều là “hai”: đếm số và số thứ tự dùng **二** (二月, 第二), còn đứng trước lượng từ thì phải dùng **两** (两个人, 两点). Nói ~~二个人~~ là sai.",
+vd:[["今天是星期三。","Hôm nay là thứ Tư."],
+["我们两点半见。","Hai giờ rưỡi gặp nhau nhé."],
+["他有两个孩子。","Anh ấy có hai đứa con."]]},
+{loi:1,t:"Từ để hỏi — không đảo câu, chỉ thay chữ",
+d:"Đây là chỗ tiếng Trung dễ hơn hẳn tiếng Anh: không đảo trật tự gì cả. Muốn hỏi cái gì thì đặt từ hỏi đúng vào chỗ của câu trả lời.",
+bang:{dau:["Từ hỏi","Đọc","Hỏi về","Ví dụ"],doc:1,cotDoc:3,hang:[
+["谁","shéi","ai","他是谁？"],
+["什么","shénme","cái gì","这是什么？"],
+["哪","nǎ","cái nào — phải có lượng từ","你要哪个？"],
+["哪儿 / 哪里","nǎr / nǎlǐ","ở đâu","你去哪儿？"],
+["什么时候","shénme shíhou","khi nào","你什么时候来？"],
+["怎么","zěnme","làm thế nào","怎么去？"],
+["怎么样","zěnmeyàng","ra sao, thấy thế nào","这个怎么样？"],
+["为什么","wèishénme","tại sao","你为什么不来？"],
+["几","jǐ","mấy — dưới mười, phải có lượng từ","你有几个？"],
+["多少","duōshao","bao nhiêu — số lớn, không cần lượng từ","多少钱？"],
+["多 + tính từ","duō","mức độ bao nhiêu","你多大？ 多远？"]]},
+bay:"Câu đã có từ để hỏi thì **KHÔNG** thêm 吗 ở cuối nữa. Nói ~~你去哪儿吗？~~ là thừa — một câu chỉ hỏi một lần.",
+vd:[["你叫什么名字？","Bạn tên là gì?"],
+["这个多少钱？","Cái này bao nhiêu tiền?"],
+["你家有几口人？","Nhà bạn có mấy người?"]]},
+{loi:2,t:"Phó từ mức độ và tần suất",
+d:"Mấy chữ nhỏ đứng trước tính từ hoặc động từ, quyết định câu nghe nhẹ hay nặng. Đây là chỗ nói ra là lộ trình độ ngay.",
+bang:{dau:["Chữ","Đọc","Nghĩa","Chỗ đứng"],doc:1,cotDoc:3,hang:[
+["很","hěn","rất — nhưng nhẹ, gần như bắt buộc","trước tính từ"],
+["太…了","tài…le","quá — thường kèm cảm thán","太贵了"],
+["非常","fēicháng","vô cùng, cực kỳ","trước tính từ"],
+["比较","bǐjiào","khá, tương đối","trước tính từ"],
+["最","zuì","nhất","trước tính từ"],
+["有点儿","yǒudiǎnr","hơi — nghĩa KHÔNG VỪA Ý","TRƯỚC tính từ"],
+["一点儿","yìdiǎnr","một chút — trung tính","SAU tính từ / động từ"],
+["常常 / 经常","chángcháng","thường, hay","trước động từ"],
+["总是","zǒngshì","luôn luôn","trước động từ"],
+["已经…了","yǐjīng…le","đã … rồi","bọc lấy động từ"],
+["就","jiù","ngay, sớm hơn mong đợi","trước động từ"],
+["才","cái","mới, muộn hơn mong đợi","trước động từ"],
+["再","zài","lại — việc CHƯA xảy ra","trước động từ"],
+["又","yòu","lại — việc ĐÃ xảy ra rồi","trước động từ"]]},
+bay:"**有点儿** và **一点儿** dịch ra tiếng Việt gần giống nhau nhưng khác hẳn: 有点儿贵 là “hơi đắt” (chê), còn 便宜一点儿 là “rẻ một chút đi” (xin bớt). Một cái đứng trước, một cái đứng sau.",
+vd:[["这个有点儿贵。","Cái này hơi đắt."],
+["便宜一点儿吧。","Bớt chút đi."],
+["他八点就来了。","Tám giờ anh ấy đã tới rồi."]]},
+{loi:2,t:"Bổ ngữ xu hướng ghép — đi theo hướng nào, so với người nói",
+d:"Ghép một động từ chỉ hướng với 来 (về phía người nói) hoặc 去 (ra xa người nói). Chính chữ 来 / 去 quyết định người nói đang đứng ở đâu.",
+bang:{dau:["Ghép","Đọc","Nghĩa","Ví dụ"],doc:1,cotDoc:3,hang:[
+["上来 / 上去","shànglái / shàngqù","lên — về phía / ra xa","走上去 — đi lên đó"],
+["下来 / 下去","xiàlái / xiàqù","xuống","拿下来 — lấy xuống đây"],
+["进来 / 进去","jìnlái / jìnqù","vào","请进来 — mời vào"],
+["出来 / 出去","chūlái / chūqù","ra","拿出来 — lấy ra đây"],
+["回来 / 回去","huílái / huíqù","về","他回来了 — anh ấy về rồi"],
+["过来 / 过去","guòlái / guòqù","qua, sang","走过来 — đi qua đây"],
+["起来","qǐlái","dậy, lên · bắt đầu","站起来 — đứng dậy"]]},
+bay:"**来** là hướng VỀ chỗ người nói, **去** là hướng RA XA. Người ở trong nhà gọi bạn thì nói 进**来**, người đứng ngoài bảo bạn vào thì nói 进**去** — cùng một hành động, hai chữ khác nhau.",
+vd:[["请进来坐。","Mời vào ngồi."],
+["把书拿出来。","Lấy sách ra đi."],
+["大家站起来。","Mọi người đứng dậy."]]}
+]},
+{id:"g8",ten:"Khuôn còn lại — nói ra là nghe có nghề",
+mo:"Mấy khuôn không nằm trong phần bổ ngữ hay phần 把 / 被 / 比, nhưng người bản xứ dùng liên tục. Thiếu chúng thì câu vẫn đúng mà nghe cứ sách vở.",
+muc:[
+{loi:1,t:"Sắp … rồi — 快要…了",
+d:"Tiếng Trung không có thì tương lai. Muốn nói “sắp” thì dùng một bộ khung bọc lấy việc ấy.",
+ct:["**快要** + động từ / tính từ + **了**  — sắp … rồi",
+"**要** + động từ + **了**            — sắp (nói gọn)",
+"**就要** + động từ + **了**          — sắp, có thể kèm mốc thời gian rõ"],
+bay:"**快要…了** KHÔNG đi với mốc thời gian cụ thể. Có mốc thì phải dùng **就要…了**: 我明天**就要**走**了**.",
+vd:[["火车快要开了。","Tàu sắp chạy rồi."],
+["天快要黑了。","Trời sắp tối rồi."],
+["他明天就要来了。","Mai anh ấy tới rồi đấy."]]},
+{loi:1,t:"Đang … — 正在…呢",
+d:"Ba chữ 正, 在, 呢 đều báo việc đang diễn ra. Dùng một chữ cũng được, dùng cả bộ thì rõ hơn.",
+ct:["S + **正在** + V + **呢**  — đang … (đầy đủ nhất)",
+"S + **在** + V            — đang …",
+"S + V + **呢**            — … đây (nhẹ, thân mật)",
+"Phủ định: **没(有)** + V — KHÔNG dùng 不"],
+bay:"Phủ định của việc đang làm là **没在**, không phải ~~不在~~. Chữ 不 dùng cho thói quen và ý muốn, chữ 没 dùng cho việc đã hoặc đang xảy ra.",
+vd:[["我正在吃饭呢。","Tôi đang ăn cơm."],
+["他在打电话。","Anh ấy đang gọi điện."],
+["我没在睡觉。","Tôi không có đang ngủ."]]},
+{loi:1,t:"Lặp động từ — làm một tí cho nhẹ lời",
+d:"Lặp động từ làm câu bớt nặng, nghe như “thử xem”, “một tí thôi”. Người Trung Quốc dùng liên tục khi nhờ vả hay đề nghị.",
+ct:["V + V          — 看看, 听听, 想想",
+"V + **一** + V — 看一看 (một âm tiết)",
+"V + **了** + V — 看了看 (việc đã xong)",
+"AB → **ABAB**  — 休息休息, 介绍介绍 (động từ hai chữ)"],
+bay:"Động từ hai chữ lặp kiểu **ABAB** chứ không phải ~~AABB~~: 休息休息 đúng, 休休息息 sai. Còn tính từ hai chữ thì lại lặp kiểu AABB: 高高兴兴.",
+vd:[["你看看这个。","Bạn xem cái này một tí."],
+["我想想。","Để tôi nghĩ xem."],
+["我们休息休息吧。","Nghỉ một lát đi."]]},
+{loi:2,t:"Càng ngày càng … và càng … càng …",
+d:"Hai khuôn nhìn giống nhau nhưng một cái nói về thời gian trôi, một cái nối hai việc với nhau.",
+ct:["**越来越** + tính từ      — ngày càng …",
+"**越** + V/adj + **越** + V/adj — càng … thì càng …",
+"**最** + tính từ          — nhất"],
+bay:"**越来越** không đi kèm 很 hay 非常: nói 越来越贵, không nói ~~越来越很贵~~. Bản thân khuôn đã mang mức độ rồi.",
+vd:[["天气越来越冷了。","Trời ngày càng lạnh."],
+["越说越快。","Càng nói càng nhanh."],
+["我越想越不明白。","Càng nghĩ tôi càng không hiểu."]]},
+{loi:2,t:"Vừa … đã … và ngoài … ra",
+d:"Hai bộ khung dùng để nối hai vế, gặp nhiều trong văn viết và trong đề thi HSK.",
+ct:["**一** + V₁ + **就** + V₂   — vừa … thì liền …",
+"**除了** … **以外**, 还 / 都 — ngoài … ra, còn / đều",
+"**连** … **都 / 也** …      — đến cả … cũng …",
+"**又** … **又** …          — vừa … vừa … (cùng lúc)"],
+bay:"**除了…以外** đi với **还** nghĩa là “ngoài ra còn thêm”, nhưng đi với **都** lại nghĩa là “trừ cái đó ra thì tất cả”. Hai chữ sau đổi hẳn nghĩa cả câu.",
+vd:[["我一到家就给你打电话。","Tôi vừa về tới nhà là gọi cho bạn ngay."],
+["除了他以外，大家都来了。","Trừ anh ấy ra, mọi người đều tới."],
+["他连一句话都没说。","Anh ấy đến một câu cũng không nói."]]}
+]},
 ];
 const CAP_ZH=[
 {ten:"Mới bắt đầu",ban:"新手",can:0,hh:"新",mau:"#6E93D6"},
@@ -6074,7 +6665,7 @@ for(var k2=0;k2<t.cap.length;k2++)if(thuoc>=t.cap[k2].can)i=k2;
 return {hoc:hoc,thuoc:thuoc,tong:t.tong,capSo:i+1,cap:t.cap[i],tile:Math.max(0,Math.min(1,thuoc/t.tong))};
 }
 const LS_KEY="rus-az-v1";
-var BAN_APP="v274";
+var BAN_APP="v284";
 const INTERVALS=[0,1,2,4,8,16,32,64];
 const DAY=86400000;
 let prog={items:{},stats:{streak:0,last:"",hist:{}},settings:{unlockAll:false,translit:true,latinType:true,anh:true,soCau:12,nhe:"tu",giong:"",rate:.85,wspeed:"cham"},v:0};
@@ -6896,7 +7487,7 @@ function coNham(){var mn=monNay();return !!(mn.nham||(mn.ma==="ru"&&CHU_GIONG_LA
 var view={n:"home"};
 var MAN_NHO=["home","bia","gram","hieu","hieuct","noi","noict","phatam",
 "phatamct","kythi","kythict","kythitu","browse","tiendo","set","song",
-"quantri","anhnga","mod"];
+"quantri","anhnga","mod","captoc"];
 var KHOA_MAN=LS_KEY+":man";
 function ghiManDangMo(v){
 try{
@@ -6984,7 +7575,7 @@ document.body.classList.remove("cover-on");
 var biaTuDong=canDangNhap();
 var bia=biaTuDong||view.n==="bia";
 if(biaTuDong)view={n:"home"};
-document.body.classList.toggle("hep",!bia&&["study","gram","hieu","hieuct","noi","noict","kythi","kythict","kythitu","phatam","phatamct","quantri","set","browse","song","nhanh","anhnga","tiendo","doc"].indexOf(view.n)>=0);
+document.body.classList.toggle("hep",!bia&&["study","gram","captoc","hieu","hieuct","noi","noict","kythi","kythict","kythitu","phatam","phatamct","quantri","set","browse","song","nhanh","anhnga","tiendo","doc"].indexOf(view.n)>=0);
 document.body.classList.remove("rong");
 document.body.classList.remove("vua");
 syncHeader();
@@ -7010,6 +7601,7 @@ if(view.n==="phatamct"){renderPhatAmCt();sauKhiVe();return;}
 if(view.n==="kythitu"){renderKyThiTu();sauKhiVe();return;}
 if(view.n==="hieuct"){renderHieuCt();sauKhiVe();return;}
 if(view.n==="gram"){renderGram();sauKhiVe();return;}
+if(view.n==="captoc"){renderCapToc();sauKhiVe();return;}
 if(view.n==="set"){renderSet();sauKhiVe();return;}
 renderHome();
 sauKhiVe();
@@ -7855,6 +8447,19 @@ kbtn.onclick=function(){go({n:"kythi"});};
 krow.querySelector(".act").appendChild(kbtn);
 hangThi.appendChild(krow);
 }
+(function(){
+var dangChay=ltDangChay(),tt=dangChay?ltTrangThai(dangChay.id):null;
+var soXong=tt?Object.keys(tt.xong).length:0;
+var crow=el('<div class="set"><div class="l"><div class="n">Lộ trình cấp tốc</div>'+
+'<div class="d">'+(dangChay
+? ('Đang học gói <b>'+esc(dangChay.ten)+'</b> — đã xong '+soXong+'/'+dangChay.ngay+' ngày. Mở ra xem hôm nay làm gì.')
+: 'Ba gói 7, 14 hoặc 30 ngày. App chia sẵn từng ngày: hôm nay học chủ đề nào, đọc phần ngữ pháp nào, luyện nói tình huống nào, ôn lại những gì. Không thêm bài mới — chỉ sắp xếp lại kho đang có cho có đầu có cuối.')+
+'</div></div><div class="act"></div></div>');
+var cbtn=el('<button class="btn sm'+(dangChay?"":" ghost")+'">'+ic("moc",18)+'<span>'+(dangChay?"Học tiếp":"Chọn gói")+'</span></button>');
+cbtn.onclick=function(){go({n:"captoc"});};
+crow.querySelector(".act").appendChild(cbtn);
+hangHoc.insertBefore(crow,hangHoc.firstChild);
+})();
 if(GRAMMAR.length){
 var soNp=0;
 GRAMMAR.forEach(function(x){soNp+=(x.muc||[]).length;});
@@ -11988,6 +12593,203 @@ var b=["không","một","hai","ba","bốn","năm","sáu","bảy","tám","chín",
 "mười một","mười hai","mười ba","mười bốn","mười lăm"];
 return b[n]||String(n);
 }
+var GOI_LT=[
+{id:"7",ngay:7,ten:"7 ngày — đủ sống sót",
+mo:"Chỉ nhắm vào thứ dùng được ngay trong tuần tới: chào hỏi, số đếm, gọi món, hỏi đường, mua sắm, thuê phòng, đi khám. Phần ngữ pháp và phát âm chỉ lấy mấy mục đầu — những mục còn lại để dành cho gói dài. Khoảng 30–40 phút mỗi ngày.",
+np:1,noi:1,pa:4,
+tu:["alpha","abc","num","greet","self","food","rest","move","shop","home","body","survive","time"]},
+{id:"14",ngay:14,ten:"14 ngày — trước chuyến đi",
+mo:"Vẫn là phần sống sót nhưng thong thả hơn, thêm mấy chủ đề hay gặp khi đi xa và nhiều lượt luyện nói hơn. Khoảng 30 phút mỗi ngày.",
+np:1,noi:1,pa:6,
+tu:["alpha","abc","num","greet","self","pron","fam","time","food","rest","shop","move","home","body","survive","city","phone","trip","cloth","weather","prep"]},
+{id:"30",ngay:30,ten:"30 ngày — nền tảng vững",
+mo:"Đi hết kho từ, hết phần ngữ pháp, hết tình huống nói của môn này, mỗi ngày một ít. Đây là gói để học cho chắc chứ không phải để chạy gấp.",
+np:1,noi:1,pa:0,
+tu:null}
+];
+function goiLT(id){for(var i=0;i<GOI_LT.length;i++)if(GOI_LT[i].id===id)return GOI_LT[i];return null;}
+function khoaLT(id){return monNay().ma+":"+id;}
+function doLT(){
+var o=prog.settings&&prog.settings.lt;
+return (o&&typeof o==="object"&&!(o instanceof Array))?o:{};
+}
+function ghiLT(id,v){
+if(!prog.settings.lt||typeof prog.settings.lt!=="object")prog.settings.lt={};
+prog.settings.lt[khoaLT(id)]=v;
+touch();
+}
+function ltDangChay(){
+var st=doLT(),g=goiLT(st[monNay().ma+":cur"]||"");
+return g||null;
+}
+function datLTDangChay(id){
+if(!prog.settings.lt||typeof prog.settings.lt!=="object")prog.settings.lt={};
+if(id)prog.settings.lt[monNay().ma+":cur"]=id;
+else delete prog.settings.lt[monNay().ma+":cur"];
+touch();
+}
+function ltTrangThai(id){
+var v=doLT()[khoaLT(id)];
+if(!v||typeof v!=="object")return {bd:0,xong:{}};
+return {bd:v.bd||0,xong:(v.xong&&typeof v.xong==="object")?v.xong:{}};
+}
+function detLoTrinh(goi){
+var mn=monNay(),mods=[];
+if(goi.tu){
+goi.tu.forEach(function(id){var m=modById(id);if(m&&mods.indexOf(m)<0)mods.push(m);});
+}else{
+MODULES.forEach(function(m){mods.push(m);});
+}
+var ds=[],i;
+for(i=0;i<goi.ngay;i++)ds.push({so:i+1,viec:[]});
+function rai(kho,lam,tu,den,tran){
+if(!kho||!kho.length)return;
+if(tran>0&&kho.length>tran)kho=kho.slice(0,tran);
+var t=tu||0,h=(den==null?goi.ngay:den);
+if(h<=t)h=t+1;
+var rong=h-t;
+kho.forEach(function(x,k){
+var n=t+Math.floor(k*rong/kho.length);
+if(n>=goi.ngay)n=goi.ngay-1;
+var v=lam(x);
+if(v)ds[n].viec.push(v);
+});
+}
+rai(mods,function(m){
+return {ic:"sach",nhan:m.name,mo:m.items.length+" mục — học mục mới rồi làm bài",
+view:{n:"mod",mod:m.id}};
+});
+rai(GRAMMAR.slice(),function(sec){
+return {ic:"but",nhan:"Ngữ pháp: "+sec.ten,mo:sec.muc.length+" mục — đọc hiểu, không cần thuộc",
+view:{n:"gram",sec:sec.id}};
+},0,null,goi.ngay*(goi.np||1));
+rai((mn.noi||[]).slice(),function(t){
+return {ic:"mic",nhan:"Nói: "+t.ten,mo:(t.noi||"")+" — năm bước, có micrô",
+view:{n:"noict",s:t.id,b:0}};
+},0,null,goi.ngay*(goi.noi||1));
+rai((mn.phatam||[]).slice(),function(sec){
+return {ic:"nhip",nhan:"Phát âm: "+sec.ten,mo:"máy nghe bạn đọc rồi báo nghe ra chữ gì",
+view:{n:"phatamct",s:sec.id}};
+},0,Math.max(2,Math.round(goi.ngay/2)),goi.pa||0);
+for(i=1;i<ds.length;i++){
+ds[i].viec.push({ic:"velai",nhan:"Ôn lại những gì đã học",
+mo:"những mục đã tới hạn nhắc lại",on:1});
+}
+ds.forEach(function(n){
+var d=n.viec[0];
+n.ten=d?String(d.nhan).replace(/^(Ngữ pháp|Nói|Phát âm): /,""):"Ôn tập";
+});
+return ds;
+}
+function renderCapToc(){
+var back=el('<button class="back">← Lộ trình</button>');
+back.onclick=function(){go({n:"home"});};
+app.appendChild(back);
+app.appendChild(el('<div class="eyebrow">Khoá học</div><h1 style="margin-bottom:6px">Lộ trình cấp tốc</h1>'));
+var dangChay=ltDangChay();
+var chon=(view.goi==="-")?null:(view.goi?goiLT(view.goi):dangChay);
+if(!chon){
+app.appendChild(el('<div class="note" style="margin-bottom:14px">Chọn một gói rồi app chia sẵn từng ngày: hôm nay học chủ đề nào, đọc phần ngữ pháp nào, luyện nói tình huống nào. Không có gói nào bắt bạn học thêm thứ gì mới — đây chỉ là cách sắp xếp lại đúng kho đang có cho có đầu có cuối.</div>'));
+var ds=el('<div class="lt-ds"></div>');
+GOI_LT.forEach(function(g){
+var tt=ltTrangThai(g.id),daXong=Object.keys(tt.xong).length;
+var o=el('<div class="set"><div class="l"><div class="n"></div><div class="d"></div></div>'+
+'<div class="act"></div></div>');
+o.querySelector(".n").textContent=g.ten;
+o.querySelector(".d").textContent=g.mo+(daXong?(" Đang dở: đã xong "+daXong+"/"+g.ngay+" ngày."):"");
+var b=el('<button class="btn sm ghost">'+ic("moc",18)+'<span>'+(daXong?"Học tiếp":"Bắt đầu")+'</span></button>');
+b.onclick=function(){
+var cu=ltTrangThai(g.id);
+if(!cu.bd)ghiLT(g.id,{bd:Date.now(),xong:cu.xong});
+datLTDangChay(g.id);
+go({n:"captoc",goi:g.id});
+};
+o.querySelector(".act").appendChild(b);
+ds.appendChild(o);
+});
+app.appendChild(ds);
+return;
+}
+var tt=ltTrangThai(chon.id);
+if(!tt.bd){tt.bd=Date.now();ghiLT(chon.id,{bd:tt.bd,xong:tt.xong});}
+if(!dangChay||dangChay.id!==chon.id)datLTDangChay(chon.id);
+var ke=detLoTrinh(chon);
+var soXong=0;
+ke.forEach(function(n){if(tt.xong[n.so])soXong++;});
+var ngayNay=0;
+for(var q=0;q<ke.length;q++){if(!tt.xong[ke[q].so]){ngayNay=ke[q].so;break;}}
+app.appendChild(el('<div class="note" style="margin-bottom:12px">'+esc(chon.ten)+' — '+esc(chon.mo)+'</div>'));
+var dau=el('<div class="lt-dau"><div class="lt-thanh"><i></i></div><div class="mn"></div></div>');
+dau.querySelector("i").style.width=Math.round(soXong*100/chon.ngay)+"%";
+dau.querySelector(".mn").textContent="Xong "+soXong+"/"+chon.ngay+" ngày";
+app.appendChild(dau);
+var ds=el('<div class="lt-ds"></div>');
+app.appendChild(ds);
+var dangMo=(view.mo!=null?view.mo:ngayNay);
+ke.forEach(function(n){
+var daXong=!!tt.xong[n.so],laNay=(n.so===ngayNay);
+var o=el('<div class="lt-ngay'+(daXong?" xong":"")+(laNay?" nay":"")+'"></div>');
+var dinh=el('<button class="lt-dinh" type="button"><span class="lt-so"></span>'+
+'<span class="l"><span class="n"></span><span class="m"></span></span></button>');
+dinh.querySelector(".lt-so").textContent=daXong?"✓":String(n.so);
+dinh.querySelector(".n").textContent="Ngày "+n.so+" — "+n.ten;
+dinh.querySelector(".m").textContent=n.viec.length+" việc"+(laNay?" · đang tới đây":(daXong?" · đã xong":""));
+dinh.setAttribute("aria-expanded",dangMo===n.so?"true":"false");
+dinh.onclick=function(){go({n:"captoc",goi:chon.id,mo:(dangMo===n.so?-1:n.so)});};
+o.appendChild(dinh);
+if(dangMo===n.so){
+var than=el('<div class="lt-than"></div>');
+n.viec.forEach(function(v){
+var r=el('<button class="lt-viec" type="button">'+ic(v.ic,19)+
+'<span class="l"><span class="n"></span><span class="m"></span></span>'+
+'<span class="mui">'+ic("phai",17)+'</span></button>');
+r.querySelector(".n").textContent=v.nhan;
+r.querySelector(".m").textContent=v.mo||"";
+if(v.on){
+var due=dueItems(ALL_ITEMS);
+if(!due.length){
+r.querySelector(".m").textContent="chưa có mục nào tới hạn — hôm nay bỏ qua được";
+r.disabled=true;
+r.querySelector(".mui").remove();
+}else{
+r.querySelector(".m").textContent=due.length+" mục đã tới hạn nhắc lại";
+r.onclick=function(){startSession(buildReview(buNhungMucOn(due)));};
+}
+}else{
+r.onclick=function(){go(v.view);};
+}
+than.appendChild(r);
+});
+var xong=el('<button class="btn'+(daXong?" ghost":"")+'" style="width:100%;justify-content:center">'+
+'<span>'+(daXong?"Bỏ đánh dấu ngày này":"Xong ngày "+n.so)+'</span></button>');
+xong.onclick=function(){
+var m=ltTrangThai(chon.id);
+if(daXong)delete m.xong[n.so];else m.xong[n.so]=1;
+ghiLT(chon.id,{bd:m.bd||Date.now(),xong:m.xong});
+go(daXong?{n:"captoc",goi:chon.id,mo:n.so}:{n:"captoc",goi:chon.id});
+};
+than.appendChild(xong);
+o.appendChild(than);
+}
+ds.appendChild(o);
+});
+var cuoi=el('<div style="margin-top:16px;display:flex;gap:9px;flex-wrap:wrap"></div>');
+var bDoi=el('<button class="btn sm ghost"><span>Chọn gói khác</span></button>');
+bDoi.onclick=function(){go({n:"captoc",goi:"-"});};
+cuoi.appendChild(bDoi);
+var bXoa=el('<button class="btn sm ghost"><span>Bắt đầu lại gói này</span></button>');
+bXoa.onclick=function(){
+hoiLai("Bắt đầu lại từ ngày 1?",
+"Xoá dấu đã xong của cả "+chon.ngay+" ngày trong gói này. Từ vựng đã học và lịch nhắc lại KHÔNG bị đụng tới.",
+"Bắt đầu lại").then(function(ok){
+if(!ok)return;
+ghiLT(chon.id,{bd:Date.now(),xong:{}});
+go({n:"captoc",goi:chon.id});
+});
+};
+cuoi.appendChild(bXoa);
+app.appendChild(cuoi);
+}
 function renderGram(){
 var back=el('<button class="back">← Lộ trình</button>');back.onclick=function(){go({n:"home"});};
 app.appendChild(back);
@@ -12105,6 +12907,13 @@ document.removeEventListener("scroll",nhip);
 window.removeEventListener("resize",nhip);
 });
 setTimeout(soiCuon,0);
+if(view.sec)setTimeout(function(){
+var n=neo[view.sec];
+if(!n)return;
+var y=n.getBoundingClientRect().top+(window.pageYOffset||document.documentElement.scrollTop||0)-32;
+try{window.scrollTo(0,Math.max(0,y));}catch(e){}
+soiCuon();
+},0);
 GRAMMAR.forEach(function(sec){
 var sh=el('<div class="sec-head"><h2>'+esc(sec.ten)+'</h2><div class="ln"></div></div>');
 sh.dataset.sec=sec.id;
@@ -12112,9 +12921,10 @@ than.appendChild(sh);neo[sec.id]=sh;
 if(sec.mo)than.appendChild(el('<div class="note" style="margin:0 0 11px">'+dam(sec.mo)+'</div>'));
 var ds=el('<div class="gr-ds"></div>');
 sec.muc.forEach(function(m){
-var c=el('<div class="gr-card"><div class="t">'+(m.loi?'<span class="gr-sao">cốt lõi</span>':'')+
+var c=el('<div class="gr-card'+(m.bang?" rong":"")+'"><div class="t">'+(m.loi?'<span class="gr-sao">cốt lõi</span>':'')+
 '<span class="tn"></span></div><div class="d"></div>'+
 (m.ct&&m.ct.length?'<div class="gr-ct"></div>':'')+
+(m.bang?'<div class="gr-bang'+(m.bang.gon?' gon':'')+'"></div>':'')+
 (m.bay?'<div class="gr-bay"></div>':'')+
 (m.vd&&m.vd.length?'<div class="gr-vd"></div>':'')+'</div>');
 c.querySelector(".tn").textContent=m.t;
@@ -12145,6 +12955,53 @@ r.appendChild(g);
 oCt.appendChild(r);
 });
 }
+var oBang=c.querySelector(".gr-bang");
+if(oBang){
+var b=m.bang;
+function tao(ten,lop){
+var e=document.createElement(ten);
+if(lop)e.className=lop;
+return e;
+}
+if(b.nhan){
+var nh=tao("div","nhan");nh.textContent=b.nhan;oBang.appendChild(nh);
+}
+var khung=tao("div","khung"),tb=tao("table");
+if(b.dau&&b.dau.length){
+var thead=tao("thead"),tr0=tao("tr");
+if(b.doc)tr0.appendChild(tao("th","sp"));
+b.dau.forEach(function(x){
+var th=tao("th");th.textContent=x;tr0.appendChild(th);
+});
+thead.appendChild(tr0);tb.appendChild(thead);
+}
+var tbody=tao("tbody");
+b.hang.forEach(function(h){
+var tr=tao("tr");
+if(b.doc){
+var td0=tao("td","sp");
+var nut=el('<button class="spk" aria-label="Nghe">'+ic("loa",15)+"</button>");
+var loi=(b.cotDoc!=null?[h[b.cotDoc]]:h.slice(0,b.soDoc||1)).join(", ");
+nut.onclick=function(){speak(loi);};
+td0.appendChild(nut);tr.appendChild(td0);
+}
+h.forEach(function(x,i){
+var cuoiLaNghia=(b.cotNghia!=null?i===b.cotNghia:i===h.length-1);
+var td=tao("td",cuoiLaNghia?"ng":"v");
+if(String(x).indexOf("**")>=0)td.innerHTML=dam(String(x));
+else td.textContent=x;
+tr.appendChild(td);
+});
+tbody.appendChild(tr);
+});
+tb.appendChild(tbody);
+khung.appendChild(tb);oBang.appendChild(khung);
+if(b.gon){
+var dem=tao("div","dem");
+dem.textContent=b.hang.length+" dòng — cuộn trong khung để xem hết.";
+oBang.appendChild(dem);
+}
+}
 var oBay=c.querySelector(".gr-bay");
 if(oBay)oBay.innerHTML="<b>Hay sai:</b> "+dam(m.bay);
 var vd=c.querySelector(".gr-vd");
@@ -12160,6 +13017,15 @@ ds.appendChild(c);
 });
 than.appendChild(ds);
 });
+setTimeout(function(){
+Array.prototype.forEach.call(app.querySelectorAll(".gr-bang"),function(ob){
+var k=ob.querySelector(".khung");
+if(!k||k.scrollWidth<=k.clientWidth+2)return;
+var d=ob.querySelector(".dem");
+if(!d){d=document.createElement("div");d.className="dem";ob.appendChild(d);}
+d.innerHTML=(d.textContent?esc(d.textContent)+" · ":"")+"<b>↔ Vuốt ngang</b> trong bảng để xem hết cột.";
+});
+},80);
 }
 function coNhanDang(){
 return !!(window.SpeechRecognition||window.webkitSpeechRecognition);
