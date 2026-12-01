@@ -2,7 +2,7 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://apis.google.com 'sha256-ahWu56gxNiBDTRXw1Tg4WnyBQTzWZNYRkiNQ/b7+zXA=' 'sha256-vgZbjmW3wQDp2XStwOzPZR48CxDchbX3l5MOje7bikU=' 'sha256-puXzaVthga+clNN0ZKMy+jIkiMhacWojSZH5cB5KLyw=' 'sha256-BqnkQFweGU4VXVY8mBk/y7KB37oy5VFMcLXv3eRNUBw=' 'sha256-0DwxjqKHu+giatjcSBgh6I+o/H6UXGTfCpQ5+pu3fv4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.googleusercontent.com; font-src 'self' data:; connect-src 'self' https://*.googleapis.com https://www.gstatic.com; worker-src 'self'; manifest-src 'self'; media-src 'self' data: blob:; frame-src 'self' https://winspeak.web.app https://accounts.google.com https://apis.google.com; base-uri 'none'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://apis.google.com 'sha256-ahWu56gxNiBDTRXw1Tg4WnyBQTzWZNYRkiNQ/b7+zXA=' 'sha256-vgZbjmW3wQDp2XStwOzPZR48CxDchbX3l5MOje7bikU=' 'sha256-0LhAseB1VaUF6W8MPEeqT7pKVV1EpSYI1zQvbDppmgE=' 'sha256-BqnkQFweGU4VXVY8mBk/y7KB37oy5VFMcLXv3eRNUBw=' 'sha256-0DwxjqKHu+giatjcSBgh6I+o/H6UXGTfCpQ5+pu3fv4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.googleusercontent.com; font-src 'self' data:; connect-src 'self' https://*.googleapis.com https://www.gstatic.com; worker-src 'self'; manifest-src 'self'; media-src 'self' data: blob:; frame-src 'self' https://winspeak.web.app https://accounts.google.com https://apis.google.com; base-uri 'none'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#3D5CE0">
 <meta name="referrer" content="no-referrer">
@@ -444,6 +444,7 @@ font-weight:600}
 body:not(.cover-on) .sec-head{scroll-margin-top:32px}
 }
 .gr-ds{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
+.gr-card:not(.rong){content-visibility:auto;contain-intrinsic-size:auto 340px}
 .gr-card{min-width:0;max-width:100%}
 .gr-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);
 box-shadow:var(--sh);padding:18px 20px}
@@ -674,11 +675,16 @@ transition:opacity .22s,transform .22s cubic-bezier(.22,1,.36,1)}
 .len-dau b{font-weight:600}
 @media(max-width:560px){.len-dau b{display:none}.len-dau{padding:11px}}
 body.nhe{--blur:none;--surface:rgba(255,255,255,.9);--surface-2:rgba(255,255,255,.74)}
+@media(max-width:899px){
+header,footer,.navdoc,.gr-toc,.spk,.len-dau{
+-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) body.nhe{
 --surface:rgba(255,255,255,.14);--surface-2:rgba(255,255,255,.1)}}
 :root[data-theme="dark"] body.nhe{--surface:rgba(255,255,255,.14);--surface-2:rgba(255,255,255,.1)}
 body.nhe::after{animation:none;filter:none}
 body.nhe .floaty{display:none}
+body.ngu::after,body.ngu .floaty span,body.ngu .floaty .dot{animation-play-state:paused}
 body.nhe .mod::after,body.nhe .chap::after,body.nhe .cell::after,body.nhe .opt::after{display:none}
 body.nhe .prog-bar .run{animation:none}
 .chi-tiet{display:block}
@@ -6665,7 +6671,7 @@ for(var k2=0;k2<t.cap.length;k2++)if(thuoc>=t.cap[k2].can)i=k2;
 return {hoc:hoc,thuoc:thuoc,tong:t.tong,capSo:i+1,cap:t.cap[i],tile:Math.max(0,Math.min(1,thuoc/t.tong))};
 }
 const LS_KEY="rus-az-v1";
-var BAN_APP="v286";
+var BAN_APP="v290";
 const INTERVALS=[0,1,2,4,8,16,32,64];
 const DAY=86400000;
 let prog={items:{},stats:{streak:0,last:"",hist:{}},settings:{unlockAll:false,translit:true,latinType:true,anh:true,soCau:12,nhe:"tu",giong:"",rate:.85,wspeed:"cham"},v:0};
@@ -7534,15 +7540,29 @@ return matchMedia("(display-mode: standalone)").matches
 || !!navigator.standalone;
 }catch(e){return false;}
 }
+function mayYeu(){
+try{
+if(window.matchMedia&&matchMedia("(prefers-reduced-motion:reduce)").matches)return true;
+if(navigator.hardwareConcurrency&&navigator.hardwareConcurrency<=4)return true;
+if(navigator.deviceMemory&&navigator.deviceMemory<=4)return true;
+if(navigator.connection&&navigator.connection.saveData)return true;
+}catch(e){}
+return false;
+}
 function nenNhe(){
 var v=prog.settings&&prog.settings.nhe;
 if(v==="nhe")return true;
 if(v==="day")return false;
-return laDangApp();
+return laDangApp()||mayYeu();
 }
 function datNhe(){
 try{document.body.classList.toggle("nhe",nenNhe());}catch(e){}
 }
+try{
+document.addEventListener("visibilitychange",function(){
+document.body.classList.toggle("ngu",document.hidden);
+},{passive:true});
+}catch(e){}
 try{
 var mqRong=matchMedia("(min-width:1100px)");
 if(mqRong.addEventListener)mqRong.addEventListener("change",function(){
@@ -11398,7 +11418,8 @@ var bAll=el('<button class="btn sm ghost">'+ic("loa",17)+'<span>Nghe bốn câu<
 var bCham=el('<button class="btn sm ghost">'+ic("nhip",17)+'<span>Nghe chậm</span></button>');
 function docBon(heSo){
 if(dungChuoiNoi)dungChuoiNoi();
-dungChuoiNoi=docChuoi(cauHien.map(function(c,k){return {en:CHU[k]+". "+c};}),null,heSo);
+var n=Math.round(1000/(heSo||1));
+dungChuoiNoi=docChuoi(cauHien.map(function(c,k){return {en:CHU[k]+". "+c};}),null,heSo,n);
 }
 bAll.onclick=function(){docBon();};
 bCham.onclick=function(){docBon(.55);};
@@ -12229,7 +12250,7 @@ prog.stats.noi[id]={b:moc,luc:Date.now()};
 touch();
 }
 var dungChuoiNoi=null;
-function docChuoi(ds,xong,heSo){
+function docChuoi(ds,xong,heSo,nghi){
 if(!window.speechSynthesis){warnVoice();return function(){};}
 loadVoices();
 var i=0,huy=false;
@@ -12244,7 +12265,7 @@ u.rate=(prog.settings.rate||.85)*(m.ai==="ban"?.95:1)*(heSo||1);
 u.onend=u.onerror=function(){
 if(huy)return;
 if(m.sau)m.sau();
-setTimeout(ke,380);
+setTimeout(ke,nghi||380);
 };
 if(m.truoc)m.truoc();
 try{speechSynthesis.speak(u);}catch(e){}
@@ -12894,14 +12915,12 @@ var lanSoi=0;
 function nhip(){
 var t=Date.now();
 if(t-lanSoi<60)return;
-lanSoi=t;soiCuon();
+lanSoi=t;soiCuon();soiBang();
 }
 window.addEventListener("scroll",nhip,{passive:true});
 document.addEventListener("scroll",nhip,{passive:true});
 window.addEventListener("resize",nhip);
-var dongHo=setInterval(soiCuon,250);
 donDepMan.push(function(){
-clearInterval(dongHo);
 window.removeEventListener("scroll",nhip);
 document.removeEventListener("scroll",nhip);
 window.removeEventListener("resize",nhip);
@@ -13017,15 +13036,19 @@ ds.appendChild(c);
 });
 than.appendChild(ds);
 });
-setTimeout(function(){
-Array.prototype.forEach.call(app.querySelectorAll(".gr-bang"),function(ob){
-var k=ob.querySelector(".khung");
-if(!k||k.scrollWidth<=k.clientWidth+2)return;
+function soiBang(){
+var ds=app.querySelectorAll(".gr-bang");
+for(var i=0;i<ds.length;i++){
+var ob=ds[i],k=ob.querySelector(".khung");
+if(!k||k.scrollWidth<=k.clientWidth+2)continue;
 var d=ob.querySelector(".dem");
 if(!d){d=document.createElement("div");d.className="dem";ob.appendChild(d);}
+if(d.getAttribute("data-nhac")==="1")continue;
 d.innerHTML=(d.textContent?esc(d.textContent)+" · ":"")+"<b>↔ Vuốt ngang</b> trong bảng để xem hết cột.";
-});
-},80);
+d.setAttribute("data-nhac","1");
+}
+}
+setTimeout(soiBang,80);
 }
 function coNhanDang(){
 return !!(window.SpeechRecognition||window.webkitSpeechRecognition);
@@ -13483,7 +13506,10 @@ const FLOATY=[
 const FL_MAU=["var(--m1)","var(--m2)","var(--m3)","var(--m4)","var(--m5)"];
 function dungChuBay(){
 var w=el('<div class="floaty" aria-hidden="true"></div>');
-for(var k=0;k<16;k++){
+var hep=0;
+try{hep=window.matchMedia&&matchMedia("(max-width:640px)").matches;}catch(e){}
+var soHat=hep?6:16;
+for(var k=0;k<soHat;k++){
 var d=document.createElement("span");
 d.className="dot";
 var sz=(1.6+Math.random()*3).toFixed(1);
@@ -13493,6 +13519,7 @@ d.style.cssText="width:"+sz+"px;height:"+sz+"px;left:"+(3+Math.random()*94).toFi
 w.appendChild(d);
 }
 FLOATY.forEach(function(f,i){
+if(hep&&i%3!==0)return;
 var t=el('<span'+(f[5]?' class="sp"':'')+'>'+esc(f[0])+'</span>');
 t.style.left=f[1]+"%";t.style.top=f[2]+"%";t.style.fontSize=f[3]+"px";
 t.style.color=f[5]?"var(--accent)":FL_MAU[f[4]||0];
